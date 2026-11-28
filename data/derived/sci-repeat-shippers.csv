@@ -1,0 +1,14 @@
+metric,value
+locations_ever_shipped,248
+locations_shipped_exactly_once,96
+locations_shipped_more_than_once,152
+pct_of_locations_that_repeated,61.29
+total_bookings,4634
+bookings_from_repeat_locations,4538
+pct_of_bookings_from_repeat_locations,97.93
+mean_bookings_at_a_repeat_location,29.86
+locations_past_50_shipments,21
+locations_shipping_in_2_or_more_years_2023_2026,113
+locations_active_2023,108
+of_those_still_active_2026,63
+pct_of_2023_cohort_still_active_2026,58.33

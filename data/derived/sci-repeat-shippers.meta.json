@@ -1,0 +1,16 @@
+{
+  "script": "sci_repeat_shippers.py",
+  "script_version": "1.0.0",
+  "run_at": "2026-11-28T21:43:56+00:00",
+  "sources": [
+    "data/derived/sci-location-trajectory.csv"
+  ],
+  "rows_in": 248,
+  "rows_out": 13,
+  "limits": [
+    "2026 is partial, to the source file's cut date",
+    "per-year columns start at 2023; 2022 volume is only in bookings_all_years",
+    "a location may hold several OMS records, so a split account understates repeat behaviour at that location"
+  ],
+  "does_not_support": "'it is rare that a location goes back'. See locations_shipped_exactly_once."
+}

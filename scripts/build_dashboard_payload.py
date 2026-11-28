@@ -74,7 +74,7 @@ from datetime import date, datetime, timezone
 from typing import Any
 
 SCHEMA_VERSION = 1
-SCRIPT_VERSION = "2.0.0"
+SCRIPT_VERSION = "2.1.0"
 DASHBOARD_URL = "https://claude.ai/artifact/D9xMTvsoCuz6KsHGgYvZrd"
 
 MONTHS = (
@@ -436,6 +436,67 @@ def one_and_done_caution(
 # ------------------------------------------------------------------- series
 
 
+def verdict(
+    ytd_now: float,
+    ytd_prev: float,
+    rec_now: float,
+    rec_prev: float,
+    flagged: int,
+    total: int,
+) -> dict[str, str]:
+    """The one answer at the top of the screen, stated as a condition.
+
+    A dashboard of equally-sized tiles makes the reader find the story. This names
+    it: which way the year is going, whether the recent stretch disagrees, and how
+    many measures carry a caveat. It is derived from the same figures as the tiles,
+    never written by hand, so it cannot drift away from them.
+
+    When nothing is flagged and nothing is falling, it says so plainly — an
+    uneventful month should look uneventful.
+    """
+    year, recent = pct(ytd_now, ytd_prev), pct(rec_now, rec_prev)
+    if year is None:
+        return {
+            "headline": "No baseline to judge against",
+            "detail": "",
+            "tone": "none",
+        }
+
+    def way(v: float | None) -> str:
+        if v is None:
+            return "flat"
+        return "up" if v > 1.0 else "down" if v < -1.0 else "flat"
+
+    y, r = way(year), way(recent)
+    phrase = {
+        ("up", "up"): "Growing, and still growing",
+        ("up", "flat"): "Up on the year, levelling off",
+        ("up", "down"): "Up on the year, softening now",
+        ("flat", "up"): "Flat year, picking up",
+        ("flat", "flat"): "Holding steady",
+        ("flat", "down"): "Flat year, softening quarter",
+        ("down", "up"): "Down on the year, recovering",
+        ("down", "flat"): "Down on the year",
+        ("down", "down"): "Down on the year, and still falling",
+    }[(y, r)]
+
+    if flagged:
+        detail = (
+            f"{flagged} of {total} measures need a second look"
+            if flagged > 1
+            else f"1 of {total} measures needs a second look"
+        )
+    else:
+        detail = "Nothing needs your attention"
+
+    tone = (
+        "down"
+        if (y == "down" or r == "down" or flagged)
+        else ("up" if y == "up" else "flat")
+    )
+    return {"headline": phrase, "detail": detail, "tone": tone}
+
+
 def build_series(
     rows: list[dict[str, Any]],
     key: str,
@@ -483,9 +544,11 @@ def emit(
     """Run every query and assemble the whole dashboard document."""
     today = today or datetime.now(tz=timezone.utc).date()
     prev = same_day_last_year(today)
-    # "Recent" is the last three whole months plus the month in progress — long
-    # enough to be a trend, short enough to still be news.
-    recent_from = months_back(today, 3)
+    # "Recent" is the two whole months before this one plus the month in progress —
+    # three months as a reader counts them. months_back(today, 3) would reach back
+    # FOUR months, and the extra month dilutes exactly the turn this is meant to
+    # catch: a strong August hid a -3.4% September-to-November in the first run.
+    recent_from = months_back(today, 2)
     bounds = {
         "t0": today.isoformat(),
         "t1": prev.isoformat(),
@@ -648,6 +711,15 @@ def emit(
         ]
 
     cautions = sum(1 for g in groups for m in g["metrics"] if m.get("caution"))
+    tile_count = sum(len(g["metrics"]) for g in groups)
+    answer = verdict(
+        ship["ytd_now"],
+        ship["ytd_prev"],
+        ship["recent_now"],
+        ship["recent_prev"],
+        cautions,
+        tile_count,
+    )
     notes = [
         (
             "Shipments: hidden = 0, a deceased-information row present, counted by "
@@ -689,6 +761,7 @@ def emit(
         "as_of": today.isoformat(),
         "source": source,
         "script": f"build_dashboard_payload.py v{SCRIPT_VERSION}",
+        "verdict": answer,
         "groups": groups,
         "series": series,
         "notes": notes,

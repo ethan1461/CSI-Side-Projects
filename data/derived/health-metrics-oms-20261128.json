@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "generated_at": "2026-11-28T23:18:13+00:00",
+  "as_of": "2026-11-28",
+  "source": "OMS replica via utils.query (read-only)",
+  "script": "export_health_metrics.py v1.1.0",
+  "groups": [
+    {
+      "title": "Volume",
+      "metrics": [
+        {
+          "label": "Shipments \u00b7 Nov to date",
+          "value": "843",
+          "delta": "+2.3% vs Nov 1\u201328, 2025",
+          "tone": "up",
+          "note": ""
+        },
+        {
+          "label": "Shipments \u00b7 YTD",
+          "value": "10,094",
+          "delta": "+0.0% vs YTD to Nov 28, 2025",
+          "tone": "flat",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "title": "Revenue",
+      "metrics": [
+        {
+          "label": "Invoiced \u00b7 Nov to date",
+          "value": "$1.26M",
+          "delta": "-11.0% vs Nov 1\u201328, 2025",
+          "tone": "down",
+          "note": "by invoice date"
+        },
+        {
+          "label": "Invoiced \u00b7 YTD",
+          "value": "$13.66M",
+          "delta": "+3.1% vs YTD to Nov 28, 2025",
+          "tone": "up",
+          "note": "by invoice date"
+        },
+        {
+          "label": "Yield per shipment \u00b7 YTD",
+          "value": "$1,352",
+          "delta": "+2.2% vs YTD to Nov 28, 2025",
+          "tone": "up",
+          "note": "invoiced amount \u00f7 invoiced shipments (9,997 shipped YTD)"
+        }
+      ]
+    },
+    {
+      "title": "Shippers",
+      "metrics": [
+        {
+          "label": "Active shippers \u00b7 YTD",
+          "value": "1,060",
+          "delta": "+19.0% vs YTD to Nov 28, 2025",
+          "tone": "up",
+          "note": "funeral homes with \u22651 shipment"
+        },
+        {
+          "label": "New shippers \u00b7 YTD",
+          "value": "394",
+          "delta": "+43.8% vs YTD to Nov 28, 2025",
+          "tone": "up",
+          "note": "first-ever shipment with CSI"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Shipments: hidden = 0, a deceased-information row present, counted by shipment date \u2014 the published CSI definition.",
+    "Every comparison is to the same span last year: through Nov 28, 2025. Shipments dated after today are not counted.",
+    "Revenue is invoiced amount by invoice date, so it lags shipments.",
+    "Yield divides invoiced amount by the count of shipments in the window that have an invoice, so numerator and denominator are the same bookings. Recent shipments not yet invoiced are left out, not counted as $0.",
+    "Shipper = the shipping funeral home on the booking. ALREADY PAID (8652) is excluded from every shipper count.",
+    "New and active shipper counts are by funeral-home record, not deduplicated business. Of 2026's new shippers so far, 288 of 394 have shipped once (145 of 274 in 2025), so part of the rise may be duplicate or one-off records rather than new customers. Check before quoting it.",
+    "About 690 bookings have a shipment date that cannot be parsed or is mistyped (e.g. year 2060); they fall outside every window. 26 of them belong to 2026, so 2026 counts read slightly low."
+  ]
+}

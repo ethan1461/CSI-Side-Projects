@@ -45,7 +45,7 @@ SAFETY
     If a query you add needs a name column to join, aggregate it away before it
     leaves the database.
 
-OWNER   data-analyst · DATE 2026-11-28 · VERSION 1.0.0
+OWNER   data-analyst · DATE 2026-11-28 · VERSION 1.1.0 (ported to the live text-date schema)
 """
 
 from __future__ import annotations
@@ -55,11 +55,11 @@ import json
 import os
 import re
 import sys
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 from typing import Any
 
 SCHEMA_VERSION = 1
-SCRIPT_VERSION = "1.0.0"
+SCRIPT_VERSION = "1.1.0"
 
 MONTHS = (
     "Jan",
@@ -184,56 +184,122 @@ def discover(run: Any) -> None:
 
 # ---------------------------------------------------- the metric queries
 
-# Written against the OMS MySQL schema. The published booking definition
-# (reports/booking-population-definitions.md): hidden = 0, a deceased-information
-# row present, counted in the year of its SHIPMENT date. Keep that definition if
-# you port these — it is what every other published CSI figure uses.
-Q_SHIPMENTS = """
-SELECT YEAR(d.date) AS yr, MONTH(d.date) AS mo, COUNT(DISTINCT b.booking_id) AS n
-FROM csi_bookings b
-JOIN csi_booking_deceased_information d ON d.booking_id = b.booking_id
-WHERE b.hidden = 0 AND d.date IS NOT NULL
-  AND YEAR(d.date) IN (:this_year, :last_year)
-GROUP BY yr, mo
-"""
+# v1.1.0 port to the live OMS schema (erp_production). What changed and why:
+#   - Every date column here is TEXT, not DATE. `csi_booking_deceased_information.date`
+#     is mostly MM/DD/YYYY with some YYYY-MM-DD; `csi_invoiced_bookings.invoiced_date`
+#     is MM/DD/YYYY; `invoiced_amount` is TEXT (all numeric). YEAR()/MONTH() on that
+#     text returns NULL, so v1.0.0 would have reported zero everywhere. SHIP_DATE below
+#     is the parse the backend analytics module uses (analytics_dates._shipment_date_sql),
+#     which reproduces the published 10,571 / 10,867 / 10,985 exactly.
+#   - utils.query takes %(name)s parameters, not :name. Window bounds are now Python
+#     `date` objects rendered as ISO literals, so no driver-specific placeholders.
+#   - Windows are bounded to TODAY and to the same calendar day last year, so "to date"
+#     compares like with like and future-dated shipments booked ahead are not counted.
+SHIP_DATE = """COALESCE(
+    STR_TO_DATE(d.date, '%m/%d/%Y'),
+    STR_TO_DATE(d.date, '%Y-%m-%d'),
+    CASE WHEN d.date REGEXP '^[0-9]{{4}}-[0-9]{{2}}-[0-9]{{2}}' THEN CAST(d.date AS DATE) END)"""
 
-Q_REVENUE = """
-SELECT YEAR(i.invoiced_date) AS yr, MONTH(i.invoiced_date) AS mo,
-       SUM(i.invoiced_amount) AS amount
-FROM csi_invoiced_bookings i
-JOIN csi_bookings b ON b.booking_id = i.booking_id AND b.hidden = 0
-WHERE i.invoiced_date IS NOT NULL
-  AND YEAR(i.invoiced_date) IN (:this_year, :last_year)
-GROUP BY yr, mo
-"""
+INV_DATE = "STR_TO_DATE(i.invoiced_date, '%m/%d/%Y')"
 
-# A shipper's first-ever shipment, so "new" means new to CSI, not new this year.
-# 8652 is the ALREADY PAID placeholder and is not a customer.
-Q_NEW_SHIPPERS = """
-SELECT YEAR(first_date) AS yr, MONTH(first_date) AS mo, COUNT(*) AS n
-FROM (
-  SELECT s.shipper_funeral_home_id AS fh, MIN(d.date) AS first_date
-  FROM csi_bookings b
-  JOIN csi_booking_deceased_information d ON d.booking_id = b.booking_id
-  JOIN csi_booking_shipper_information s ON s.booking_id = b.booking_id
-  WHERE b.hidden = 0 AND d.date IS NOT NULL
-    AND s.shipper_funeral_home_id NOT IN (0, 8652)
-  GROUP BY s.shipper_funeral_home_id
-) firsts
-WHERE first_date IS NOT NULL
-GROUP BY yr, mo
-"""
+# Four windows: month to date and year to date, this year and the same span last year.
+WINDOWS = """
+SUM(dt BETWEEN '{m0}' AND '{t0}') AS mtd_now,
+SUM(dt BETWEEN '{m1}' AND '{t1}') AS mtd_prev,
+SUM(dt BETWEEN '{y0}' AND '{t0}') AS ytd_now,
+SUM(dt BETWEEN '{y1}' AND '{t1}') AS ytd_prev"""
 
-Q_ACTIVE_SHIPPERS = """
-SELECT YEAR(d.date) AS yr, COUNT(DISTINCT s.shipper_funeral_home_id) AS n
+# Published booking: hidden = 0, a deceased-information row, dated by shipment date.
+# Only the date column is read from that table; nothing else leaves the database.
+Q_SHIPMENTS = (
+    """
+SELECT"""
+    + WINDOWS
+    + """
+FROM (SELECT """
+    + SHIP_DATE
+    + """ AS dt
+      FROM csi_bookings b
+      JOIN csi_booking_deceased_information d ON d.booking_id = b.booking_id
+      WHERE b.hidden = 0) x
+WHERE dt BETWEEN '{y1}' AND '{t0}'
+"""
+)
+
+Q_REVENUE = (
+    """
+SELECT
+  SUM(CASE WHEN dt BETWEEN '{m0}' AND '{t0}' THEN amt END) AS mtd_now,
+  SUM(CASE WHEN dt BETWEEN '{m1}' AND '{t1}' THEN amt END) AS mtd_prev,
+  SUM(CASE WHEN dt BETWEEN '{y0}' AND '{t0}' THEN amt END) AS ytd_now,
+  SUM(CASE WHEN dt BETWEEN '{y1}' AND '{t1}' THEN amt END) AS ytd_prev
+FROM (SELECT """
+    + INV_DATE
+    + """ AS dt, CAST(i.invoiced_amount AS DECIMAL(12,2)) AS amt
+      FROM csi_invoiced_bookings i
+      JOIN csi_bookings b ON b.booking_id = i.booking_id AND b.hidden = 0) x
+WHERE dt BETWEEN '{y1}' AND '{t0}'
+"""
+)
+
+# Yield: invoiced amount per shipment, over the bookings SHIPPED in the window that
+# have an invoice. Same population top and bottom, unlike revenue-by-invoice-date
+# divided by shipments-by-ship-date.
+Q_YIELD = (
+    """
+SELECT
+  SUM(CASE WHEN dt BETWEEN '{y0}' AND '{t0}' THEN amt END) AS amt_now,
+  SUM(dt BETWEEN '{y0}' AND '{t0}') AS n_now,
+  SUM(CASE WHEN dt BETWEEN '{y1}' AND '{t1}' THEN amt END) AS amt_prev,
+  SUM(dt BETWEEN '{y1}' AND '{t1}') AS n_prev
+FROM (SELECT """
+    + SHIP_DATE
+    + """ AS dt, CAST(i.invoiced_amount AS DECIMAL(12,2)) AS amt
+      FROM csi_bookings b
+      JOIN csi_booking_deceased_information d ON d.booking_id = b.booking_id
+      JOIN csi_invoiced_bookings i ON i.booking_id = b.booking_id
+      WHERE b.hidden = 0) x
+WHERE dt BETWEEN '{y1}' AND '{t0}'
+"""
+)
+
+# Shipper = the shipping funeral home on the booking. 8652 (ALREADY PAID) and 0 are
+# placeholders, not customers. "New" = first-ever shipment with CSI falls in the window.
+SHIPPER_ROWS = (
+    """
+SELECT s.shipper_funeral_home_id AS fh, """
+    + SHIP_DATE
+    + """ AS dt
 FROM csi_bookings b
 JOIN csi_booking_deceased_information d ON d.booking_id = b.booking_id
 JOIN csi_booking_shipper_information s ON s.booking_id = b.booking_id
-WHERE b.hidden = 0 AND d.date IS NOT NULL
+WHERE b.hidden = 0
+  AND s.shipper_funeral_home_id IS NOT NULL
   AND s.shipper_funeral_home_id NOT IN (0, 8652)
-  AND YEAR(d.date) IN (:this_year, :last_year)
-GROUP BY yr
 """
+)
+
+Q_ACTIVE_SHIPPERS = (
+    """
+SELECT COUNT(DISTINCT CASE WHEN dt BETWEEN '{y0}' AND '{t0}' THEN fh END) AS ytd_now,
+       COUNT(DISTINCT CASE WHEN dt BETWEEN '{y1}' AND '{t1}' THEN fh END) AS ytd_prev
+FROM ("""
+    + SHIPPER_ROWS
+    + """) x
+"""
+)
+
+Q_NEW_SHIPPERS = (
+    """
+SELECT"""
+    + WINDOWS
+    + """
+FROM (SELECT fh, MIN(dt) AS dt FROM ("""
+    + SHIPPER_ROWS
+    + """) x
+      WHERE dt IS NOT NULL GROUP BY fh) firsts
+"""
+)
 
 
 # --------------------------------------------------------------- formatting
@@ -280,72 +346,104 @@ def tile(
 # --------------------------------------------------------------------- emit
 
 
-def emit(run: Any, source: str) -> dict[str, Any]:
+def same_day_last_year(d: date) -> date:
+    """The same calendar day a year earlier; Feb 29 falls back to Feb 28."""
+    try:
+        return d.replace(year=d.year - 1)
+    except ValueError:
+        return d.replace(year=d.year - 1, day=28)
+
+
+def emit(run: Any, source: str, today: date | None = None) -> dict[str, Any]:
     """Run every metric query and assemble the dashboard document."""
-    today = datetime.now(tz=timezone.utc).date()
-    year, month = today.year, today.month
-    args = {"this_year": year, "last_year": year - 1}
+    today = today or datetime.now(tz=timezone.utc).date()
+    prev = same_day_last_year(today)
+    bounds = {
+        "t0": today.isoformat(),
+        "t1": prev.isoformat(),
+        "m0": today.replace(day=1).isoformat(),
+        "m1": prev.replace(day=1).isoformat(),
+        "y0": today.replace(month=1, day=1).isoformat(),
+        "y1": prev.replace(month=1, day=1).isoformat(),
+    }
 
-    ship = run(Q_SHIPMENTS, args)
-    rev = run(Q_REVENUE, args)
-    new = run(Q_NEW_SHIPPERS, {})
-    active = run(Q_ACTIVE_SHIPPERS, args)
+    def one(sql: str) -> dict[str, float]:
+        row = run(sql.format(**bounds), {})[0]
+        return {k: float(v or 0) for k, v in row.items()}
 
-    def ytd(rows: list[dict[str, Any]], y: int, key: str) -> float:
-        return sum(
-            float(r[key] or 0)
-            for r in rows
-            if int(r["yr"]) == y and int(r["mo"]) <= month
-        )
+    ship = one(Q_SHIPMENTS)
+    rev = one(Q_REVENUE)
+    yld = one(Q_YIELD)
+    active = one(Q_ACTIVE_SHIPPERS)
+    new = one(Q_NEW_SHIPPERS)
 
-    def mtd(rows: list[dict[str, Any]], y: int, key: str) -> float:
-        return sum(
-            float(r[key] or 0)
-            for r in rows
-            if int(r["yr"]) == y and int(r["mo"]) == month
-        )
+    mon = MONTHS[today.month - 1]
+    vs_m = f"{mon} 1–{prev.day}, {prev.year}"
+    vs_y = f"YTD to {mon} {prev.day}, {prev.year}"
 
-    this_month = MONTHS[month - 1]
-    last = f"{year - 1} same period"
+    def per(a: float, n: float) -> float | None:
+        return a / n if n else None
 
-    ship_m, ship_m0 = mtd(ship, year, "n"), mtd(ship, year - 1, "n")
-    ship_y, ship_y0 = ytd(ship, year, "n"), ytd(ship, year - 1, "n")
-    rev_m = mtd(rev, year, "amount")
-    rev_y, rev_y0 = ytd(rev, year, "amount"), ytd(rev, year - 1, "amount")
-    new_y, new_y0 = ytd(new, year, "n"), ytd(new, year - 1, "n")
-    active_now = next((int(r["n"]) for r in active if int(r["yr"]) == year), 0)
+    y_now, y_prev = per(yld["amt_now"], yld["n_now"]), per(
+        yld["amt_prev"], yld["n_prev"]
+    )
 
     groups = [
         {
             "title": "Volume",
             "metrics": [
                 tile(
-                    f"Shipments · {this_month} to date",
-                    whole(ship_m),
-                    delta(ship_m, ship_m0, f"{this_month} {year - 1}"),
+                    f"Shipments · {mon} to date",
+                    whole(ship["mtd_now"]),
+                    delta(ship["mtd_now"], ship["mtd_prev"], vs_m),
                 ),
-                tile("Shipments · YTD", whole(ship_y), delta(ship_y, ship_y0, last)),
+                tile(
+                    "Shipments · YTD",
+                    whole(ship["ytd_now"]),
+                    delta(ship["ytd_now"], ship["ytd_prev"], vs_y),
+                ),
             ],
         },
         {
             "title": "Revenue",
             "metrics": [
-                tile(f"Invoiced · {this_month} to date", money(rev_m)),
-                tile("Invoiced · YTD", money(rev_y), delta(rev_y, rev_y0, last)),
+                tile(
+                    f"Invoiced · {mon} to date",
+                    money(rev["mtd_now"]),
+                    delta(rev["mtd_now"], rev["mtd_prev"], vs_m),
+                    "by invoice date",
+                ),
+                tile(
+                    "Invoiced · YTD",
+                    money(rev["ytd_now"]),
+                    delta(rev["ytd_now"], rev["ytd_prev"], vs_y),
+                    "by invoice date",
+                ),
                 tile(
                     "Yield per shipment · YTD",
-                    money(rev_y / ship_y) if ship_y else "unknown",
+                    money(y_now) if y_now is not None else "unknown",
+                    (
+                        delta(y_now, y_prev, vs_y)
+                        if y_now is not None and y_prev
+                        else None
+                    ),
+                    f"invoiced amount ÷ invoiced shipments ({whole(yld['n_now'])} shipped YTD)",
                 ),
             ],
         },
         {
             "title": "Shippers",
             "metrics": [
-                tile("Active shippers · YTD", whole(active_now)),
+                tile(
+                    "Active shippers · YTD",
+                    whole(active["ytd_now"]),
+                    delta(active["ytd_now"], active["ytd_prev"], vs_y),
+                    "funeral homes with ≥1 shipment",
+                ),
                 tile(
                     "New shippers · YTD",
-                    whole(new_y),
-                    delta(new_y, new_y0, last),
+                    whole(new["ytd_now"]),
+                    delta(new["ytd_now"], new["ytd_prev"], vs_y),
                     "first-ever shipment with CSI",
                 ),
             ],
@@ -361,15 +459,33 @@ def emit(run: Any, source: str) -> dict[str, Any]:
         "groups": groups,
         "notes": [
             (
-                "Shipments: hidden = 0, a deceased-information row present, counted "
-                "by shipment date — the published CSI definition."
+                "Shipments: hidden = 0, a deceased-information row present, counted by "
+                "shipment date — the published CSI definition."
+            ),
+            (
+                f"Every comparison is to the same span last year: through {mon} "
+                f"{prev.day}, {prev.year}. Shipments dated after today are not counted."
             ),
             "Revenue is invoiced amount by invoice date, so it lags shipments.",
-            "ALREADY PAID (8652) is excluded from every shipper count.",
             (
-                f"Month to date is day {today.day} of {this_month}; the prior-year "
-                "comparison uses the whole of that month, so early in a month it "
-                "reads low."
+                "Yield divides invoiced amount by the count of shipments in the window that "
+                "have an invoice, so numerator and denominator are the same bookings. "
+                "Recent shipments not yet invoiced are left out, not counted as $0."
+            ),
+            (
+                "Shipper = the shipping funeral home on the booking. ALREADY PAID (8652) "
+                "is excluded from every shipper count."
+            ),
+            (
+                "New and active shipper counts are by funeral-home record, not "
+                "deduplicated business. Of 2026's new shippers so far, 288 of 394 have "
+                "shipped once (145 of 274 in 2025), so part of the rise may be duplicate "
+                "or one-off records rather than new customers. Check before quoting it."
+            ),
+            (
+                "About 690 bookings have a shipment date that cannot be parsed or is "
+                "mistyped (e.g. year 2060); they fall outside every window. 26 of them "
+                "belong to 2026, so 2026 counts read slightly low."
             ),
         ],
     }

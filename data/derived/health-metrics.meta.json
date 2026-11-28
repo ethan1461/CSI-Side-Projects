@@ -1,0 +1,9 @@
+{
+  "script": "build_health_metrics.py",
+  "script_version": "1.0.0",
+  "run_at": "2026-11-28T22:59:17+00:00",
+  "source_key": "derived",
+  "groups": 2,
+  "tiles": 5,
+  "read_by": "CSI Health Dashboard mod"
+}

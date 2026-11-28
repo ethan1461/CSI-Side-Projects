@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "generated_at": "2026-11-28T22:59:17+00:00",
+  "as_of": "2026-08 (month end)",
+  "source": "published derived files (complete months)",
+  "source_key": "derived",
+  "script": "scripts/build_health_metrics.py v1.0.0",
+  "groups": [
+    {
+      "title": "Volume",
+      "metrics": [
+        {
+          "label": "Shipments \u00b7 Aug 2026",
+          "value": "874",
+          "delta": "+3.4% vs Aug 2025",
+          "tone": "up",
+          "note": ""
+        },
+        {
+          "label": "Shipments \u00b7 YTD through Aug",
+          "value": "7,451",
+          "delta": "+1.3% vs 2025 same period",
+          "tone": "up",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "title": "Revenue",
+      "metrics": [
+        {
+          "label": "Revenue \u00b7 Aug 2026",
+          "value": "$1.25M",
+          "delta": "",
+          "tone": "none",
+          "note": ""
+        },
+        {
+          "label": "Revenue \u00b7 YTD",
+          "value": "$10.03M",
+          "delta": "+4.4% vs 2025 same period",
+          "tone": "up",
+          "note": ""
+        },
+        {
+          "label": "Yield per shipment \u00b7 YTD",
+          "value": "$1,346",
+          "delta": "",
+          "tone": "none",
+          "note": ""
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Sep 2026 was dropped: it is far below the preceding run rate and looks like a partial month in the source export, not a real fall.",
+    "Complete months only \u2014 the latest closed month is Aug 2026.",
+    "No mid-month figure and no shipper counts from this source.",
+    "Run with --source oms on a machine with database access for both."
+  ]
+}

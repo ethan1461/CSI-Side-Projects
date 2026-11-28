@@ -2,84 +2,205 @@
 
 **For:** Cheryl Silvey (CEO), attending in person · Ethan joining remotely
 **Prepared:** 2026-11-28 · **Status: INTERNAL.** This document does not go to SCI.
-**Deck:** `https://claude.ai/artifact/DaFiggzjRm4uoA25vRanTH` — private until Ethan shares it.
-**Sources:** `reports/sci-footprint-strategy-2026-12.md`, `reports/sci-portal-pilot-evidence.md`,
-`reports/sci-relationship-evidence.md`. Every figure below is traceable to one of those.
+**Deck:** `https://claude.ai/artifact/DaFiggzjRm4uoA25vRanTH` — 13 slides, private until
+Ethan shares it. Every slide carries speaker notes written for the room.
+**Sources:** `reports/sci-footprint-strategy-2026-12.md`,
+`reports/sci-portal-pilot-evidence.md`, `reports/sci-relationship-evidence.md`,
+`data/derived/sci-revenue-by-year.csv`, `data/derived/sci-footprint-by-year.csv`,
+`data/derived/sci-avoided-fee-illustration.csv`.
 
 ---
 
-## The meeting in three lines
+## What they should walk out thinking
 
-1. **This is a review, not a pitch.** CSI is already an approved vendor, already on the
-   preferred list, already piloting. Access is not the problem. **Evidence is.**
-2. **The one thing to leave with: a named person at SCI who receives a monthly CSI
-   performance report.** Everything else is secondary.
-3. **The pilot is small — 13 bookings at 4 locations. Say that first, in our own words.**
-   An admission delivered first reads as control. The same admission extracted reads as a
-   problem.
+*"Cargo Sales has been an invaluable vendor, they keep improving, they're forward-looking,
+and we should do more with them — probably through the portal."*
+
+The deck is built to produce that in four moves: **the dollars** (they are bigger than
+anyone remembers), **what they haven't paid** (no booking fee, ever), **February's list with
+honest statuses** (almost nobody does this), and **three small decisions** that cost them
+almost nothing.
 
 ---
 
-## The four numbers, and the exact wording
+## 1. The dollars — lead with these
 
-| Say | Not |
+| Year | Spend with CSI | Locations shipping | Share of CSI's business |
+|---|---|---|---|
+| 2022 | $684,679 | 62 | 5.2% |
+| 2023 | $894,903 | 108 | 6.4% |
+| 2024 | $957,041 | 106 | 6.8% |
+| 2025 | $1,047,999 | 127 | 7.4% |
+| 2026 | $974,161 to 10 Nov | 138 | 7.8% |
+
+- **$4.56M over five years. $6.76M since 2016.**
+- **Revenue up every single year**, including 2024 when the location count dipped.
+- **~13% compound annual growth** since 2022.
+- 2026 annualises to about **$1.13M** — say "on track for", never "did".
+- They have gone from **5.2% of CSI to 7.8%**. CSI grew; they grew faster inside it.
+
+**If asked why 2026 looks lower than 2025:** it is ten months, not twelve, and it annualises
+above 2025. Say it in that order.
+
+**The share-of-CSI column is a judgment call.** It says "you matter to us," which is right
+for this room. It also tells a procurement person how much of CSI sits with one group. At
+7.8% that is not leverage, so I left it in — delete the column if Ethan disagrees, nothing
+else depends on it.
+
+---
+
+## 2. How the relationship evolved — the line that does the most work
+
+| | 2022 | Today |
+|---|---|---|
+| Locations shipping in the year | 62 | **138** |
+| Locations that have *ever* shipped | 62 | **248** |
+| Shipments in the year | 412 | **1,053** |
+| Annual spend | $685K | **$1.13M** annualised |
+
+> **"None of this came from a corporate agreement. It came from directors who tried us and
+> came back. Imagine what it looks like when corporate points at us on purpose."**
+
+**248 against 138 is the real argument.** A quarter of a thousand of their locations have
+used CSI at least once; only 138 did so this year. That gap is the business case for both
+the monthly report and the introductions.
+
+---
+
+## 3. What they haven't paid — and the one number that can be challenged
+
+**The unassailable half:** CSI has never charged a booking fee. They pay the air rate;
+routing, consulate work, apostilles, documentation, tracking and a named 24/7 agent are
+included. No model needed.
+
+**The illustration on the slide:** at a 10% booking fee, five years of their volume would
+have carried roughly **$410,000** in fees.
+
+| Input | Value | Standing |
+|---|---|---|
+| Their spend, 2022–2026 | $4,558,782 | **Established** — QuickBooks |
+| Air-rate share of a CSI invoice | 0.90 | **Not measured.** CSI has no invoice line-item split |
+| Competitor fee rate | 10% | **Assumption** — four observed 2026 Eagle's Wings quotes, not a rate card |
+
+Script: `scripts/sci_avoided_fee_illustration.py`. Full sensitivity is **$137K to $570K**
+across the plausible range, which is why the slide prints its method underneath.
+
+**How it could be wrong, and what to say.** If their procurement team holds a negotiated
+rate with another carrier, the real fee is different and could be lower. **Concede the
+method instantly if pushed:** *"That's our estimate from the quotes we've seen. The part
+that isn't an estimate is that we charged you nothing."*
+
+**Do not improvise a bigger number. Do not put it in writing anywhere without the method.**
+If Ethan would rather not carry an estimate into the room, delete the dark block on that
+slide — the first two lines are the stronger half anyway.
+
+---
+
+## 4. February's list, with honest statuses
+
+This slide earns more trust than any other, because three of six rows say "not built."
+
+| What was agreed | Owner | Where it stands |
+|---|---|---|
+| Air, ground, international PPW in one place | CSI | Quote, book, track are live. Three-view structure not built |
+| Portal linked to SCI single sign-on | CSI | **Not built.** Needs a name in their IT group |
+| Filtering by route | CSI | **Not built.** Next on the list |
+| **Lauren's report on top international shippers, to pick the pilot group** | **SCI** | **Never arrived — and it shows** |
+| LHT special services packaged (due 13 Feb) | CSI | One packaged consultation delivered for an LHT client in April. Our records go quiet after that |
+| Last-mile delivery of cremated remains | Both | Not started. CSI proposes to scope it in Q1 |
+
+**Say the misses out loud first:** *"Four of these are ours and we haven't finished them.
+Here they are anyway."* Owning them is what lets the one item in their column land without
+feeling like blame.
+
+**That item matters more than it looks.** The report was agreed in February, never arrived,
+and the consequence is visible: the pilot ended up in Las Vegas, Silver Spring and Los
+Angeles, while their highest-volume international chapels — the Florida ones — are not on
+the portal at all. **Nobody knows whether those chapels were onboarded and prefer the phone,
+or were never approached.** That list answers it, and it becomes the target list for
+Decision 2.
+
+**On LHT, say exactly what the row says and no more**, then ask what happened on their side.
+It is a real question — CSI's own records stop in April.
+
+---
+
+## 5. The portal pilot
+
+| | |
 |---|---|
-| "123 of your locations shipped with us in 2026" | — |
-| "About 1,198 bookings annualised — roughly a ninth of everything we move" | — |
-| **"Under three percent of the locations we have mapped"** | **"2.8%"** — we have not confirmed how many of the 4,439 are properties that ship remains. If challenged, agree the denominator needs confirming and offer to settle it in the first report |
-| "Four locations, thirteen bookings, seven people, since mid-September" | Any **percentage** of Dignity bookings that came through the portal |
+| Shipments booked in the portal | **13** |
+| Total charges on them | **$12,458** |
+| People on their teams booking | **7**, at least one more than once |
+| Locations | **4**, across three states |
+| Period | 15 Sep – 14 Nov 2026 |
 
-**The opening line that does the most work:** *"You are already about a ninth of everything we
-move, and we reach fewer than three in a hundred of your locations."* It is true, it is
-disarming, and it frames the meeting as how to make the second number look like the first.
+**What makes 13 land:** seven different people chose to self-serve, and at least one came
+back. That is adoption behaviour, not a trial.
 
----
+**Three things not to say.** No percentage of Dignity bookings that came through the portal
+— CSI's own two sources use different date windows, so any share figure would be wrong in
+the room. Not "going well" or "growing" — there is no baseline until Decision 1 exists. Not
+that the 13 are incremental — some may be phone bookings that changed channel.
 
-## The three things not to say
+Say **"total charges"**, not revenue. That is what the figure is until Donald ties it to
+invoices.
 
-These are hard lines, not preferences.
+**On document upload:** deliberately not live, pending the privacy review. That is judgment,
+not delay, and with a vendor leader it reads as judgment.
 
-1. **No portal share percentage.** Our own two sources disagree on the window — the admin
-   page shows 13 bookings to 14 November, the shipment history shows 15 flying in a
-   slightly different window. Any share figure would be wrong in the room.
-2. **No "going well", "growing", or "x% of bookings".** There is no baseline yet. That is
-   exactly what Decision 1 builds.
-3. **Nothing about revenue share, tiers, or rebates.** The tier schedule on the portal admin
-   page is **what CSI pays its software developer**, not an offer to SCI. It is a
-   confidential term of CSI's vendor agreement. It does not go near the room in any form.
-
-Two more, quieter:
-
-- **Do not raise the Honolulu location.** It is routed through National Mortuary Shipping,
-  who are among CSI's closest partners. That volume is not ours to move and raising it would
-  read as taking it from them.
-- **Do not commit to a response time or anything that reads as a service guarantee.** That is
-  a contract conversation.
+**Locations, if asked:** two Palm chapels in Las Vegas, Hines-Rinaldi in Silver Spring, one
+in Los Angeles. **Counts only — never name an individual who booked.**
 
 ---
 
-## The pilot script, if you want words
+## 6. Where the volume sits
 
-> "Here is what the pilot has produced, and where it is thin. Since mid-September, four of
-> your locations have booked thirteen shipments through the portal, from seven different
-> people on your teams. That is a small number against the volume we do together, and I would
-> rather say so. What we can do now is put every one of those bookings in front of you with a
-> reference you can check. What I cannot yet give you is the comparison — how those locations
-> book when they don't use the portal. The monthly report we would like to agree today gives
-> you both."
+- **Top ten locations are 57.9%** of their volume with CSI.
+- **Florida, Hawaii and Nevada are 78%.**
+- 248 locations have ever shipped; **under 3% of the 4,439 CSI has mapped.**
 
-**On document upload**, if it comes up: deliberately not live. We are not putting passports
-and death certificates into a system until the privacy review finishes. **That is judgment,
-not delay**, and with a vendor leader it reads as judgment.
+Say the last one as the opportunity: *"we're nowhere near most of your business, and that's
+the whole reason we're here."* Say **"of the locations we have mapped"** rather than a flat
+percentage — CSI has not confirmed how many of the 4,439 ship remains at all, so real
+penetration may be higher. If challenged, agree the denominator needs confirming and offer
+to settle it in the first report.
+
+**Do not read out the top ten unless asked.** One of the largest is routed through National
+Mortuary Shipping, among CSI's closest partners. That volume is not CSI's to move and stays
+off any target list.
 
 ---
 
-## The three decisions, and the fallback ladder
+## 7. Hard lines
 
-**Decision 1 — a named recipient for a monthly performance report.** Shipments and lanes by
-location, on-time performance, documentation turnaround, every escalation and how it resolved,
-and spend. Costs them one email address. Makes their own vendor review easier. Turns one
-meeting a year into twelve.
+1. **No portal share percentage.**
+2. **No "going well" / "growing" / "x% of bookings".**
+3. **Nothing about revenue share, tiers or rebates.** The tier schedule on the portal admin
+   page is what CSI pays its software developer — a confidential term of CSI's vendor
+   agreement, not an offer to SCI. It does not go near the room in any form.
+4. **No dates on single sign-on or route filtering.** Neither is scoped.
+5. **Last-mile is a proposal to scope, not an offer.** No revenue split, no pricing, no
+   commitment on the call. If they get enthusiastic: *"let us put a scoping note in front of
+   you in January."*
+6. **No response-time or service-level commitment.** That is a contract conversation.
+7. **Don't raise the Honolulu location.**
+
+---
+
+## 8. The four decisions, and the fallback ladder
+
+| | Decision | Owner | By when |
+|---|---|---|---|
+| 1 | A named recipient for the monthly performance report | Dignity | Today |
+| 2 | Lauren's international list, a standing placement, and introductions | Both | December |
+| 3 | The approval path for collecting notes from their directors | Dignity | Today |
+| 4 | A scoping note on last-mile delivery, for them to react to | **CSI** | January |
+
+**Decision 1 is the one that matters.** Shipments and lanes by location, on-time
+performance, documentation turnaround, every escalation and how it resolved, and spend.
+Costs them one email address. Makes their own vendor review easier. Turns one meeting a year
+into twelve.
 
 If they won't commit to monthly and corporate-wide, in order:
 
@@ -87,66 +208,49 @@ If they won't commit to monthly and corporate-wide, in order:
 2. Quarterly instead of monthly, any scope.
 3. **One report, one region, delivered in January**, cadence decided after they've seen it.
 
-**Rung 3 is the floor. Don't leave without it.** A single report delivered creates the
-precedent; the cadence is a conversation we win later with the artifact in hand.
+**Rung 3 is the floor. Don't leave without it.**
 
 > **Before the meeting Ethan must confirm the booking-level export exists.** If it doesn't,
 > open at quarterly and over-deliver. Promising monthly and missing month two is worse than
 > never offering.
 
-**Decision 2 — where the portal goes next.** Two concrete things: a standing placement
-wherever a director orders a vendor ("book through the portal, or call us"), and introductions
-to a named list of ten to twenty of their highest-volume locations. Top ten locations are
-57.9% of their volume with us; Florida, Hawaii and Nevada are 78%. **Ten locations moving
-matters more than four thousand being told.**
-
-If they offer a newsletter or bulletin mention, accept it as an addition and come back to
-these two.
-
-**Decision 3 — the approval path for director notes.** We'd like a few of the directors who
-used the portal to write a short note on how it went, and to show it to SCI. We only need to
-know the path — direct, or through a regional leader. We handle consent, and no family detail
-appears in anything.
-
-**And two things we're doing anyway, which need no approval:** documented second source for
-international and complex cases, and country playbooks for the destinations their locations
-actually ship to. Say "these we're doing regardless" — it makes Decision 1 look like part of a
-programme rather than a favour.
+**Row 4 is deliberately CSI's.** It is the only forward-looking commitment with a date, and
+it means they leave seeing CSI carry work too.
 
 ---
 
-## Questions you'll probably get
+## 9. Questions to expect
 
 | They ask | Answer |
 |---|---|
 | "How is the pilot going?" | Small, and here is the exact number. Then the ask. |
 | "Why did locations drop in 2024?" | We don't know yet. The monthly report would tell us both. |
-| "Can you do a rebate / better pricing?" | Not a conversation for today. Any pricing structure goes through Donald and Ethan first. **Don't improvise a number.** |
-| "Eagle's Wings told us they do one-call international" | Anyone can announce that. **Nobody else will hand you twelve audited months of their own performance.** That is the whole point of Decision 1. |
-| "Which of your locations are on the portal?" | Two Palm chapels in Las Vegas, Hines-Rinaldi in Silver Spring, one in Los Angeles. **Counts only — never a named booker.** |
-| "What about the Florida chapels?" | We don't know whether they were onboarded and prefer the phone, or were never onboarded. We'd like to find out, and that is part of Decision 2. |
+| "Can you do a rebate or better pricing?" | Not today. Any pricing structure goes through Donald and Ethan first. **Don't improvise a number.** |
+| "Where did the $410,000 come from?" | The method on the slide, conceded freely. Fall back to "we charged you nothing," which needs no model. |
+| "Eagle's Wings told us they do one-call international" | Anyone can announce that. **Nobody else will hand you twelve audited months of their own performance.** |
+| "Which locations are on the portal?" | Two Palm chapels in Las Vegas, Hines-Rinaldi, one in Los Angeles. Counts only. |
+| "What about the Florida chapels?" | We don't know whether they were onboarded and prefer the phone, or never approached. That's what Lauren's list answers. |
+| "When will single sign-on be ready?" | We haven't scoped it. Give us an IT contact and we'll come back with a date. |
 
 ---
 
-## Two things to confirm before 2 December
+## 10. Two things to confirm before Wednesday
 
-Both are one question each, and both change the meeting.
+Both are one question, and both change which meeting she is in.
 
-1. **Kyri or Alex:** which portal features are live in production today, and does any
-   per-location usage data exist. *(Draft already sitting in Ethan's Outlook.)*
-2. **Whether Pam's introductions to the pilot locations actually went out in August**, and to
-   which locations. **If they didn't, the pilot may never have formally started** — which is
-   still fine, but it turns the meeting from a review into a restart, and Ethan and Cheryl
-   need to know which conversation they're in before walking in.
+1. **Kyri or Alex** — which portal features are live in production today, and does any
+   per-location usage data exist. *(Draft already in Ethan's Outlook.)*
+2. **Whether Pam's introductions to the pilot locations actually went out in August**, and
+   to which locations. **If they didn't, the pilot may never have formally started** — which
+   is still fine, but it turns the meeting from a review into a restart.
 
-If #2 comes back "we don't know," the status line becomes: *"We think we're further along than
-we can prove. Here is what we owe you, and here is a date."* That survives. "The pilot is
+If #2 comes back "we don't know," the status line becomes: *"We think we're further along
+than we can prove. Here's what we owe you, and here's a date."* That survives. "The pilot is
 going well," followed by Pam checking, does not.
 
 ---
 
-## After the meeting
+## 11. After the meeting
 
-**Send a short note to everyone in the room the same day**, listing the three decisions as
-they were actually agreed, with dates and names. That note, not the meeting, is what makes
-January happen.
+**Send everyone in the room a short note the same day**, listing the decisions as actually
+agreed, with dates and names. That note, not the meeting, is what makes January happen.

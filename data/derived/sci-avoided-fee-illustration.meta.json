@@ -1,0 +1,24 @@
+{
+  "script": "sci_avoided_fee_illustration.py",
+  "script_version": "1.0.0",
+  "run_at": "2026-11-28T20:04:54+00:00",
+  "sources": [
+    "data/derived/sci-revenue-by-year.csv"
+  ],
+  "rows_in": 11,
+  "rows_out": 32,
+  "label": "[ILLUSTRATION]",
+  "headline": {
+    "window": "2022-2026 (2026 partial to 2026-11-10)",
+    "sci_revenue": 4558782.1,
+    "air_rate_share": 0.9,
+    "competitor_fee_rate": 0.1,
+    "avoided_fee": 410290.39
+  },
+  "assumptions": {
+    "air_rate_share": "share of a CSI invoice that is the carrier air rate. NOT MEASURED; CSI holds no invoice line-item split.",
+    "competitor_fee_rate": "CLAUDE.md 4.2 ASSUMPTION: ~10% of published rate, from four observed 2026 Eagle's Wings quotes. Not a rate card. Flag staleness before use.",
+    "diversion": "Every booking is assumed to have gone to a fee-charging competitor instead. Ethan's framing for the 2 December deck."
+  },
+  "external_use": "Approval-gated under CLAUDE.md 7.1 (savings figure and competitive comparison shown externally). Never quote without the method attached."
+}

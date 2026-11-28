@@ -1,0 +1,539 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>CSI Health</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #071a2e; --navy-2: #0d2742; --ink: #0a0f14; --bone: #f5f2ec;
+    --cyan: #0088b3; --sky: #8fd3e8; --gold: #e3b341;
+    --slate: #3a444e; --mute: #6a7480; --line: rgba(10,15,20,.14);
+    --up: #1a7f4b; --down: #b3452f;
+    --bg: var(--bone); --fg: var(--ink); --card: #fffdf8;
+    --rule: var(--line); --soft: var(--slate); --dim: var(--mute);
+    --sans: Archivo, "Helvetica Neue", Arial, sans-serif;
+    --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+  }
+  :root:not([data-theme="light"]) { }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #050d17; --fg: #f3f6f9; --card: #0c1a2b;
+      --rule: rgba(143,211,232,.18); --soft: #b9c9d8; --dim: #8296aa;
+      --up: #4ec98a; --down: #f08a6c;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #050d17; --fg: #f3f6f9; --card: #0c1a2b;
+    --rule: rgba(143,211,232,.18); --soft: #b9c9d8; --dim: #8296aa;
+    --up: #4ec98a; --down: #f08a6c;
+  }
+
+  * { box-sizing: border-box; }
+  body { margin:0; background: var(--bg); color: var(--fg); font-family: var(--sans);
+         -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: 1240px; margin: 0 auto; padding: 0 16px 96px; }
+
+  /* ---------- header ---------- */
+  header { background: var(--navy); color:#fff; position: relative; overflow: hidden; }
+  header .inner { max-width:1240px; margin:0 auto; padding: 34px 16px 30px; position:relative; z-index:1; }
+  .glow { position:absolute; inset:0; background:
+     radial-gradient(900px 360px at 86% -40%, rgba(0,136,179,.55), transparent 70%); }
+  .lock { display:flex; align-items:center; gap:14px; flex-wrap:wrap; }
+  .lock b { font-size:15px; font-weight:800; letter-spacing:.14em; text-transform:uppercase; }
+  .lock span { font-family: var(--mono); font-size:12px; letter-spacing:.18em;
+               text-transform:uppercase; color: var(--sky); }
+  h1 { margin:18px 0 0; font-size: clamp(32px, 6vw, 52px); font-weight:800;
+       letter-spacing:-.035em; line-height:1; }
+  .meta { margin-top:14px; display:flex; gap:10px 22px; flex-wrap:wrap;
+          font-family: var(--mono); font-size:12px; letter-spacing:.06em; color:#9fb7cd; }
+  .meta b { color:#fff; font-weight:500; }
+  .live { display:inline-flex; align-items:center; gap:7px; }
+  .dot { width:7px; height:7px; border-radius:50%; background:#4ec98a; }
+  .dot.stale { background: var(--gold); }
+  .dot.off { background:#7b8a99; }
+
+  /* ---------- groups ---------- */
+  .group { margin-top: 44px; }
+  .ghead { display:flex; align-items:baseline; gap:16px; padding-bottom:12px;
+           border-bottom:1px solid var(--rule); }
+  .ghead h2 { margin:0; font-family: var(--mono); font-size:12px; font-weight:500;
+              letter-spacing:.2em; text-transform:uppercase; color: var(--cyan); }
+  .ghead em { font-style:normal; font-size:12px; color: var(--dim); font-family: var(--mono); }
+
+  /* auto-fill, not auto-fit: a group of two keeps a tile's natural width instead
+     of stretching each one across half the page. */
+  .tiles { display:grid; gap:14px; margin-top:18px;
+           grid-template-columns: repeat(auto-fill, minmax(262px, 1fr)); }
+  .tile { appearance:none; text-align:left; width:100%; font:inherit; color:inherit;
+          background: var(--card); border:1px solid var(--rule); border-top:3px solid var(--cyan);
+          border-radius:3px; padding:20px 20px 18px; cursor:pointer; position:relative;
+          transition: transform .12s ease, box-shadow .12s ease, border-color .12s ease; }
+  .tile:hover, .tile:focus-visible { transform: translateY(-2px);
+          box-shadow: 0 8px 22px rgba(7,26,46,.13); border-color: var(--cyan); outline:none; }
+  .tile .v { font-size: clamp(34px, 5vw, 46px); font-weight:800; letter-spacing:-.04em;
+             line-height:1; display:block; }
+  .tile .l { margin-top:12px; font-family: var(--mono); font-size:12px; line-height:1.55;
+             letter-spacing:.03em; color: var(--dim); }
+  .tile .d { margin-top:12px; font-size:13px; font-weight:600; letter-spacing:-.01em; }
+  .d.up { color: var(--up); } .d.down { color: var(--down); }
+  .d.flat, .d.none { color: var(--dim); font-weight:500; }
+  .flag { margin-top:10px; display:inline-flex; align-items:center; gap:6px;
+          font-family: var(--mono); font-size:11px; letter-spacing:.06em;
+          text-transform:uppercase; color: var(--gold); }
+  .flag::before { content:""; width:5px; height:5px; background: var(--gold); border-radius:50%; }
+  .more { position:absolute; right:14px; bottom:12px; font-family:var(--mono);
+          font-size:11px; color: var(--dim); opacity:0; transition:opacity .12s; }
+  .tile:hover .more, .tile:focus-visible .more { opacity:1; }
+
+
+  /* ---------- charts ---------- */
+  :root { --s1: #007bc0; --s2: #c98b2e; }
+  .charts { display:grid; gap:20px; margin-top:18px;
+            grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)); }
+  .chart { background: var(--card); border:1px solid var(--rule); border-radius:3px;
+           padding:18px 18px 14px; }
+  .chead { display:flex; align-items:baseline; justify-content:space-between; gap:12px;
+           flex-wrap:wrap; margin-bottom:4px; }
+  .chead h3 { margin:0; font-size:15px; font-weight:700; letter-spacing:-.02em; }
+  .legend { display:flex; gap:14px; font-family:var(--mono); font-size:11px;
+            letter-spacing:.06em; color: var(--dim); }
+  .legend i { display:inline-block; width:14px; height:2px; vertical-align:middle;
+              margin-right:6px; }
+  .chart svg { display:block; width:100%; height:auto; overflow:visible; }
+  .grid line { stroke: var(--rule); stroke-width:1; }
+  .ax { font-family: var(--mono); font-size:10px; fill: var(--dim); }
+  .ln { fill:none; stroke-width:2; stroke-linejoin:round; stroke-linecap:round; }
+  .ln.s1 { stroke: var(--s1); } .ln.s2 { stroke: var(--s2); stroke-dasharray:4 3; }
+  .pt { r:4; stroke: var(--card); stroke-width:2; }
+  .pt.s1 { fill: var(--s1); } .pt.s2 { fill: var(--s2); }
+  .dlab { font-family: var(--mono); font-size:10px; font-weight:500; }
+  .dlab.s1 { fill: var(--s1); } .dlab.s2 { fill: var(--s2); }
+  .cross { stroke: var(--dim); stroke-width:1; stroke-dasharray:3 3; opacity:0; }
+  .cross.on { opacity:1; }
+  .tip { position:absolute; pointer-events:none; background: var(--navy); color:#fff;
+         font-family:var(--mono); font-size:11px; line-height:1.6; padding:8px 10px;
+         border-radius:3px; white-space:nowrap; opacity:0; transition:opacity .1s;
+         z-index:5; transform: translate(-50%, -115%); }
+  .tip.on { opacity:1; }
+  .cwrap { position:relative; }
+  .cfoot { margin-top:10px; display:flex; justify-content:space-between; gap:12px;
+           align-items:center; flex-wrap:wrap; }
+  .cnote { font-family:var(--mono); font-size:10px; color: var(--dim); flex:1; }
+  .tbtn { background:none; border:1px solid var(--rule); border-radius:2px;
+          font-family:var(--mono); font-size:10px; letter-spacing:.1em; text-transform:uppercase;
+          color: var(--dim); padding:5px 9px; cursor:pointer; }
+  .tbtn:hover { border-color: var(--cyan); color: var(--cyan); }
+  table.dv { width:100%; border-collapse:collapse; margin-top:12px; font-size:12px; }
+  table.dv th, table.dv td { text-align:right; padding:5px 7px; border-bottom:1px solid var(--rule); }
+  table.dv th:first-child, table.dv td:first-child { text-align:left; }
+  table.dv th { font-family:var(--mono); font-size:10px; letter-spacing:.08em;
+                text-transform:uppercase; color: var(--dim); font-weight:500; }
+
+  /* ---------- notes ---------- */
+  .notes { margin-top:52px; border-top:1px solid var(--rule); padding-top:22px; }
+  .notes h2 { margin:0 0 14px; font-family:var(--mono); font-size:12px; font-weight:500;
+              letter-spacing:.2em; text-transform:uppercase; color: var(--cyan); }
+  .notes li { font-size:14px; line-height:1.65; color: var(--soft); margin-bottom:10px; }
+  .notes ul { margin:0; padding-left:20px; }
+
+  /* ---------- drawer ---------- */
+  .scrim { position:fixed; inset:0; background:rgba(7,26,46,.45); opacity:0;
+           pointer-events:none; transition:opacity .16s; z-index:40; }
+  .scrim.on { opacity:1; pointer-events:auto; }
+  .drawer { position:fixed; top:0; right:0; bottom:0; width:min(460px, 100%);
+            background: var(--bg); border-left:1px solid var(--rule); z-index:50;
+            transform: translateX(100%); transition: transform .2s ease;
+            overflow-y:auto; padding:26px 24px 48px; }
+  .drawer.on { transform:none; }
+  .drawer .x { position:absolute; top:16px; right:16px; background:none; border:none;
+               font-family:var(--mono); font-size:12px; letter-spacing:.14em; color:var(--dim);
+               cursor:pointer; text-transform:uppercase; padding:6px; }
+  .drawer .eyebrow { font-family:var(--mono); font-size:11px; letter-spacing:.2em;
+                     text-transform:uppercase; color: var(--cyan); }
+  .drawer .big { font-size:56px; font-weight:800; letter-spacing:-.045em; line-height:1;
+                 margin:18px 0 0; }
+  .drawer h3 { margin:12px 0 0; font-size:18px; font-weight:600; letter-spacing:-.02em; }
+  .drawer .row { margin-top:22px; padding-top:16px; border-top:1px solid var(--rule); }
+  .drawer .k { font-family:var(--mono); font-size:11px; letter-spacing:.14em;
+               text-transform:uppercase; color: var(--dim); }
+  .drawer .t { margin-top:7px; font-size:14px; line-height:1.65; color: var(--soft); }
+
+  .empty { margin-top:60px; padding:30px; border:1px dashed var(--rule); border-radius:3px; }
+  .empty h2 { margin:0 0 10px; font-size:20px; font-weight:700; letter-spacing:-.02em; }
+  .empty p { margin:0 0 8px; font-size:14px; line-height:1.65; color: var(--soft); }
+  code { font-family:var(--mono); font-size:13px; background:rgba(0,136,179,.1);
+         padding:2px 6px; border-radius:2px; }
+  @media (max-width:560px){ .drawer{ width:100%; } header .inner{ padding:26px 16px 24px; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="glow"></div>
+  <div class="inner">
+    <div class="lock"><b>Cargo Sales International</b><span>Health</span></div>
+    <h1>Operating health</h1>
+    <div class="meta">
+      <span class="live"><i class="dot off" id="dot"></i><b id="fresh">connecting…</b></span>
+      <span>As of <b id="asof">—</b></span>
+      <span id="src">—</span>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div id="body"></div>
+  <div id="charts"></div>
+  <div class="notes" id="notesBox" hidden>
+    <h2>How these are built</h2>
+    <ul id="notes"></ul>
+  </div>
+</div>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-hidden="true">
+  <button class="x" id="close">Close</button>
+  <div id="dBody"></div>
+</aside>
+
+<script>
+(function () {
+  "use strict";
+
+  var el = function (id) { return document.getElementById(id); };
+  var make = function (tag, cls, text) {
+    var n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text !== undefined && text !== null) n.textContent = String(text);
+    return n;
+  };
+
+  var LAST = null;
+
+  function ago(iso) {
+    var t = Date.parse(iso || "");
+    if (!isFinite(t)) return { text: "build time unknown", stale: false };
+    var m = Math.floor((Date.now() - t) / 60000);
+    var text = m < 1 ? "updated just now"
+      : m < 60 ? "updated " + m + " minute" + (m === 1 ? "" : "s") + " ago"
+      : m < 2880 ? "updated " + Math.floor(m / 60) + " hour" + (Math.floor(m / 60) === 1 ? "" : "s") + " ago"
+      : "updated " + Math.floor(m / 1440) + " days ago";
+    return { text: text, stale: m > 720 };
+  }
+
+  function openDrawer(metric, group, doc) {
+    var d = el("dBody");
+    d.textContent = "";
+    d.appendChild(make("div", "eyebrow", group));
+    d.appendChild(make("div", "big", metric.value));
+    d.appendChild(make("h3", null, metric.label));
+
+    if (metric.delta) {
+      var dl = make("div", "row");
+      dl.appendChild(make("div", "k", "Against last year"));
+      var dv = make("div", "t " + ("d " + (metric.tone || "none")));
+      dv.className = "t";
+      dv.appendChild(make("span", "d " + (metric.tone || "none"), metric.delta));
+      dl.appendChild(dv);
+      d.appendChild(dl);
+    }
+    if (metric.note) {
+      var n = make("div", "row");
+      n.appendChild(make("div", "k", "How it is counted"));
+      n.appendChild(make("div", "t", metric.note));
+      d.appendChild(n);
+    }
+    if (metric.caution) {
+      var c = make("div", "row");
+      c.appendChild(make("div", "k", "Read with care"));
+      c.appendChild(make("div", "t", metric.caution));
+      d.appendChild(c);
+    }
+    var s = make("div", "row");
+    s.appendChild(make("div", "k", "Source"));
+    s.appendChild(make("div", "t", (doc.source || "unknown") + " · " + (doc.script || "")));
+    d.appendChild(s);
+
+    var a = make("div", "row");
+    a.appendChild(make("div", "k", "As of"));
+    a.appendChild(make("div", "t", doc.as_of || "unknown"));
+    d.appendChild(a);
+
+    el("scrim").classList.add("on");
+    el("drawer").classList.add("on");
+    el("drawer").setAttribute("aria-hidden", "false");
+    el("close").focus();
+  }
+
+  function shut() {
+    el("scrim").classList.remove("on");
+    el("drawer").classList.remove("on");
+    el("drawer").setAttribute("aria-hidden", "true");
+  }
+  el("scrim").addEventListener("click", shut);
+  el("close").addEventListener("click", shut);
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") shut(); });
+
+  function render(doc) {
+    LAST = doc;
+    var body = el("body");
+    body.textContent = "";
+
+    var groups = Array.isArray(doc.groups) ? doc.groups : [];
+    if (!groups.length) { renderEmpty("The snapshot holds no metrics yet."); return; }
+
+    var f = ago(doc.generated_at);
+    el("fresh").textContent = f.text;
+    el("dot").className = "dot " + (f.stale ? "stale" : "");
+    el("asof").textContent = doc.as_of || "—";
+    el("src").textContent = doc.source || "—";
+
+    groups.forEach(function (g) {
+      var sec = make("section", "group");
+      var h = make("div", "ghead");
+      h.appendChild(make("h2", null, g.title || "Metrics"));
+      var count = (g.metrics || []).length;
+      h.appendChild(make("em", null, count + (count === 1 ? " measure" : " measures")));
+      sec.appendChild(h);
+
+      var grid = make("div", "tiles");
+      (g.metrics || []).forEach(function (m) {
+        var t = make("button", "tile");
+        t.type = "button";
+        t.appendChild(make("span", "v", m.value));
+        t.appendChild(make("div", "l", m.label));
+        if (m.delta) t.appendChild(make("div", "d " + (m.tone || "none"), m.delta));
+        if (m.caution) t.appendChild(make("div", "flag", "read with care"));
+        t.appendChild(make("div", "more", "details →"));
+        t.addEventListener("click", function () { openDrawer(m, g.title || "", doc); });
+        grid.appendChild(t);
+      });
+      sec.appendChild(grid);
+      body.appendChild(sec);
+    });
+
+    renderCharts(doc);
+
+    var notes = Array.isArray(doc.notes) ? doc.notes : [];
+    var box = el("notesBox");
+    var list = el("notes");
+    list.textContent = "";
+    if (notes.length) {
+      notes.forEach(function (n) { list.appendChild(make("li", null, n)); });
+      box.hidden = false;
+    } else { box.hidden = true; }
+  }
+
+
+  // ---------- charts ----------
+  // Two measures of different scale get two charts, never one dual axis.
+  var SV = "http://www.w3.org/2000/svg";
+  function sv(tag, attrs) {
+    var n = document.createElementNS(SV, tag);
+    for (var k in attrs) if (attrs[k] !== null && attrs[k] !== undefined) n.setAttribute(k, attrs[k]);
+    return n;
+  }
+  function fmtVal(v, fmt) {
+    if (v === null || v === undefined) return "—";
+    if (fmt === "money") {
+      if (Math.abs(v) >= 1e6) return "$" + (v / 1e6).toFixed(2) + "M";
+      if (Math.abs(v) >= 1e4) return "$" + Math.round(v / 1e3) + "K";
+      return "$" + Math.round(v).toLocaleString();
+    }
+    return Math.round(v).toLocaleString();
+  }
+
+  function drawChart(spec) {
+    var W = 560, H = 210, L = 46, R = 46, T = 14, B = 26;
+    var months = spec.months || [];
+    var A = (spec.current || {}).values || [];
+    var Bv = (spec.prior || {}).values || [];
+    var all = A.concat(Bv).filter(function (v) { return typeof v === "number"; });
+    if (!all.length) return null;
+    var max = Math.max.apply(null, all), min = 0;
+    var pad = (max - min) * 0.12 || 1;
+    var hi = max + pad;
+
+    var x = function (i) { return L + (i * (W - L - R)) / Math.max(1, months.length - 1); };
+    var y = function (v) { return T + (H - T - B) * (1 - (v - min) / (hi - min)); };
+
+    var card = make("div", "chart");
+    var head = make("div", "chead");
+    head.appendChild(make("h3", null, spec.title || "Trend"));
+    var lg = make("div", "legend");
+    [["s1", (spec.current || {}).label], ["s2", (spec.prior || {}).label]].forEach(function (p) {
+      var sp = make("span");
+      var i = document.createElement("i");
+      i.style.background = p[0] === "s1" ? "var(--s1)" : "var(--s2)";
+      sp.appendChild(i);
+      sp.appendChild(document.createTextNode(p[1] || ""));
+      lg.appendChild(sp);
+    });
+    head.appendChild(lg);
+    card.appendChild(head);
+
+    var wrap = make("div", "cwrap");
+    var svg = sv("svg", { viewBox: "0 0 " + W + " " + H, role: "img" });
+    svg.appendChild(sv("title", {})).textContent = spec.title || "Trend";
+
+    var g = sv("g", { class: "grid" });
+    for (var t = 0; t <= 3; t++) {
+      var vv = min + ((hi - min) * t) / 3;
+      g.appendChild(sv("line", { x1: L, x2: W - R, y1: y(vv), y2: y(vv) }));
+      var lab = sv("text", { x: L - 8, y: y(vv) + 3, class: "ax", "text-anchor": "end" });
+      lab.textContent = fmtVal(vv, spec.fmt);
+      g.appendChild(lab);
+    }
+    svg.appendChild(g);
+
+    months.forEach(function (m, i) {
+      if (i % 2) return;
+      var tx = sv("text", { x: x(i), y: H - 6, class: "ax", "text-anchor": "middle" });
+      tx.textContent = m;
+      svg.appendChild(tx);
+    });
+
+    function path(vals, cls) {
+      var d = "", open = false;
+      vals.forEach(function (v, i) {
+        if (typeof v !== "number") { open = false; return; }
+        d += (open ? "L" : "M") + x(i).toFixed(1) + " " + y(v).toFixed(1) + " ";
+        open = true;
+      });
+      if (d) svg.appendChild(sv("path", { d: d.trim(), class: "ln " + cls }));
+    }
+    path(Bv, "s2");
+    path(A, "s1");
+
+    // Direct labels at each line's last point — identity is never colour alone,
+    // and they are the relief the contrast warning asks for.
+    [[A, "s1", (spec.current || {}).label], [Bv, "s2", (spec.prior || {}).label]].forEach(function (p) {
+      var vals = p[0], last = -1;
+      vals.forEach(function (v, i) { if (typeof v === "number") last = i; });
+      if (last < 0) return;
+      svg.appendChild(sv("circle", { cx: x(last), cy: y(vals[last]), class: "pt " + p[1] }));
+      var tl = sv("text", { x: x(last) + 8, y: y(vals[last]) + 3, class: "dlab " + p[1] });
+      tl.textContent = p[2] || "";
+      svg.appendChild(tl);
+    });
+
+    var cl = sv("line", { class: "cross", y1: T, y2: H - B, x1: 0, x2: 0 });
+    svg.appendChild(cl);
+    wrap.appendChild(svg);
+
+    var tip = make("div", "tip");
+    wrap.appendChild(tip);
+
+    svg.addEventListener("mousemove", function (ev) {
+      var box = svg.getBoundingClientRect();
+      var px = ((ev.clientX - box.left) / box.width) * W;
+      var i = Math.round(((px - L) / (W - L - R)) * (months.length - 1));
+      if (i < 0 || i >= months.length) return;
+      cl.setAttribute("x1", x(i)); cl.setAttribute("x2", x(i));
+      cl.setAttribute("class", "cross on");
+      tip.textContent = months[i] + " · " + ((spec.current || {}).label || "") + " " +
+        fmtVal(A[i], spec.fmt) + " · " + ((spec.prior || {}).label || "") + " " +
+        fmtVal(Bv[i], spec.fmt);
+      tip.style.left = ((x(i) / W) * 100) + "%";
+      tip.style.top = (T + 4) + "px";
+      tip.classList.add("on");
+    });
+    svg.addEventListener("mouseleave", function () {
+      tip.classList.remove("on"); cl.setAttribute("class", "cross");
+    });
+    card.appendChild(wrap);
+
+    var foot = make("div", "cfoot");
+    foot.appendChild(make("div", "cnote", spec.source || ""));
+    var btn = make("button", "tbtn", "Table");
+    btn.type = "button";
+    var tbl = null;
+    btn.addEventListener("click", function () {
+      if (tbl) { tbl.remove(); tbl = null; btn.textContent = "Table"; return; }
+      tbl = document.createElement("table");
+      tbl.className = "dv";
+      var hr = tbl.insertRow();
+      ["Month", (spec.current || {}).label || "", (spec.prior || {}).label || ""].forEach(function (h) {
+        var th = document.createElement("th"); th.textContent = h; hr.appendChild(th);
+      });
+      months.forEach(function (m, i) {
+        var r = tbl.insertRow();
+        [m, fmtVal(A[i], spec.fmt), fmtVal(Bv[i], spec.fmt)].forEach(function (v) {
+          r.insertCell().textContent = v;
+        });
+      });
+      card.appendChild(tbl);
+      btn.textContent = "Hide table";
+    });
+    foot.appendChild(btn);
+    card.appendChild(foot);
+
+    if (spec.caution) card.appendChild(make("div", "cnote", spec.caution));
+    return card;
+  }
+
+  function renderCharts(doc) {
+    var box = el("charts");
+    box.textContent = "";
+    var list = Array.isArray(doc.series) ? doc.series : [];
+    if (!list.length) return;
+    var sec = make("section", "group");
+    var h = make("div", "ghead");
+    h.appendChild(make("h2", null, "Change over time"));
+    h.appendChild(make("em", null, "hover for a month · table view beside each"));
+    sec.appendChild(h);
+    var grid = make("div", "charts");
+    list.forEach(function (sp) { var c = drawChart(sp); if (c) grid.appendChild(c); });
+    sec.appendChild(grid);
+    box.appendChild(sec);
+  }
+
+  function renderEmpty(why) {
+    el("fresh").textContent = "no data";
+    el("dot").className = "dot off";
+    var body = el("body");
+    body.textContent = "";
+    el("charts").textContent = "";
+    var e = make("div", "empty");
+    e.appendChild(make("h2", null, "No figures yet"));
+    e.appendChild(make("p", null, why));
+    var p = make("p");
+    p.appendChild(document.createTextNode("Run "));
+    p.appendChild(make("code", null, "python3 export_health_metrics.py --emit"));
+    p.appendChild(document.createTextNode(" in a session with database access and send the JSON back."));
+    e.appendChild(p);
+    e.appendChild(make("p", null,
+      "This page never shows a figure it cannot source. An empty dashboard is the honest state."));
+    body.appendChild(e);
+    el("notesBox").hidden = true;
+  }
+
+  renderEmpty("Waiting for the first snapshot.");
+
+  if (window.claude && typeof window.claude.use === "function") {
+    window.claude.use("db").then(function (db) {
+      if (!db) { renderEmpty("Live data is not available in this view."); return; }
+      db.doc("dashboard/current").onSnapshot(
+        function (snap) {
+          if (!snap.exists) { renderEmpty("No snapshot has been written yet."); return; }
+          render(snap.data() || {});
+        },
+        function () { renderEmpty("The live connection stopped. Reload to try again."); }
+      );
+      setInterval(function () {
+        if (LAST) {
+          var f = ago(LAST.generated_at);
+          el("fresh").textContent = f.text;
+          el("dot").className = "dot " + (f.stale ? "stale" : "");
+        }
+      }, 60000);
+    }).catch(function () { renderEmpty("Live data could not be reached."); });
+  } else {
+    renderEmpty("Live data is not available in this view.");
+  }
+})();
+</script>
+</body>
+</html>

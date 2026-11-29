@@ -1,4 +1,4 @@
-its_ebitda_margin,revenue_per_shipment,standalone_value_per_shipment,synergy_value_per_shipment,target_price_per_shipment,walk_away_per_shipment,all_in_cost_per_shipment
-low (5%),1347.44,336.86,337.099,437.9897,673.959,807.5612759999999
-base (11%),1347.44,741.092,337.099,842.2216999999999,1078.191,1244.1318359999998
-high (18%),1347.44,1212.696,337.099,1313.8256999999999,1549.795,1753.464156
+its_ebitda_margin,revenue_per_shipment,standalone_value_per_shipment,synergy_value_per_shipment,target_price_per_shipment,walk_away_per_shipment,economic_cost_per_shipment,headroom_per_shipment
+low (5%),1347.44,336.86,337.099,437.9897,673.959,657.9897,15.969300000000047
+base (11%),1347.44,741.092,337.099,842.2216999999999,1078.191,1062.2217,15.969300000000047
+high (18%),1347.44,1212.696,337.099,1313.8256999999999,1549.795,1533.8256999999999,15.969300000000047

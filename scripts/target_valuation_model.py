@@ -29,7 +29,7 @@ is one edit and one command.
 Inputs
 ------
   data/derived/annual-totals.csv   CSI revenue / bookings / yield (read, for provenance)
-  constants in this file           every target and market assumption, labelled
+  constants in this file           every target and market assumption, labeled
 
 Outputs
 -------
@@ -48,7 +48,7 @@ from __future__ import annotations
 
 import json
 from dataclasses import dataclass, field, replace
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from pathlib import Path
 from typing import Final
 
@@ -347,14 +347,20 @@ TARGETS: Final[tuple[Target, ...]] = (
         "read is right it sits about 40 miles from IAD, a CSI gateway with agents but "
         "no pickup.",
         red_flags=(
-            "Identified from a single trade-directory listing. No website, no "
-            "registry record, no independent confirmation.",
-            "Listed city and ZIP code contradict each other — we do not know what "
-            "state it is in.",
+            (
+                "Identified from a single trade-directory listing. No website, no "
+                "registry record, no independent confirmation."
+            ),
+            (
+                "Listed city and ZIP code contradict each other — we do not know what "
+                "state it is in."
+            ),
             "'Over 30 years' is self-reported and undated.",
-            "The merchandise line (air trays, Ziegler boxes) is a different business "
-            "with inventory and its own margin. It must not be valued as brokerage "
-            "spread.",
+            (
+                "The merchandise line (air trays, Ziegler boxes) is a different business "
+                "with inventory and its own margin. It must not be valued as brokerage "
+                "spread."
+            ),
         ),
     ),
     Target(
@@ -391,14 +397,22 @@ TARGETS: Final[tuple[Target, ...]] = (
         "paperwork. Buys volume, not capability — which is what CSI wants, but it adds "
         "nothing to what CSI can sell.",
         red_flags=(
-            "EXISTENCE NOT CONFIRMED. Four public-record searches this session found "
-            "nothing. The single source is about twelve years old.",
-            "A Miami-overlapping combination of two direct competitors is the most "
-            "antitrust-sensitive deal shape on the list.",
-            "A 60-year family business is where founder dependence and a family veto "
-            "bite hardest.",
-            "No digital footprint: the customers may transfer while their history "
-            "does not.",
+            (
+                "EXISTENCE NOT CONFIRMED. Four public-record searches this session found "
+                "nothing. The single source is about twelve years old."
+            ),
+            (
+                "A Miami-overlapping combination of two direct competitors is the most "
+                "antitrust-sensitive deal shape on the list."
+            ),
+            (
+                "A 60-year family business is where founder dependence and a family veto "
+                "bite hardest."
+            ),
+            (
+                "No digital footprint: the customers may transfer while their history "
+                "does not."
+            ),
         ),
     ),
     Target(
@@ -435,11 +449,15 @@ TARGETS: Final[tuple[Target, ...]] = (
         "rules to encode and a platform change at an unknown price. Desk saving set to "
         "zero because CSI's desk cannot run this work today.",
         red_flags=(
-            "Cuba sanctions and licensing exposure entirely unassessed. Hard gate "
-            "before anything else.",
+            (
+                "Cuba sanctions and licensing exposure entirely unassessed. Hard gate "
+                "before anything else."
+            ),
             "Smallest volume on the list, because the corridor itself is small.",
-            "Its value is a rulebook, so paying the seller out of future profit "
-            "breaks down here worse than anywhere.",
+            (
+                "Its value is a rulebook, so paying the seller out of future profit "
+                "breaks down here worse than anywhere."
+            ),
             "Regulatory cost to serve could be material and has never been measured.",
         ),
     ),
@@ -471,8 +489,10 @@ TARGETS: Final[tuple[Target, ...]] = (
         red_flags=(
             "Nothing is known about it on any criterion. It is not a buy candidate.",
             "A book won through paid search is the least sticky book available.",
-            "The low earnings case is set to zero because a heavy paid-search "
-            "spender may have no profit at all.",
+            (
+                "The low earnings case is set to zero because a heavy paid-search "
+                "spender may have no profit at all."
+            ),
         ),
     ),
     Target(
@@ -496,11 +516,13 @@ TARGETS: Final[tuple[Target, ...]] = (
         scores={},
         unscored=tuple(SCORE_WEIGHTS),
         notes="As D1. The volume proxy is scaled to its lower impression share, which "
-        "is itself a weak proxy for volume and is labelled as one.",
+        "is itself a weak proxy for volume and is labeled as one.",
         red_flags=(
             "Nothing is known about it on any criterion. It is not a buy candidate.",
-            "Impression share is an advertising measure with no established "
-            "relationship to shipment volume.",
+            (
+                "Impression share is an advertising measure with no established "
+                "relationship to shipment volume."
+            ),
         ),
     ),
 )
@@ -585,7 +607,9 @@ def platform_revenue_share(annual_portal_revenue: float) -> float:
     Testable against the contract's own worked example: $2,800,000 -> $73,000.
     """
     if annual_portal_revenue < 0:
-        raise ValueError(f"portal revenue must be non-negative, got {annual_portal_revenue}")
+        raise ValueError(
+            f"portal revenue must be non-negative, got {annual_portal_revenue}"
+        )
     owed = 0.0
     lower = 0.0
     for upper, rate in PLATFORM_SHARE_TIERS:
@@ -597,7 +621,9 @@ def platform_revenue_share(annual_portal_revenue: float) -> float:
     return owed
 
 
-def incremental_platform_cost(acquired_revenue: float, portal_migration: float) -> float:
+def incremental_platform_cost(
+    acquired_revenue: float, portal_migration: float
+) -> float:
     """Platform charge on an ACQUIRED book, at the top marginal rate.
 
     CSI's own portal revenue already consumes the lower tiers, so each acquired
@@ -612,14 +638,19 @@ def blended_gross_margin(intl_share: float) -> float:
     """CSI's own rate-card gross margin blended at a target's international share."""
     if not 0.0 <= intl_share <= 1.0:
         raise ValueError(f"intl_share must be in [0,1], got {intl_share}")
-    return intl_share * CSI_GROSS_MARGIN_INTL + (1.0 - intl_share) * CSI_GROSS_MARGIN_DOMESTIC
+    return (
+        intl_share * CSI_GROSS_MARGIN_INTL
+        + (1.0 - intl_share) * CSI_GROSS_MARGIN_DOMESTIC
+    )
 
 
 def synergy_components(t: Target, volume: float) -> dict[str, float]:
     """Run-rate annual synergy EBITDA available to CSI and only to CSI, before haircut."""
     carrier = volume * t.carrier_rerate_per_shipment
     desk = volume * t.desk_saving_per_shipment
-    crosssell = t.crosssell_shipments_annual * CSI_REVENUE_PER_SHIPMENT * CSI_EBITDA_MARGIN
+    crosssell = (
+        t.crosssell_shipments_annual * CSI_REVENUE_PER_SHIPMENT * CSI_EBITDA_MARGIN
+    )
     gross = carrier + desk + crosssell + t.overhead_elimination_annual
     return {
         "carrier_rerate": carrier,
@@ -671,7 +702,9 @@ def price_target(
     vol = t.volume_base if volume is None else volume
     marg = t.ebitda_margin_base if ebitda_margin is None else ebitda_margin
     mult = MULTIPLE_APPLIED["mid"] if multiple is None else multiple
-    portal = PORTAL_MIGRATION_RATE_BASE if portal_migration is None else portal_migration
+    portal = (
+        PORTAL_MIGRATION_RATE_BASE if portal_migration is None else portal_migration
+    )
 
     revenue = vol * t.revenue_per_shipment
     standalone_ebitda = revenue * marg
@@ -686,8 +719,14 @@ def price_target(
 
     txn = max(target_price * TRANSACTION_COST_PCT, TRANSACTION_COST_FLOOR)
     integ = max(vol * INTEGRATION_COST_PER_SHIPMENT, INTEGRATION_COST_FLOOR)
+    # The holdback is part of the purchase price, deferred — NOT an extra cost.
+    # Working capital is cash funded at closing against a recoverable asset —
+    # also not a cost. Adding either to "cost to acquire" overstates it, and
+    # the economic test below deliberately excludes both.
     holdback = target_price * RETENTION_HOLDBACK_PCT
     nwc = revenue * WORKING_CAPITAL_PCT_OF_REVENUE
+    economic_cost = target_price + txn + integ
+    cash_at_close = target_price - holdback + txn + integ + nwc
 
     return {
         "volume": vol,
@@ -706,12 +745,18 @@ def price_target(
         "overpay_if_synergy_fails": target_price - standalone_value,
         "transaction_costs": txn,
         "integration_cost": integ,
-        "retention_holdback": holdback,
-        "working_capital_funded": nwc,
-        "all_in_cost_at_target_price": target_price + txn + integ + holdback + nwc,
-        "all_in_vs_headline": (target_price + txn + integ + holdback + nwc) / target_price
-        if target_price > 0
-        else float("nan"),
+        "retention_holdback_part_of_price": holdback,
+        "working_capital_funded_recoverable": nwc,
+        # The two numbers a CEO and CFO actually need, kept separate on purpose.
+        "economic_cost": economic_cost,
+        "cash_at_close": cash_at_close,
+        "deal_costs_pct_of_price": (
+            (txn + integ) / target_price if target_price > 0 else float("nan")
+        ),
+        # The test that decides whether the deal is worth doing at all:
+        # value ceiling less everything CSI gives up to get there.
+        "headroom_at_target_price": walk_away - economic_cost,
+        "clears_its_own_costs": 1.0 if walk_away > economic_cost else 0.0,
     }
 
 
@@ -760,9 +805,13 @@ def summarize(t: Target) -> dict[str, float | str]:
         "target_price_base": base["target_price"],
         "walk_away_ceiling_base": base["walk_away_ceiling"],
         "overpay_if_synergy_fails": base["overpay_if_synergy_fails"],
-        "all_in_cost_base": base["all_in_cost_at_target_price"],
-        "all_in_vs_headline": base["all_in_vs_headline"],
-        "implied_multiple_at_target_price": base["target_price"] / e if e > 0 else float("nan"),
+        "economic_cost_base": base["economic_cost"],
+        "cash_at_close_base": base["cash_at_close"],
+        "deal_costs_pct_of_price": base["deal_costs_pct_of_price"],
+        "headroom_at_target_price": base["headroom_at_target_price"],
+        "implied_multiple_at_target_price": (
+            base["target_price"] / e if e > 0 else float("nan")
+        ),
     }
 
 
@@ -863,7 +912,8 @@ def unit_card() -> list[dict[str, float | str]]:
                 "synergy_value_per_shipment": p["synergy_value"] / 1000.0,
                 "target_price_per_shipment": p["target_price"] / 1000.0,
                 "walk_away_per_shipment": p["walk_away_ceiling"] / 1000.0,
-                "all_in_cost_per_shipment": p["all_in_cost_at_target_price"] / 1000.0,
+                "economic_cost_per_shipment": p["economic_cost"] / 1000.0,
+                "headroom_per_shipment": p["headroom_at_target_price"] / 1000.0,
             }
         )
     return rows
@@ -898,7 +948,9 @@ def csi_level_dcf(w: WaccInputs) -> list[dict[str, float]]:
     """The one DCF, at CSI level, where every input is a measured CSI number."""
     wacc = w.wacc
     if wacc <= CSI_TERMINAL_GROWTH:
-        raise ValueError(f"WACC {wacc:.4f} must exceed terminal growth {CSI_TERMINAL_GROWTH}")
+        raise ValueError(
+            f"WACC {wacc:.4f} must exceed terminal growth {CSI_TERMINAL_GROWTH}"
+        )
     rows: list[dict[str, float]] = []
     prev_rev = CSI_REVENUE_RUN_RATE
     for i in range(1, CSI_FORECAST_YEARS + 1):
@@ -955,7 +1007,7 @@ SOURCES: Final[list[str]] = [
     "reports/carrier-margin-resolved.md",
     "reports/the-25m-gap.md",
     "reports/freightflow-agreement-review.md (Ex. C 5.1(b)-(c) revenue share tiers)",
-    "scripts/target_valuation_model.py (constants, each labelled)",
+    "scripts/target_valuation_model.py (constants, each labeled)",
 ]
 
 NOTE: Final[str] = (
@@ -972,10 +1024,10 @@ def _write(df: pd.DataFrame, stem: str, note: str = NOTE) -> None:
     df.to_csv(path, index=False)
     meta = {
         "source_files": SOURCES,
-        "output_rows": int(len(df)),
+        "output_rows": len(df),
         "script": "scripts/target_valuation_model.py",
         "script_version": SCRIPT_VERSION,
-        "run_timestamp": datetime.now(timezone.utc).isoformat(),
+        "run_timestamp": datetime.now(UTC).isoformat(),
         "dropped_identifier_columns": [],
         "contains_decedent_data": False,
         "note": note,
@@ -988,7 +1040,9 @@ def main() -> None:
     annual = REPO / "data" / "derived" / "annual-totals.csv"
     if annual.exists():
         hist = pd.read_csv(annual)
-        print(f"read {annual.name}: {len(hist)} rows (provenance for CSI unit economics)")
+        print(
+            f"read {annual.name}: {len(hist)} rows (provenance for CSI unit economics)"
+        )
 
     print(
         f"contract check: platform share on $2,800,000 portal revenue = "
@@ -1031,14 +1085,17 @@ def main() -> None:
             f"standalone {r.proxy_value_base/1e3:6.0f}  "
             f"target {r.target_price_base/1e3:6.0f}  "
             f"ceiling {r.walk_away_ceiling_base/1e3:6.0f}  "
-            f"all-in {r.all_in_cost_base/1e3:6.0f}  "
+            f"econ cost {r.economic_cost_base/1e3:6.0f}  "
+            f"headroom {r.headroom_at_target_price/1e3:6.0f}  "
             f"({r.implied_multiple_at_target_price:.1f}x)"
         )
 
     print("\n--- what moves the price most ---")
     for key, grp in sens.groupby("target", sort=False):
         for row in grp.head(2).itertuples():
-            print(f"{key:14s} {row.driver:42s} {row.swing_pct_of_base:6.0%} of base price")
+            print(
+                f"{key:14s} {row.driver:42s} {row.swing_pct_of_base:6.0%} of base price"
+            )
 
     print("\n--- CSI-level DCF (internal planning only) ---")
     for r in pd.DataFrame(dcf_rows).itertuples():

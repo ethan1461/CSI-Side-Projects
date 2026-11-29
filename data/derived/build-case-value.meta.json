@@ -6,12 +6,12 @@
     "reports/carrier-margin-resolved.md",
     "reports/the-25m-gap.md",
     "reports/freightflow-agreement-review.md (Ex. C 5.1(b)-(c) revenue share tiers)",
-    "scripts/target_valuation_model.py (constants, each labelled)"
+    "scripts/target_valuation_model.py (constants, each labeled)"
   ],
   "output_rows": 3,
   "script": "scripts/target_valuation_model.py",
   "script_version": "2.0.0",
-  "run_timestamp": "2026-11-29T02:31:04.197267+00:00",
+  "run_timestamp": "2026-11-29T02:41:32.946389+00:00",
   "dropped_identifier_columns": [],
   "contains_decedent_data": false,
   "note": "PRE-CONTACT FRAMEWORK. No target has supplied financials and no private intel exists (confirmed 2026-11-29). Every volume and margin input is [ESTIMATE] or [ASSUMPTION] with its basis in the script constants. No per-target DCF, by decision. These are ranges, not prices. CLAUDE.md 7.3, 7.5."

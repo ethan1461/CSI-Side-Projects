@@ -1,0 +1,6 @@
+key,name,score,coverage,same_work_we_already_do,volume_we_can_keep,owner_likely_to_sell,extends_what_we_can_sell,records_we_can_lift,easy_to_absorb,margin_mix
+above,ABOVE Intl,75.0,1.0,5,3,4,4,2,3,4
+pierson,Pierson,74.0,1.0,5,4,5,1,1,4,5
+lanacional,La Nacional,58.0,1.0,2,4,3,4,1,2,5
+domain_d1,Advertiser D1,,0.0,,,,,,,
+domain_d2,Advertiser D2,,0.0,,,,,,,

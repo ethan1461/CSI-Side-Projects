@@ -1,40 +1,44 @@
-"""Acquisition target valuation model — DCF, comps, precedents, synergies, cost to acquire.
+"""Acquisition target valuation model — proxy value ranges, comps, precedents, synergies, cost to acquire.
 
 Purpose
 -------
-No acquisition target in CSI's pipeline has supplied financials, and none will
-before contact. This model therefore does NOT value a target's reported
-earnings. It values a *volume proxy*: an estimated number of annual shipments,
-converted to revenue, gross margin and EBITDA using CSI's own measured unit
-economics, and then valued three ways.
+No target in CSI's pipeline has supplied financials, and none will before
+contact. No private intel exists either (confirmed by Ethan, 2026-11-29). So
+this model does NOT value reported earnings and it does NOT run a per-target
+discounted cash flow — a DCF on a private company with no published numbers is
+a chain of invented inputs wearing a model's clothes (Ethan's decision,
+2026-11-29: "dont need them").
 
-Every input is a named constant with a source or an explicit assumption basis
-in `ASSUMPTION_BASIS`. Nothing is hardcoded inside a function. Change a number
-in one place and re-run; the question "what if the volume is 2,500 not 1,400"
-takes one edit and one command.
+What it does instead:
 
-The model's central output is NOT a price. It is three prices per target:
+  1. Builds each target's earnings from an observable VOLUME PROXY:
+     estimated annual shipments x revenue per shipment x margin, benchmarked
+     against CSI's own measured unit economics.
+  2. Applies three real, sourced multiple sets: public death-care comps,
+     public asset-light logistics comps, and observed precedent transactions.
+  3. Prices CSI-only synergies separately, nets off the platform revenue share
+     CSI owes on portal-originated revenue, and derives three prices:
+     standalone value, target price, and the walk-away ceiling.
+  4. Runs one-at-a-time sensitivity on every driver.
+  5. Runs ONE discounted cash flow, at CSI level, where the inputs are real.
 
-  1. `standalone_ev`        what a financial buyer would pay for the business as it is
-  2. `value_to_csi`         standalone plus the present value of CSI-specific synergy
-  3. `walk_away_ev`         the most CSI can pay and still earn its cost of capital
-                            on the deal — above this, CSI is overpaying
+Every input is a named module constant with a source or an explicit assumption
+basis. Change one number and re-run: "what if the volume is 2,500 not 1,400"
+is one edit and one command.
 
 Inputs
 ------
-  data/derived/annual-totals.csv        CSI revenue / bookings / yield history
-  constants in this file                every target and market assumption, labelled
+  data/derived/annual-totals.csv   CSI revenue / bookings / yield (read, for provenance)
+  constants in this file           every target and market assumption, labelled
 
 Outputs
 -------
-  data/derived/target-valuation-summary.csv       one row per target, all three methods
-  data/derived/target-valuation-summary.meta.json
-  data/derived/target-valuation-sensitivity.csv   one-at-a-time driver sensitivity
-  data/derived/target-valuation-sensitivity.meta.json
-  data/derived/target-valuation-dcf-detail.csv    year-by-year FCF for the base case
-  data/derived/target-valuation-dcf-detail.meta.json
-  data/derived/target-valuation-unit-card.csv     value of ONE annual shipment of volume
-  data/derived/target-valuation-unit-card.meta.json
+  data/derived/target-scorecard.csv                 weighted strategic-fit score per target
+  data/derived/target-valuation-summary.csv         all three methods, one row per target
+  data/derived/target-valuation-sensitivity.csv     one-at-a-time driver sensitivity
+  data/derived/target-valuation-unit-card.csv       value of ONE annual shipment of volume
+  data/derived/csi-level-dcf.csv                    the one DCF, at CSI level
+  (each with a companion .meta.json)
 
 Owner: corpdev
 Date:  2026-11-29
@@ -52,36 +56,150 @@ import pandas as pd
 
 REPO: Final[Path] = Path(__file__).resolve().parent.parent
 DERIVED: Final[Path] = REPO / "data" / "derived"
-SCRIPT_VERSION: Final[str] = "1.0.0"
+SCRIPT_VERSION: Final[str] = "2.0.0"
 
-# ---------------------------------------------------------------------------
-# CSI's own measured economics. These are the anchors; everything else is an
-# assumption triangulated against them.
-# ---------------------------------------------------------------------------
+# ===========================================================================
+# 1. CSI's own measured economics. The anchors. Everything else is triangulated
+#    against these.
+# ===========================================================================
 
 CSI_REVENUE_PER_SHIPMENT: Final[float] = 1347.44
-"""[VERIFIED] data/derived/annual-totals.csv, 2026 YTD (9 months), yield_per_booking."""
+"""[VERIFIED] data/derived/annual-totals.csv, 2026 YTD (9 months) yield_per_booking."""
+
+CSI_REVENUE_RUN_RATE: Final[float] = 15_000_000.0
+"""[VERIFIED] CLAUDE.md §2 — 2026 tracking to roughly $15.0M."""
 
 CSI_GROSS_MARGIN_DOMESTIC: Final[float] = 0.35
-"""[VERIFIED] reports/carrier-margin-resolved.md. Rate-card, unweighted, excl. cost to serve."""
-
 CSI_GROSS_MARGIN_INTL: Final[float] = 0.41
-"""[VERIFIED] reports/carrier-margin-resolved.md. Same limits."""
+"""[VERIFIED] reports/carrier-margin-resolved.md. Rate-card, unweighted by volume,
+excludes cost to serve, covers only the four US domestic majors."""
 
 CSI_EBITDA_MARGIN: Final[float] = 0.192
-"""[ESTIMATE] reports/the-25m-gap.md §1, from Donald's accrual YTD figures."""
+"""[ESTIMATE] reports/the-25m-gap.md §1, from Donald's accrual year-to-date figures.
+Cross-checks: $12.5M revenue less $8.2M freight cost = 34.4% gross margin, which
+lands on the independently derived 35% rate-card figure."""
 
-CSI_OPEX_PCT_OF_REVENUE: Final[float] = 0.344 - CSI_EBITDA_MARGIN
-"""[DERIVED] CSI blended gross margin 34.4% less EBITDA margin 19.2% = 15.2% opex."""
+CSI_EBITDA_RUN_RATE: Final[float] = CSI_REVENUE_RUN_RATE * CSI_EBITDA_MARGIN
+"""[ESTIMATE] ~$2.9M. reports/the-25m-gap.md §1."""
 
-# ---------------------------------------------------------------------------
-# WACC build-up. Components stated so a credit committee can argue with each.
-# ---------------------------------------------------------------------------
+# ===========================================================================
+# 2. The platform revenue share — the cost Ethan asked to have baked in.
+# ===========================================================================
+
+PLATFORM_SHARE_MARGINAL_TOP_RATE: Final[float] = 0.035
+"""[VERIFIED] FreightFlow agreement Ex. C §5.1(b), p.40-41, via
+reports/freightflow-agreement-review.md §2.2. Marginal tiers on Annual Shipment
+Revenue: 1.5% to $500K, 2.0% to $1.0M, 2.5% to $1.5M, 3.0% to $2.0M, 3.5% above
+$2.0M. CSI's existing portal revenue already consumes the lower tiers, so every
+incremental acquired portal dollar is charged at the top marginal rate."""
+
+PLATFORM_SHARE_TIERS: Final[tuple[tuple[float, float], ...]] = (
+    (500_000.0, 0.015),
+    (1_000_000.0, 0.020),
+    (1_500_000.0, 0.025),
+    (2_000_000.0, 0.030),
+    (float("inf"), 0.035),
+)
+"""[VERIFIED] Same source. Kept in full so the tier arithmetic is testable
+against the contract's own worked example ($2,800,000 -> $73,000)."""
+
+PORTAL_MIGRATION_RATE_BASE: Final[float] = 0.50
+PORTAL_MIGRATION_RATE_LOW: Final[float] = 0.00
+PORTAL_MIGRATION_RATE_HIGH: Final[float] = 1.00
+"""[ASSUMPTION] Share of an acquired book's revenue that the customer initiates
+directly through CSI's portal, which is the only revenue the share is charged on
+(Ex. C §5.1(c): revenue "originated exclusively by email, phone, text or in any
+other manner other than through the OMS" is excluded). An acquired paper-and-phone
+book starts near 0% and rises as CSI migrates it, so this is a cost of SUCCESS,
+not a cost of acquisition. Basis: no measurement of CSI's current portal share
+exists; Donald's reconciliation would produce it."""
+
+# ===========================================================================
+# 3. Market multiples. Public-source, dated. Full citations in the dossier.
+# ===========================================================================
+
+COMP_SETS: Final[dict[str, dict[str, float]]] = {
+    "deathcare_public": {"low": 8.3, "mid": 10.0, "high": 12.4},
+    "logistics_public": {"low": 8.0, "mid": 14.0, "high": 24.0},
+    "lmm_private": {"low": 3.5, "mid": 5.0, "high": 7.0},
+}
+"""deathcare_public: Carriage Services ~8.3x LTM (multiples.vc, 2026-10-20) to SCI
+~12.4x trailing (GuruFocus); SCI ~11.5x 2026E (MarketScreener, 2026-09-23).
+logistics_public: Forward Air ~8.0x to C.H. Robinson ~24.3x across providers,
+Expeditors ~17.5-20.9x, Radiant ~11.4x.
+lmm_private: the only set that applies to a sub-$1M-EBITDA owner-operated private
+target. Derived in the dossier, not taken from a provider."""
+
+MULTIPLE_APPLIED: Final[dict[str, float]] = {"low": 3.5, "mid": 5.0, "high": 7.0}
+"""The band actually used to price. Equals lmm_private. The public comp sets are
+reported for cross-check and are NOT applied — reasoning in the dossier."""
+
+PRECEDENT_MULTIPLES: Final[dict[str, float]] = {
+    "radiant_navegate_observed": 5.93,
+    "lmm_3pl_sub5m_low": 4.0,
+    "lmm_3pl_sub5m_high": 8.0,
+    "carriage_deal_guidance_low": 7.0,
+    "carriage_deal_guidance_high": 9.0,
+    "sci_independents_low": 8.0,
+    "sci_independents_high": 10.0,
+    "propel_nz_estimated": 9.0,
+    "pwc_tl_median_2026": 10.2,
+}
+
+PRECEDENT_APPLIED: Final[dict[str, float]] = {"low": 4.0, "mid": 5.9, "high": 8.0}
+"""Applied precedent band: the sub-$5M-EBITDA 3PL floor at low, the one observed
+asset-light brokerage multiple (Radiant / Navegate, ~5.9x on $5.9M LTM EBITDA for
+$35M) at mid, and the top of the sub-$5M 3PL band at high. The death-care
+observations (7x-10x) are deliberately excluded from the applied band: every one
+of them is a business with owned real estate or a consumer price list."""
+
+# ===========================================================================
+# 4. Deal-cost constants.
+# ===========================================================================
+
+TRANSACTION_COST_PCT: Final[float] = 0.055
+TRANSACTION_COST_FLOOR: Final[float] = 125_000.0
+"""[ASSUMPTION] Counsel, quality-of-earnings, tax structuring and advisory on a
+sub-$5M deal. Largely fixed cost, so it is a high percentage of a small price and
+has a floor. Basis: lower-middle-market convention; no CSI quote exists."""
+
+INTEGRATION_COST_PER_SHIPMENT: Final[float] = 95.0
+INTEGRATION_COST_FLOOR: Final[float] = 60_000.0
+"""[ASSUMPTION] One-off cost to absorb one annual shipment of acquired volume:
+record capture, rebooking onto CSI carrier contracts, customer re-papering, desk
+training. ~7% of one shipment's revenue, i.e. the book costs about 25 days of its
+own revenue to absorb. REQUESTED FROM: Vadim (desk hours per booking type) and
+Donald (cost per hour). CLAUDE.md §9.6 splits these two questions."""
+
+RETENTION_HOLDBACK_PCT: Final[float] = 0.08
+"""[ASSUMPTION] Cash held for the owner-transition period. Basis: the one observed
+precedent in this niche kept the founder on as a consultant (Starmark / AMA
+Containers, announced Apr 2024)."""
+
+WORKING_CAPITAL_PCT_OF_REVENUE: Final[float] = 0.085
+"""[ASSUMPTION] Net working capital to fund at closing: funeral-home receivables
+less carrier payables, ~31 days of revenue. Basis: CSI has never measured its own
+float (reports/capital-routes.md Part 2 — one request to Donald and Arty)."""
+
+SYNERGY_REALIZATION_HAIRCUT: Final[float] = 0.70
+"""[ASSUMPTION] Share of identified run-rate synergy that actually lands. Basis:
+CSI's own measured net revenue retention is below 100% and falling (98.7%, 96.0%,
+95.8%), so an assumption that an acquired book holds together perfectly while
+being migrated is not supportable."""
+
+SELLER_SHARE_OF_SYNERGY: Final[float] = 0.30
+"""[ASSUMPTION] Share of synergy value a seller captures. Basis: a programmatic
+acquirer is already active in the adjacent space (Starmark), so CSI should not
+assume it is the only bidder; equally these are not banked processes."""
+
+# ===========================================================================
+# 5. CSI-level DCF — the one place the inputs are real.
+# ===========================================================================
 
 
 @dataclass(frozen=True)
 class WaccInputs:
-    """Cost-of-capital build-up for a sub-$5M-revenue private US services business."""
+    """Cost-of-capital build-up. Stated component by component so each can be argued with."""
 
     risk_free_rate: float = 0.050
     equity_risk_premium: float = 0.055
@@ -107,8 +225,9 @@ class WaccInputs:
 
     @property
     def wacc(self) -> float:
-        eq_w = 1.0 - self.debt_weight
-        return eq_w * self.cost_of_equity + self.debt_weight * self.cost_of_debt_after_tax
+        return (1.0 - self.debt_weight) * self.cost_of_equity + (
+            self.debt_weight * self.cost_of_debt_after_tax
+        )
 
 
 WACC_BASE: Final[WaccInputs] = WaccInputs()
@@ -119,374 +238,374 @@ WACC_HIGH: Final[WaccInputs] = WaccInputs(
     size_premium=0.070, company_specific_premium=0.070, beta=1.25
 )
 
-# ---------------------------------------------------------------------------
-# Market multiples. Public-source, dated, cited in the dossier.
-# ---------------------------------------------------------------------------
+CSI_FORECAST_YEARS: Final[int] = 5
+CSI_REVENUE_GROWTH: Final[float] = 0.025
+"""[ASSUMPTION] 2.5% nominal. Basis: three complete years at 1.7%, 1.9% and a
+2026 running at +4.4% year to date, of which only +1.3% is volume."""
 
-COMP_SETS: Final[dict[str, dict[str, float]]] = {
-    # Death-care public comps. Wrong business model (owned real estate, preneed
-    # trust float, deathcare consumer pricing) but right customer and right
-    # demographic driver.
-    "deathcare_public": {"low": 8.3, "mid": 10.0, "high": 12.4},
-    # Asset-light logistics public comps. Right business model (brokerage,
-    # negative working capital, no owned assets) but wrong scale by 3-4 orders
-    # of magnitude, and the large-caps carry an index premium CSI cannot.
-    "logistics_public": {"low": 8.0, "mid": 14.0, "high": 24.0},
-    # The only set that actually applies to a sub-$1M-EBITDA private target.
-    "lmm_private": {"low": 3.5, "mid": 5.0, "high": 7.0},
+CSI_TERMINAL_GROWTH: Final[float] = 0.010
+"""[ASSUMPTION] 1.0% nominal, below inflation on purpose: cremation is a standing
+headwind and the category is flat to shrinking
+(reports/repatriation-category-size.md §1)."""
+
+CSI_CAPEX_PCT: Final[float] = 0.008
+"""[ASSUMPTION] Maintenance capex for an asset-light broker. Basis: CSI is
+asset-light with little hard collateral (reports/capital-routes.md §0.4)."""
+
+# ===========================================================================
+# 6. Strategic-fit scorecard. Seven criteria, plain English, 0-5 each.
+# ===========================================================================
+
+SCORE_WEIGHTS: Final[dict[str, int]] = {
+    "same_work_we_already_do": 25,
+    "volume_we_can_keep": 20,
+    "owner_likely_to_sell": 15,
+    "extends_what_we_can_sell": 15,
+    "records_we_can_lift": 10,
+    "easy_to_absorb": 10,
+    "margin_mix": 5,
 }
 
-PRECEDENT_MULTIPLES: Final[dict[str, float]] = {
-    "radiant_navegate_ebitda": 5.93,
-    "carriage_guidance_low": 7.0,
-    "carriage_guidance_high": 9.0,
-    "sci_independents_low": 8.0,
-    "sci_independents_high": 10.0,
-    "propel_nz_estimated": 9.0,
-    "pwc_tl_median_2026": 10.2,
-    "lmm_3pl_sub5m_low": 4.0,
-    "lmm_3pl_sub5m_high": 8.0,
+SCORE_LABELS: Final[dict[str, str]] = {
+    "same_work_we_already_do": "Same work we already do — rides our desk, carriers and consular know-how with no new rulebook to learn",
+    "volume_we_can_keep": "Volume we can keep — long-standing funeral-home relationships, not project work",
+    "owner_likely_to_sell": "Owner likely to sell — founder-age, decades old, no outside money behind them",
+    "extends_what_we_can_sell": "Extends what we can sell — brings a license, contract, facility or customer type that opens a new line on the assets we already own",
+    "records_we_can_lift": "Records we can lift — digital enough that the customer history transfers, not just the customers",
+    "easy_to_absorb": "Easy to absorb — nothing bespoke to unwind, no second round-the-clock rota, no facility",
+    "margin_mix": "Margin mix — international and consular-heavy rather than domestic commodity lanes",
 }
 
-PRECEDENT_APPLIED: Final[dict[str, float]] = {"low": 4.0, "mid": 5.9, "high": 8.0}
-"""Applied precedent band: sub-$5M-EBITDA 3PL floor, the Navegate observed
-multiple at mid, and the top of the sub-$5M 3PL band at high. The death-care
-7x-10x observations are excluded from the applied band because every one of them
-is for a business with owned real estate or a consumer price list; see dossier."""
-
-# ---------------------------------------------------------------------------
-# Deal-cost constants.
-# ---------------------------------------------------------------------------
-
-TRANSACTION_COST_PCT: Final[float] = 0.055
-"""[ASSUMPTION] Legal, QoE, tax and advisory on a sub-$5M deal, as a % of EV.
-Lower-middle-market convention; no CSI quote exists. Basis: counsel +
-quality-of-earnings + tax structuring on a deal this size is largely fixed
-cost, so it is a high percentage of a small EV."""
-
-TRANSACTION_COST_FLOOR: Final[float] = 125_000.0
-"""[ASSUMPTION] Below roughly $2.3M of EV the percentage understates it: counsel,
-QoE and tax work have a floor regardless of deal size."""
-
-INTEGRATION_COST_PER_SHIPMENT: Final[float] = 95.0
-"""[ASSUMPTION] One-off cost to migrate one annual shipment of acquired volume:
-record capture, rebooking onto CSI carrier contracts, customer re-papering,
-desk training. Basis: no CSI measurement exists. Derived as roughly 7% of one
-shipment's revenue, i.e. the acquired book costs about 25 days of its own
-revenue to absorb. REQUESTED FROM: Vadim (desk hours) + Donald (cost per hour)."""
-
-INTEGRATION_COST_FLOOR: Final[float] = 60_000.0
-"""[ASSUMPTION] Minimum absorb cost for any book at all — one person part-time
-for a quarter."""
-
-RETENTION_CASH_RESERVE_PCT: Final[float] = 0.08
-"""[ASSUMPTION] Cash held back for the owner-transition period (consulting
-agreement, customer-introduction period). Basis: the one observed precedent in
-this niche kept the founder on as a consultant (Starmark/AMA, Apr 2024)."""
-
-WORKING_CAPITAL_PCT_OF_REVENUE: Final[float] = 0.085
-"""[ASSUMPTION] Net working capital as % of revenue for an air-freight broker:
-receivables from funeral homes less carrier payables. Basis: CSI has not
-measured its own float (reports/capital-routes.md Part 2 — the measurement is a
-single request to Donald and Arty). 8.5% ~ 31 days of revenue."""
-
-CAPEX_PCT_OF_REVENUE: Final[float] = 0.008
-"""[ASSUMPTION] Maintenance capex for an asset-light broker: laptops, phones,
-no vehicles, no facility. Basis: CSI is asset-light with little hard collateral
-(reports/capital-routes.md §0.4)."""
-
-FORECAST_YEARS: Final[int] = 5
-TERMINAL_GROWTH: Final[float] = 0.005
-"""[ASSUMPTION] 0.5% nominal. Deliberately below inflation: NFDA projects burial
-declining ~4.3%/yr (reports/repatriation-category-size.md §1), so unit volume in
-this category is flat to falling and only yield grows."""
-
-TERMINAL_EXIT_MULTIPLE: Final[float] = 5.0
-"""[ASSUMPTION] Exit at the mid of the lower-middle-market private band."""
-
-SYNERGY_PHASING: Final[tuple[float, ...]] = (0.35, 0.80, 1.00, 1.00, 1.00)
-"""[ASSUMPTION] Share of run-rate synergy realised in each forecast year.
-Basis: carrier re-rating is contractual and lands fast; desk consolidation
-waits on OMS migration; cross-sell waits on a relationship CSI must earn."""
-
-SYNERGY_SHARE_CONCEDED_TO_SELLER: Final[float] = 0.30
-"""[ASSUMPTION] Share of synergy value a seller captures in a competitive
-lower-middle-market process. Basis: with one observed programmatic acquirer
-already active in the adjacent space (Starmark), CSI should not assume it is
-the only bidder, but these are not banked processes either."""
-
-# ---------------------------------------------------------------------------
-# Target assumption sets.
-# ---------------------------------------------------------------------------
+# ===========================================================================
+# 7. The targets.
+# ===========================================================================
 
 
 @dataclass(frozen=True)
 class Target:
-    """Every number needed to value one target. All of them are inputs, not findings."""
+    """Every number needed to price one target. All inputs, none findings."""
 
     key: str
     name: str
+    short: str
     evidence: str
-    # Volume proxy — annual shipments
     volume_low: float
     volume_base: float
     volume_high: float
-    # Pricing
     revenue_per_shipment: float
     intl_share: float
-    # Standalone profitability
-    standalone_ebitda_margin_low: float
-    standalone_ebitda_margin_base: float
-    standalone_ebitda_margin_high: float
-    # Growth of the acquired book under CSI
-    revenue_growth: float
-    # Synergy drivers (per acquired shipment, annual run-rate)
+    ebitda_margin_low: float
+    ebitda_margin_base: float
+    ebitda_margin_high: float
     carrier_rerate_per_shipment: float
-    desk_cost_saving_per_shipment: float
+    desk_saving_per_shipment: float
     overhead_elimination_annual: float
     crosssell_shipments_annual: float
-    # Attrition of the acquired book over the forecast
-    annual_book_attrition: float
-    # Is the target's revenue measured in shipments at all?
-    volume_is_shipments: bool = True
+    scores: dict[str, int]
+    unscored: tuple[str, ...] = field(default_factory=tuple)
     notes: str = ""
     red_flags: tuple[str, ...] = field(default_factory=tuple)
+    priceable: bool = True
 
 
 TARGETS: Final[tuple[Target, ...]] = (
     Target(
-        key="pierson",
-        name="Pierson (Miami)",
-        evidence="O: 1964 founding, ~80% international (The New Republic, c.2014). "
-        "Existence as a currently trading business UNVERIFIED.",
-        volume_low=600,
-        volume_base=1400,
-        volume_high=3000,
-        revenue_per_shipment=1500.0,
-        intl_share=0.80,
-        standalone_ebitda_margin_low=0.05,
-        standalone_ebitda_margin_base=0.11,
-        standalone_ebitda_margin_high=0.18,
-        revenue_growth=0.010,
-        carrier_rerate_per_shipment=90.0,
-        desk_cost_saving_per_shipment=40.0,
-        overhead_elimination_annual=140_000.0,
-        crosssell_shipments_annual=60.0,
-        annual_book_attrition=0.07,
-        notes="Same city, same gateway, same rulebook as CSI. Rides the platform.",
-        red_flags=(
-            "Existence not verified — the only public reporting is ~12 years old.",
-            "MIA-overlapping horizontal combination: highest antitrust sensitivity "
-            "after EWA/Inman. Counsel gate.",
-            "A 60-year family business is where founder dependence and family veto "
-            "risk bite hardest.",
-            "No digital footprint found: the book may transfer while its history "
-            "does not.",
-        ),
-    ),
-    Target(
         key="above",
         name="ABOVE International Transport Solutions",
-        evidence="O: THANOS active member listing — TSA-approved freight forwarder, "
-        "'over 30 years in the funeral industry', worldwide repatriation, consulate "
-        "documentation, translations, flight arrangements, ground transport, air trays "
-        "and Ziegler boxes. Listed address 5010 4th Avenue, 21225 'Brooklyn' — that ZIP "
-        "is Baltimore MD, not NY. Location needs verification.",
+        short="ABOVE Intl",
+        evidence="IDENTIFIED THIS SESSION from a trade-association member directory "
+        "(THANOS, active member): TSA-approved freight forwarder, 'over 30 years in the "
+        "funeral industry', worldwide repatriation, consulate documentation, "
+        "translations, flight arrangements, ground transport, and repatriation "
+        "merchandise (air trays, Ziegler boxes). Listed address 5010 4th Avenue, 21225 "
+        "'Brooklyn' — that ZIP is Baltimore, Maryland, not New York. Single source; "
+        "no company website or independent record found.",
         volume_low=500,
         volume_base=1100,
         volume_high=2500,
         revenue_per_shipment=1650.0,
         intl_share=0.70,
-        standalone_ebitda_margin_low=0.06,
-        standalone_ebitda_margin_base=0.12,
-        standalone_ebitda_margin_high=0.19,
-        revenue_growth=0.015,
+        ebitda_margin_low=0.06,
+        ebitda_margin_base=0.12,
+        ebitda_margin_high=0.19,
         carrier_rerate_per_shipment=110.0,
-        desk_cost_saving_per_shipment=35.0,
+        desk_saving_per_shipment=35.0,
         overhead_elimination_annual=120_000.0,
         crosssell_shipments_annual=90.0,
-        annual_book_attrition=0.07,
-        notes="The only entry whose published service list spans brokerage AND "
-        "trade-service AND merchandise — i.e. the category-extension profile. If the "
-        "Baltimore read is right it sits ~40 miles from IAD, a CSI gateway with agents "
-        "but no pickup.",
+        scores={
+            "same_work_we_already_do": 5,
+            "volume_we_can_keep": 3,
+            "owner_likely_to_sell": 4,
+            "extends_what_we_can_sell": 4,
+            "records_we_can_lift": 2,
+            "easy_to_absorb": 3,
+            "margin_mix": 4,
+        },
+        notes="The only name on the list whose published service list spans brokerage "
+        "AND gateway trade services AND merchandise. That is the shape Ethan is asking "
+        "for: it extends what CSI sells using assets CSI already owns. If the Baltimore "
+        "read is right it sits about 40 miles from IAD, a CSI gateway with agents but "
+        "no pickup.",
         red_flags=(
-            "Single-source identification: one trade-association directory listing, "
-            "no company website or independent record found.",
-            "Listed city and ZIP contradict each other.",
+            "Identified from a single trade-directory listing. No website, no "
+            "registry record, no independent confirmation.",
+            "Listed city and ZIP code contradict each other — we do not know what "
+            "state it is in.",
             "'Over 30 years' is self-reported and undated.",
-            "Merchandise revenue (air trays, Ziegler boxes) is a different business "
-            "with inventory and a different margin; it is NOT a brokerage spread and "
-            "must not be valued as one.",
+            "The merchandise line (air trays, Ziegler boxes) is a different business "
+            "with inventory and its own margin. It must not be valued as brokerage "
+            "spread.",
         ),
     ),
     Target(
-        key="gateway_bureau",
-        name="Gateway trade service / document bureau (archetype — no company named)",
-        evidence="A: category assumption throughout. The category is proven to exist "
-        "because CSI buys from it (Bergen, partner tier, CLAUDE.md §5). No nameable "
-        "company found in three rounds of public research.",
-        volume_low=250_000,
-        volume_base=700_000,
-        volume_high=1_500_000,
-        revenue_per_shipment=1.0,
-        intl_share=1.00,
-        standalone_ebitda_margin_low=0.12,
-        standalone_ebitda_margin_base=0.22,
-        standalone_ebitda_margin_high=0.32,
-        revenue_growth=0.020,
-        carrier_rerate_per_shipment=0.0,
-        desk_cost_saving_per_shipment=0.0,
-        overhead_elimination_annual=55_000.0,
-        crosssell_shipments_annual=0.0,
-        annual_book_attrition=0.05,
-        volume_is_shipments=False,
-        notes="Valued on revenue directly, not shipments: a bureau sells documents, "
-        "not air freight, so there is no carrier cost to pass through and revenue is "
-        "near-all gross margin. Synergy is a second revenue line "
-        "(documentation-as-a-service, pool $1.3M-$23.0M per "
-        "data/derived/adjacent-lane-sizing.csv row 2b), not a carrier re-rate.",
+        key="pierson",
+        name="Pierson (Miami)",
+        short="Pierson",
+        evidence="One public source, about twelve years old (The New Republic, c.2014): "
+        "in the business since 1964, about 80% of its work international. "
+        "FOUR SEARCHES THIS SESSION FAILED TO CONFIRM IT IS STILL TRADING. No Florida "
+        "registry record, no trade-directory listing, no website, no Miami funeral-"
+        "services directory entry under that name.",
+        volume_low=600,
+        volume_base=1400,
+        volume_high=3000,
+        revenue_per_shipment=1500.0,
+        intl_share=0.80,
+        ebitda_margin_low=0.05,
+        ebitda_margin_base=0.11,
+        ebitda_margin_high=0.18,
+        carrier_rerate_per_shipment=90.0,
+        desk_saving_per_shipment=40.0,
+        overhead_elimination_annual=140_000.0,
+        crosssell_shipments_annual=60.0,
+        scores={
+            "same_work_we_already_do": 5,
+            "volume_we_can_keep": 4,
+            "owner_likely_to_sell": 5,
+            "extends_what_we_can_sell": 1,
+            "records_we_can_lift": 1,
+            "easy_to_absorb": 4,
+            "margin_mix": 5,
+        },
+        notes="Closest mirror of CSI's own desk: same city, same gateway, same "
+        "paperwork. Buys volume, not capability — which is what CSI wants, but it adds "
+        "nothing to what CSI can sell.",
         red_flags=(
-            "No company exists to buy. This is a priced archetype, not a target.",
-            "The natural counterparties in this category are partner tier and "
-            "excluded by G1.",
-            "Revenue is labour-bound: buying it buys headcount, and documentation "
-            "staff are the same scarce skill CSI's own desk competes for.",
+            "EXISTENCE NOT CONFIRMED. Four public-record searches this session found "
+            "nothing. The single source is about twelve years old.",
+            "A Miami-overlapping combination of two direct competitors is the most "
+            "antitrust-sensitive deal shape on the list.",
+            "A 60-year family business is where founder dependence and a family veto "
+            "bite hardest.",
+            "No digital footprint: the customers may transfer while their history "
+            "does not.",
         ),
     ),
     Target(
         key="lanacional",
         name="La Nacional (Miami)",
-        evidence="O: named as first to handle repatriations to Cuba, 1994; an owner is "
-        "named (Cubanet). I: 30+ years of corridor depth. CSI's own Cuba volume is "
-        "5-9 bookings a year (data/raw/geo_4_intl_dest_by_year.tsv), so CSI has "
+        short="La Nacional",
+        evidence="Public source (Cubanet): named as the first to handle repatriations "
+        "to Cuba, 1994; an owner is named in the article. CSI's own Cuba volume is 5-9 "
+        "bookings a year (data/raw/geo_4_intl_dest_by_year.tsv), so CSI has "
         "effectively no position in this corridor.",
         volume_low=150,
         volume_base=400,
         volume_high=900,
         revenue_per_shipment=1900.0,
         intl_share=1.00,
-        standalone_ebitda_margin_low=0.05,
-        standalone_ebitda_margin_base=0.12,
-        standalone_ebitda_margin_high=0.20,
-        revenue_growth=0.010,
+        ebitda_margin_low=0.05,
+        ebitda_margin_base=0.12,
+        ebitda_margin_high=0.20,
         carrier_rerate_per_shipment=60.0,
-        desk_cost_saving_per_shipment=0.0,
+        desk_saving_per_shipment=0.0,
         overhead_elimination_annual=70_000.0,
         crosssell_shipments_annual=20.0,
-        annual_book_attrition=0.09,
-        notes="Capability acquisition, not volume: its value IS a sanctions and "
-        "licensing rulebook CSI does not hold, which means a new platform module at an "
-        "unknown price. Desk saving set to zero: CSI's desk cannot run this work today.",
+        scores={
+            "same_work_we_already_do": 2,
+            "volume_we_can_keep": 4,
+            "owner_likely_to_sell": 3,
+            "extends_what_we_can_sell": 4,
+            "records_we_can_lift": 1,
+            "easy_to_absorb": 2,
+            "margin_mix": 5,
+        },
+        notes="What CSI would be buying is a Cuba sanctions-and-licensing rulebook it "
+        "does not hold. That makes it a capability purchase, not a volume purchase: new "
+        "rules to encode and a platform change at an unknown price. Desk saving set to "
+        "zero because CSI's desk cannot run this work today.",
         red_flags=(
-            "Cuba sanctions and licensing exposure entirely unassessed. Hard gate.",
-            "Smallest volume on the list — the corridor itself is small.",
-            "Value is a rulebook, so an EBITDA earnout breaks here worst of all.",
-            "Regulatory cost to serve could be material and is unmeasured.",
+            "Cuba sanctions and licensing exposure entirely unassessed. Hard gate "
+            "before anything else.",
+            "Smallest volume on the list, because the corridor itself is small.",
+            "Its value is a rulebook, so paying the seller out of future profit "
+            "breaks down here worse than anywhere.",
+            "Regulatory cost to serve could be material and has never been measured.",
         ),
     ),
     Target(
         key="domain_d1",
         name="Unidentified advertiser D1 (internationalremainsshipping.com)",
-        evidence="O: 27.60% paid-search impression share against CSI's 23.67% "
-        "(reports/acquisition-target-longlist.md §2). Identity, ownership, scale, age "
-        "and service mix all UNKNOWN after four rounds of research.",
+        short="Advertiser D1",
+        evidence="One observable fact: 27.60% paid-search impression share against "
+        "CSI's 23.67% (reports/acquisition-target-longlist.md §2). Identity, ownership, "
+        "scale, age and service mix all UNKNOWN after five rounds of research across "
+        "four sessions. Two searches this session returned nothing.",
         volume_low=300,
         volume_base=900,
         volume_high=2500,
         revenue_per_shipment=1400.0,
         intl_share=0.60,
-        standalone_ebitda_margin_low=0.00,
-        standalone_ebitda_margin_base=0.08,
-        standalone_ebitda_margin_high=0.16,
-        revenue_growth=0.030,
+        ebitda_margin_low=0.00,
+        ebitda_margin_base=0.08,
+        ebitda_margin_high=0.16,
         carrier_rerate_per_shipment=90.0,
-        desk_cost_saving_per_shipment=40.0,
+        desk_saving_per_shipment=40.0,
         overhead_elimination_annual=90_000.0,
         crosssell_shipments_annual=40.0,
-        annual_book_attrition=0.12,
-        notes="Priced ONLY to show what the framework produces when every input is "
+        scores={},
+        unscored=tuple(SCORE_WEIGHTS),
+        notes="Priced only to show what the framework produces when every input is "
         "unknown. The range is so wide it is not a valuation — it is a measurement of "
-        "ignorance, and that is the point of including it.",
+        "how little CSI knows, and that is the reason to include it.",
         red_flags=(
-            "Zero coverage on every scored criterion. Not a buy candidate.",
-            "A book acquired through paid search is the least sticky book available: "
-            "lower attrition assumption would be unjustified.",
-            "The EBITDA floor is set to 0% because a heavy paid-search spender may "
-            "have no earnings at all.",
+            "Nothing is known about it on any criterion. It is not a buy candidate.",
+            "A book won through paid search is the least sticky book available.",
+            "The low earnings case is set to zero because a heavy paid-search "
+            "spender may have no profit at all.",
         ),
     ),
     Target(
         key="domain_d2",
         name="Unidentified advertiser D2 (mortuary-shipping.com)",
-        evidence="O: 10.69% paid-search impression share. Everything else UNKNOWN.",
+        short="Advertiser D2",
+        evidence="One observable fact: 10.69% paid-search impression share. Everything "
+        "else UNKNOWN. A search this session for the domain's owner returned nothing.",
         volume_low=150,
         volume_base=450,
         volume_high=1200,
         revenue_per_shipment=1400.0,
         intl_share=0.60,
-        standalone_ebitda_margin_low=0.00,
-        standalone_ebitda_margin_base=0.08,
-        standalone_ebitda_margin_high=0.16,
-        revenue_growth=0.030,
+        ebitda_margin_low=0.00,
+        ebitda_margin_base=0.08,
+        ebitda_margin_high=0.16,
         carrier_rerate_per_shipment=90.0,
-        desk_cost_saving_per_shipment=40.0,
+        desk_saving_per_shipment=40.0,
         overhead_elimination_annual=70_000.0,
         crosssell_shipments_annual=25.0,
-        annual_book_attrition=0.12,
-        notes="As D1. Volume proxy scaled to its lower impression share, which is "
-        "itself a weak proxy for volume and is labelled as such.",
+        scores={},
+        unscored=tuple(SCORE_WEIGHTS),
+        notes="As D1. The volume proxy is scaled to its lower impression share, which "
+        "is itself a weak proxy for volume and is labelled as one.",
         red_flags=(
-            "Zero coverage on every scored criterion. Not a buy candidate.",
-            "Impression share is an advertising measure and has no established "
+            "Nothing is known about it on any criterion. It is not a buy candidate.",
+            "Impression share is an advertising measure with no established "
             "relationship to shipment volume.",
         ),
     ),
 )
 
 
-# ---------------------------------------------------------------------------
-# Valuation engine
-# ---------------------------------------------------------------------------
+# ===========================================================================
+# 8. The build-or-insource case (NOT an acquisition target — Ethan, 2026-11-29)
+# ===========================================================================
 
 
 @dataclass(frozen=True)
-class YearRow:
-    year: int
-    revenue: float
-    ebitda: float
-    synergy_ebitda: float
-    ebit: float
-    tax: float
-    capex: float
-    delta_nwc: float
-    fcf: float
-    discount_factor: float
-    pv: float
+class BuildCase:
+    """A line CSI could run itself rather than buy. Priced on the sized pool."""
+
+    key: str
+    name: str
+    pool_low: float
+    pool_central: float
+    pool_high: float
+    csi_capture_low: float
+    csi_capture_base: float
+    csi_capture_high: float
+    ebitda_margin: float
+    setup_cost: float
+    basis: str
 
 
-@dataclass(frozen=True)
-class DcfResult:
-    pv_forecast: float
-    tv_perpetuity: float
-    pv_tv_perpetuity: float
-    ev_perpetuity: float
-    tv_exit_multiple: float
-    pv_tv_exit_multiple: float
-    ev_exit_multiple: float
-    wacc: float
-    rows: tuple[YearRow, ...]
+BUILD_CASES: Final[tuple[BuildCase, ...]] = (
+    BuildCase(
+        key="doc_as_a_service",
+        name="Documentation and consular work sold as a service to buyers CSI does not carry",
+        pool_low=1_337_250.0,
+        pool_central=8_739_600.0,
+        pool_high=23_009_400.0,
+        csi_capture_low=0.03,
+        csi_capture_base=0.05,
+        csi_capture_high=0.08,
+        ebitda_margin=0.25,
+        setup_cost=180_000.0,
+        basis="data/derived/adjacent-lane-sizing.csv row 2b (gtm-strategist, 2026-11-24).",
+    ),
+    BuildCase(
+        key="gateway_handling",
+        name="Third-party gateway handling and ship-out preparation at CSI's own gateways",
+        pool_low=1_200_000.0,
+        pool_central=3_500_000.0,
+        pool_high=8_000_000.0,
+        csi_capture_low=0.03,
+        csi_capture_base=0.06,
+        csi_capture_high=0.10,
+        ebitda_margin=0.30,
+        setup_cost=250_000.0,
+        basis="data/derived/adjacent-lane-sizing.csv row 3b (gtm-strategist, 2026-11-24).",
+    ),
+    BuildCase(
+        key="reprice_consular",
+        name="Charging properly for consular work CSI already performs at cost",
+        pool_low=423_825.0,
+        pool_central=621_610.0,
+        pool_high=847_650.0,
+        csi_capture_low=1.00,
+        csi_capture_base=1.00,
+        csi_capture_high=1.00,
+        ebitda_margin=1.00,
+        setup_cost=0.0,
+        basis="data/derived/adjacent-lane-sizing.csv row 2a. NOT a new line — a pricing "
+        "decision on existing volume, and the same dollar as the international margin "
+        "floor in reports/the-25m-gap.md §3. Shown because it is the cheapest number "
+        "in the whole document.",
+    ),
+)
 
 
-def revenue_from_volume(t: Target, volume: float) -> float:
-    """Year-0 revenue implied by a volume proxy.
+# ===========================================================================
+# 9. Engine
+# ===========================================================================
 
-    For shipment-based targets, revenue = shipments x revenue per shipment.
-    For the bureau archetype, `volume` IS revenue and `revenue_per_shipment` is 1.
+
+def platform_revenue_share(annual_portal_revenue: float) -> float:
+    """Charge owed on portal-originated invoiced revenue, using the contract's marginal tiers.
+
+    Testable against the contract's own worked example: $2,800,000 -> $73,000.
     """
-    if volume < 0:
-        raise ValueError(f"volume must be non-negative, got {volume}")
-    return volume * t.revenue_per_shipment
+    if annual_portal_revenue < 0:
+        raise ValueError(f"portal revenue must be non-negative, got {annual_portal_revenue}")
+    owed = 0.0
+    lower = 0.0
+    for upper, rate in PLATFORM_SHARE_TIERS:
+        if annual_portal_revenue <= lower:
+            break
+        taxable = min(annual_portal_revenue, upper) - lower
+        owed += taxable * rate
+        lower = upper
+    return owed
+
+
+def incremental_platform_cost(acquired_revenue: float, portal_migration: float) -> float:
+    """Platform charge on an ACQUIRED book, at the top marginal rate.
+
+    CSI's own portal revenue already consumes the lower tiers, so each acquired
+    portal dollar is charged at 3.5%. Only portal-initiated revenue counts.
+    """
+    if not 0.0 <= portal_migration <= 1.0:
+        raise ValueError(f"portal_migration must be in [0,1], got {portal_migration}")
+    return acquired_revenue * portal_migration * PLATFORM_SHARE_MARGINAL_TOP_RATE
 
 
 def blended_gross_margin(intl_share: float) -> float:
@@ -497,329 +616,362 @@ def blended_gross_margin(intl_share: float) -> float:
 
 
 def synergy_components(t: Target, volume: float) -> dict[str, float]:
-    """Annual run-rate synergy EBITDA available to CSI and only to CSI.
-
-    Four sources, each priced separately so each can be argued with:
-      - carrier re-rate: acquired volume moves onto CSI's contracted rates
-      - desk cost saving: CSI's desk absorbs the work at marginal cost
-      - overhead elimination: the target's duplicated back office
-      - cross-sell: incremental shipments CSI wins from the acquired relationships
-
-    `volume_linked` shrinks with the acquired book; `fixed` does not, because
-    removing a duplicated back office is a permanent change to CSI's cost base.
-    """
-    shipments = volume if t.volume_is_shipments else 0.0
-    carrier = shipments * t.carrier_rerate_per_shipment
-    desk = shipments * t.desk_cost_saving_per_shipment
+    """Run-rate annual synergy EBITDA available to CSI and only to CSI, before haircut."""
+    carrier = volume * t.carrier_rerate_per_shipment
+    desk = volume * t.desk_saving_per_shipment
     crosssell = t.crosssell_shipments_annual * CSI_REVENUE_PER_SHIPMENT * CSI_EBITDA_MARGIN
+    gross = carrier + desk + crosssell + t.overhead_elimination_annual
     return {
         "carrier_rerate": carrier,
         "desk_saving": desk,
         "crosssell": crosssell,
         "overhead_elimination": t.overhead_elimination_annual,
-        "volume_linked": carrier + desk + crosssell,
-        "fixed": t.overhead_elimination_annual,
-        "total": carrier + desk + crosssell + t.overhead_elimination_annual,
+        "gross_run_rate": gross,
+        "net_of_haircut": gross * SYNERGY_REALIZATION_HAIRCUT,
     }
 
 
-def run_rate_synergy(t: Target, volume: float) -> float:
-    """Total year-1-equivalent run-rate synergy, before phasing and attrition."""
-    return synergy_components(t, volume)["total"]
-
-
-def project(
-    t: Target,
-    volume: float,
-    ebitda_margin: float,
-    wacc_inputs: WaccInputs,
-    include_synergy: bool,
-) -> DcfResult:
-    """Build the forecast, discount it, and terminal-value it two ways.
-
-    Standalone (include_synergy=False) is what a financial buyer underwrites.
-    With synergy it is what CSI underwrites. The gap between them is the only
-    reason CSI can pay more than a financial buyer, and the only place CSI can
-    overpay by accident.
-    """
-    if FORECAST_YEARS != len(SYNERGY_PHASING):
-        raise ValueError("SYNERGY_PHASING length must equal FORECAST_YEARS")
-
-    wacc = wacc_inputs.wacc
-    if wacc <= TERMINAL_GROWTH:
-        raise ValueError(f"WACC {wacc:.4f} must exceed terminal growth {TERMINAL_GROWTH}")
-
-    rev0 = revenue_from_volume(t, volume)
-    synergy_run_rate = run_rate_synergy(t, volume) if include_synergy else 0.0
-
-    rows: list[YearRow] = []
-    prev_revenue = rev0
-    for i in range(1, FORECAST_YEARS + 1):
-        # The acquired book leaks and the surviving book prices up.
-        net_growth = (1.0 - t.annual_book_attrition) * (1.0 + t.revenue_growth)
-        revenue = prev_revenue * net_growth
-        ebitda = revenue * ebitda_margin
-        synergy = synergy_run_rate * SYNERGY_PHASING[i - 1]
-        total_ebitda = ebitda + synergy
-        capex = revenue * CAPEX_PCT_OF_REVENUE
-        ebit = total_ebitda - capex  # D&A proxied by capex for an asset-light broker
-        tax = max(ebit, 0.0) * wacc_inputs.tax_rate
-        delta_nwc = (revenue - prev_revenue) * WORKING_CAPITAL_PCT_OF_REVENUE
-        fcf = total_ebitda - tax - capex - delta_nwc
-        df = 1.0 / ((1.0 + wacc) ** i)
-        rows.append(
-            YearRow(
-                year=i,
-                revenue=revenue,
-                ebitda=ebitda,
-                synergy_ebitda=synergy,
-                ebit=ebit,
-                tax=tax,
-                capex=capex,
-                delta_nwc=delta_nwc,
-                fcf=fcf,
-                discount_factor=df,
-                pv=fcf * df,
-            )
-        )
-        prev_revenue = revenue
-
-    pv_forecast = sum(r.pv for r in rows)
-    terminal = rows[-1]
-    tv_perp = terminal.fcf * (1.0 + TERMINAL_GROWTH) / (wacc - TERMINAL_GROWTH)
-    tv_exit = (terminal.ebitda + terminal.synergy_ebitda) * TERMINAL_EXIT_MULTIPLE
-    df_t = terminal.discount_factor
-
-    return DcfResult(
-        pv_forecast=pv_forecast,
-        tv_perpetuity=tv_perp,
-        pv_tv_perpetuity=tv_perp * df_t,
-        ev_perpetuity=pv_forecast + tv_perp * df_t,
-        tv_exit_multiple=tv_exit,
-        pv_tv_exit_multiple=tv_exit * df_t,
-        ev_exit_multiple=pv_forecast + tv_exit * df_t,
-        wacc=wacc,
-        rows=tuple(rows),
-    )
-
-
-def cost_to_acquire(ev: float, t: Target, volume: float) -> dict[str, float]:
-    """All-in cash out of the door, not just the headline price.
-
-    This is the number a CEO and a CFO are actually asked to approve.
-    """
-    shipments = volume if t.volume_is_shipments else volume / CSI_REVENUE_PER_SHIPMENT
-    txn = max(ev * TRANSACTION_COST_PCT, TRANSACTION_COST_FLOOR)
-    integ = max(shipments * INTEGRATION_COST_PER_SHIPMENT, INTEGRATION_COST_FLOOR)
-    retention = ev * RETENTION_CASH_RESERVE_PCT
-    revenue = revenue_from_volume(t, volume)
-    nwc = revenue * WORKING_CAPITAL_PCT_OF_REVENUE
-    return {
-        "enterprise_value": ev,
-        "transaction_costs": txn,
-        "integration_cost": integ,
-        "retention_holdback": retention,
-        "working_capital_funded": nwc,
-        "all_in_cost": ev + txn + integ + retention + nwc,
-    }
-
-
-def value_one_target(t: Target) -> dict[str, float | str]:
-    """Produce every method's answer for one target, at low / base / high."""
-    rev_base = revenue_from_volume(t, t.volume_base)
-    gm = blended_gross_margin(t.intl_share)
-
-    standalone_base = project(
-        t, t.volume_base, t.standalone_ebitda_margin_base, WACC_BASE, include_synergy=False
-    )
-    standalone_low = project(
-        t, t.volume_low, t.standalone_ebitda_margin_low, WACC_HIGH, include_synergy=False
-    )
-    standalone_high = project(
-        t, t.volume_high, t.standalone_ebitda_margin_high, WACC_LOW, include_synergy=False
-    )
-    with_syn_base = project(
-        t, t.volume_base, t.standalone_ebitda_margin_base, WACC_BASE, include_synergy=True
-    )
-
-    ebitda_base = rev_base * t.standalone_ebitda_margin_base
-    ebitda_low = revenue_from_volume(t, t.volume_low) * t.standalone_ebitda_margin_low
-    ebitda_high = revenue_from_volume(t, t.volume_high) * t.standalone_ebitda_margin_high
-
-    lmm = COMP_SETS["lmm_private"]
-    syn_pv = with_syn_base.ev_perpetuity - standalone_base.ev_perpetuity
-    walk_away = standalone_base.ev_perpetuity + syn_pv * SYNERGY_SHARE_CONCEDED_TO_SELLER
-
-    costs = cost_to_acquire(standalone_base.ev_perpetuity, t, t.volume_base)
-
+def scorecard(t: Target) -> dict[str, float | str]:
+    """Weighted strategic-fit score, with coverage reported next to it."""
+    scored_weight = sum(w for k, w in SCORE_WEIGHTS.items() if k in t.scores)
+    total_weight = sum(SCORE_WEIGHTS.values())
+    if scored_weight == 0:
+        return {
+            "key": t.key,
+            "name": t.short,
+            "score": float("nan"),
+            "coverage": 0.0,
+            **{k: "" for k in SCORE_WEIGHTS},
+        }
+    earned = sum(SCORE_WEIGHTS[k] * t.scores[k] for k in t.scores)
     return {
         "key": t.key,
-        "name": t.name,
+        "name": t.short,
+        "score": round(earned / (scored_weight * 5) * 100, 1),
+        "coverage": round(scored_weight / total_weight, 3),
+        **{k: t.scores.get(k, "") for k in SCORE_WEIGHTS},
+    }
+
+
+def price_target(
+    t: Target,
+    volume: float | None = None,
+    ebitda_margin: float | None = None,
+    multiple: float | None = None,
+    portal_migration: float | None = None,
+) -> dict[str, float]:
+    """Price one target on one set of inputs. Returns every intermediate step.
+
+    Three prices come out of this, and the distinction is the whole document:
+      standalone_value  what a financial buyer would pay for it as it stands
+      target_price      standalone plus the seller's share of CSI-only synergy
+      walk_away_ceiling standalone plus ALL the synergy — above this CSI earns
+                        nothing from the deal, so it is the overpayment line
+    """
+    vol = t.volume_base if volume is None else volume
+    marg = t.ebitda_margin_base if ebitda_margin is None else ebitda_margin
+    mult = MULTIPLE_APPLIED["mid"] if multiple is None else multiple
+    portal = PORTAL_MIGRATION_RATE_BASE if portal_migration is None else portal_migration
+
+    revenue = vol * t.revenue_per_shipment
+    standalone_ebitda = revenue * marg
+    platform_cost = incremental_platform_cost(revenue, portal)
+    syn = synergy_components(t, vol)
+    synergy_net = syn["net_of_haircut"] - platform_cost
+
+    standalone_value = standalone_ebitda * mult
+    synergy_value = max(synergy_net, 0.0) * mult
+    target_price = standalone_value + synergy_value * SELLER_SHARE_OF_SYNERGY
+    walk_away = standalone_value + synergy_value
+
+    txn = max(target_price * TRANSACTION_COST_PCT, TRANSACTION_COST_FLOOR)
+    integ = max(vol * INTEGRATION_COST_PER_SHIPMENT, INTEGRATION_COST_FLOOR)
+    holdback = target_price * RETENTION_HOLDBACK_PCT
+    nwc = revenue * WORKING_CAPITAL_PCT_OF_REVENUE
+
+    return {
+        "volume": vol,
+        "revenue": revenue,
+        "ebitda_margin": marg,
+        "standalone_ebitda": standalone_ebitda,
+        "ebitda_if_on_csi_rates": standalone_ebitda + syn["gross_run_rate"],
+        "platform_revenue_share_cost": platform_cost,
+        "synergy_gross_run_rate": syn["gross_run_rate"],
+        "synergy_net_run_rate": synergy_net,
+        "multiple_applied": mult,
+        "standalone_value": standalone_value,
+        "synergy_value": synergy_value,
+        "target_price": target_price,
+        "walk_away_ceiling": walk_away,
+        "overpay_if_synergy_fails": target_price - standalone_value,
+        "transaction_costs": txn,
+        "integration_cost": integ,
+        "retention_holdback": holdback,
+        "working_capital_funded": nwc,
+        "all_in_cost_at_target_price": target_price + txn + integ + holdback + nwc,
+        "all_in_vs_headline": (target_price + txn + integ + holdback + nwc) / target_price
+        if target_price > 0
+        else float("nan"),
+    }
+
+
+def summarize(t: Target) -> dict[str, float | str]:
+    """Low / base / high across all three methods for one target."""
+    base = price_target(t)
+    low = price_target(
+        t,
+        volume=t.volume_low,
+        ebitda_margin=t.ebitda_margin_low,
+        multiple=MULTIPLE_APPLIED["low"],
+        portal_migration=PORTAL_MIGRATION_RATE_HIGH,
+    )
+    high = price_target(
+        t,
+        volume=t.volume_high,
+        ebitda_margin=t.ebitda_margin_high,
+        multiple=MULTIPLE_APPLIED["high"],
+        portal_migration=PORTAL_MIGRATION_RATE_LOW,
+    )
+    e = base["standalone_ebitda"]
+    return {
+        "key": t.key,
+        "name": t.short,
+        "volume_low": t.volume_low,
         "volume_base": t.volume_base,
-        "revenue_base": rev_base,
-        "blended_gross_margin_if_on_csi_rates": gm,
-        "ebitda_low": ebitda_low,
-        "ebitda_base": ebitda_base,
-        "ebitda_high": ebitda_high,
-        "dcf_standalone_low": standalone_low.ev_perpetuity,
-        "dcf_standalone_base": standalone_base.ev_perpetuity,
-        "dcf_standalone_high": standalone_high.ev_perpetuity,
-        "dcf_standalone_base_exitmult_tv": standalone_base.ev_exit_multiple,
-        "dcf_with_synergy_base": with_syn_base.ev_perpetuity,
-        "comps_lmm_low": ebitda_base * lmm["low"],
-        "comps_lmm_mid": ebitda_base * lmm["mid"],
-        "comps_lmm_high": ebitda_base * lmm["high"],
-        "precedent_low": ebitda_base * PRECEDENT_APPLIED["low"],
-        "precedent_mid": ebitda_base * PRECEDENT_APPLIED["mid"],
-        "precedent_high": ebitda_base * PRECEDENT_APPLIED["high"],
-        "synergy_run_rate": run_rate_synergy(t, t.volume_base),
-        "synergy_pv": syn_pv,
-        "walk_away_ev": walk_away,
-        "implied_multiple_at_walk_away": (walk_away / ebitda_base if ebitda_base > 0 else float("nan")),
-        "all_in_cost_at_base_dcf": costs["all_in_cost"],
-        "transaction_costs": costs["transaction_costs"],
-        "integration_cost": costs["integration_cost"],
-        "retention_holdback": costs["retention_holdback"],
-        "working_capital_funded": costs["working_capital_funded"],
-        "wacc_base": WACC_BASE.wacc,
+        "volume_high": t.volume_high,
+        "revenue_base": base["revenue"],
+        "gross_margin_on_csi_rates": blended_gross_margin(t.intl_share),
+        "standalone_ebitda_low": low["standalone_ebitda"],
+        "standalone_ebitda_base": e,
+        "standalone_ebitda_high": high["standalone_ebitda"],
+        "proxy_value_low": low["standalone_value"],
+        "proxy_value_base": base["standalone_value"],
+        "proxy_value_high": high["standalone_value"],
+        "comps_deathcare_low": e * COMP_SETS["deathcare_public"]["low"],
+        "comps_deathcare_high": e * COMP_SETS["deathcare_public"]["high"],
+        "comps_logistics_low": e * COMP_SETS["logistics_public"]["low"],
+        "comps_logistics_high": e * COMP_SETS["logistics_public"]["high"],
+        "precedent_low": e * PRECEDENT_APPLIED["low"],
+        "precedent_mid": e * PRECEDENT_APPLIED["mid"],
+        "precedent_high": e * PRECEDENT_APPLIED["high"],
+        "synergy_gross_run_rate": base["synergy_gross_run_rate"],
+        "platform_revenue_share_cost": base["platform_revenue_share_cost"],
+        "synergy_net_run_rate": base["synergy_net_run_rate"],
+        "target_price_base": base["target_price"],
+        "walk_away_ceiling_base": base["walk_away_ceiling"],
+        "overpay_if_synergy_fails": base["overpay_if_synergy_fails"],
+        "all_in_cost_base": base["all_in_cost_at_target_price"],
+        "all_in_vs_headline": base["all_in_vs_headline"],
+        "implied_multiple_at_target_price": base["target_price"] / e if e > 0 else float("nan"),
     }
 
 
 def sensitivity(t: Target) -> list[dict[str, float | str]]:
-    """One-at-a-time driver sensitivity on the base-case standalone DCF.
+    """One input at a time, across its own plausible range, on the base-case target price."""
+    base = price_target(t)["target_price"]
+    rows: list[dict[str, float | str]] = []
 
-    This is the table a credit committee reads first: which input, moved alone
-    across its own plausible range, moves the answer most.
-    """
-    base = project(
-        t, t.volume_base, t.standalone_ebitda_margin_base, WACC_BASE, include_synergy=False
-    ).ev_perpetuity
-
-    out: list[dict[str, float | str]] = []
-
-    def record(driver: str, low_ev: float, high_ev: float, low_lbl: str, high_lbl: str) -> None:
-        out.append(
+    def rec(driver: str, lo: float, hi: float, lo_lbl: str, hi_lbl: str) -> None:
+        rows.append(
             {
                 "target": t.key,
                 "driver": driver,
-                "low_input": low_lbl,
-                "high_input": high_lbl,
-                "ev_low": low_ev,
-                "ev_base": base,
-                "ev_high": high_ev,
-                "swing_abs": abs(high_ev - low_ev),
-                "swing_pct_of_base": (abs(high_ev - low_ev) / base if base else float("nan")),
+                "low_input": lo_lbl,
+                "high_input": hi_lbl,
+                "price_low": lo,
+                "price_base": base,
+                "price_high": hi,
+                "swing_abs": abs(hi - lo),
+                "swing_pct_of_base": abs(hi - lo) / base if base else float("nan"),
             }
         )
 
-    record(
-        "volume",
-        project(t, t.volume_low, t.standalone_ebitda_margin_base, WACC_BASE, False).ev_perpetuity,
-        project(t, t.volume_high, t.standalone_ebitda_margin_base, WACC_BASE, False).ev_perpetuity,
+    rec(
+        "shipment volume",
+        price_target(t, volume=t.volume_low)["target_price"],
+        price_target(t, volume=t.volume_high)["target_price"],
         f"{t.volume_low:,.0f}",
         f"{t.volume_high:,.0f}",
     )
-    record(
-        "ebitda_margin",
-        project(t, t.volume_base, t.standalone_ebitda_margin_low, WACC_BASE, False).ev_perpetuity,
-        project(t, t.volume_base, t.standalone_ebitda_margin_high, WACC_BASE, False).ev_perpetuity,
-        f"{t.standalone_ebitda_margin_low:.0%}",
-        f"{t.standalone_ebitda_margin_high:.0%}",
+    rec(
+        "its EBITDA margin",
+        price_target(t, ebitda_margin=t.ebitda_margin_low)["target_price"],
+        price_target(t, ebitda_margin=t.ebitda_margin_high)["target_price"],
+        f"{t.ebitda_margin_low:.0%}",
+        f"{t.ebitda_margin_high:.0%}",
     )
-    record(
-        "wacc",
-        project(t, t.volume_base, t.standalone_ebitda_margin_base, WACC_HIGH, False).ev_perpetuity,
-        project(t, t.volume_base, t.standalone_ebitda_margin_base, WACC_LOW, False).ev_perpetuity,
-        f"{WACC_HIGH.wacc:.1%}",
-        f"{WACC_LOW.wacc:.1%}",
+    rec(
+        "the multiple",
+        price_target(t, multiple=MULTIPLE_APPLIED["low"])["target_price"],
+        price_target(t, multiple=MULTIPLE_APPLIED["high"])["target_price"],
+        f"{MULTIPLE_APPLIED['low']:.1f}x",
+        f"{MULTIPLE_APPLIED['high']:.1f}x",
     )
-    att_low = replace(t, annual_book_attrition=max(t.annual_book_attrition - 0.05, 0.0))
-    att_high = replace(t, annual_book_attrition=t.annual_book_attrition + 0.08)
-    record(
-        "book_attrition",
-        project(
-            att_high, t.volume_base, t.standalone_ebitda_margin_base, WACC_BASE, False
-        ).ev_perpetuity,
-        project(
-            att_low, t.volume_base, t.standalone_ebitda_margin_base, WACC_BASE, False
-        ).ev_perpetuity,
-        f"{att_high.annual_book_attrition:.0%}",
-        f"{att_low.annual_book_attrition:.0%}",
+    lo_rps = replace(t, revenue_per_shipment=t.revenue_per_shipment * 0.80)
+    hi_rps = replace(t, revenue_per_shipment=t.revenue_per_shipment * 1.20)
+    rec(
+        "revenue per shipment",
+        price_target(lo_rps)["target_price"],
+        price_target(hi_rps)["target_price"],
+        f"${t.revenue_per_shipment * 0.80:,.0f}",
+        f"${t.revenue_per_shipment * 1.20:,.0f}",
     )
-    rps_low = replace(t, revenue_per_shipment=t.revenue_per_shipment * 0.80)
-    rps_high = replace(t, revenue_per_shipment=t.revenue_per_shipment * 1.20)
-    record(
-        "revenue_per_shipment",
-        project(
-            rps_low, t.volume_base, t.standalone_ebitda_margin_base, WACC_BASE, False
-        ).ev_perpetuity,
-        project(
-            rps_high, t.volume_base, t.standalone_ebitda_margin_base, WACC_BASE, False
-        ).ev_perpetuity,
-        f"{t.revenue_per_shipment * 0.80:,.0f}",
-        f"{t.revenue_per_shipment * 1.20:,.0f}",
+    rec(
+        "platform revenue share (portal migration)",
+        price_target(t, portal_migration=PORTAL_MIGRATION_RATE_HIGH)["target_price"],
+        price_target(t, portal_migration=PORTAL_MIGRATION_RATE_LOW)["target_price"],
+        "100% on portal",
+        "0% on portal",
     )
-    return out
+    return rows
 
 
 def unit_card() -> list[dict[str, float | str]]:
-    """What is ONE annual shipment of acquired volume worth?
-
-    This is the re-usable artifact. The instant a real volume number arrives for
-    any target, multiply. It also prices the two unidentified domains without
-    pretending to know anything about them.
-    """
-    rows: list[dict[str, float | str]] = []
+    """What is ONE annual shipment of acquired volume worth? Multiply when a real number arrives."""
     probe = Target(
         key="unit",
         name="one annual shipment",
+        short="unit",
         evidence="model construct",
         volume_low=1,
         volume_base=1000,
         volume_high=1,
         revenue_per_shipment=CSI_REVENUE_PER_SHIPMENT,
         intl_share=0.50,
-        standalone_ebitda_margin_low=0.05,
-        standalone_ebitda_margin_base=0.11,
-        standalone_ebitda_margin_high=0.18,
-        revenue_growth=0.010,
+        ebitda_margin_low=0.05,
+        ebitda_margin_base=0.11,
+        ebitda_margin_high=0.18,
         carrier_rerate_per_shipment=90.0,
-        desk_cost_saving_per_shipment=40.0,
+        desk_saving_per_shipment=40.0,
         overhead_elimination_annual=0.0,
         crosssell_shipments_annual=0.0,
-        annual_book_attrition=0.07,
+        scores={},
+        unscored=tuple(SCORE_WEIGHTS),
     )
-    for margin_label, margin in (
-        ("low 5%", probe.standalone_ebitda_margin_low),
-        ("base 11%", probe.standalone_ebitda_margin_base),
-        ("high 18%", probe.standalone_ebitda_margin_high),
+    rows: list[dict[str, float | str]] = []
+    for label, marg in (
+        ("low (5%)", probe.ebitda_margin_low),
+        ("base (11%)", probe.ebitda_margin_base),
+        ("high (18%)", probe.ebitda_margin_high),
     ):
-        standalone = project(probe, 1000, margin, WACC_BASE, False).ev_perpetuity / 1000.0
-        with_syn = project(probe, 1000, margin, WACC_BASE, True).ev_perpetuity / 1000.0
+        p = price_target(probe, volume=1000, ebitda_margin=marg)
         rows.append(
             {
-                "standalone_ebitda_margin": margin_label,
-                "ev_per_annual_shipment_standalone": standalone,
-                "ev_per_annual_shipment_to_csi": with_syn,
-                "synergy_per_annual_shipment": with_syn - standalone,
-                "walk_away_per_annual_shipment": standalone
-                + (with_syn - standalone) * SYNERGY_SHARE_CONCEDED_TO_SELLER,
+                "its_ebitda_margin": label,
+                "revenue_per_shipment": CSI_REVENUE_PER_SHIPMENT,
+                "standalone_value_per_shipment": p["standalone_value"] / 1000.0,
+                "synergy_value_per_shipment": p["synergy_value"] / 1000.0,
+                "target_price_per_shipment": p["target_price"] / 1000.0,
+                "walk_away_per_shipment": p["walk_away_ceiling"] / 1000.0,
+                "all_in_cost_per_shipment": p["all_in_cost_at_target_price"] / 1000.0,
             }
         )
     return rows
 
 
-# ---------------------------------------------------------------------------
-# Output
-# ---------------------------------------------------------------------------
+def build_case_value(b: BuildCase) -> dict[str, float | str]:
+    """Value a line CSI would run itself, at low / base / high capture."""
+    out: dict[str, float | str] = {"key": b.key, "name": b.name, "basis": b.basis}
+    for label, cap in (
+        ("low", b.csi_capture_low),
+        ("base", b.csi_capture_base),
+        ("high", b.csi_capture_high),
+    ):
+        pool = {
+            "low": b.pool_low,
+            "base": b.pool_central,
+            "high": b.pool_high,
+        }[label]
+        revenue = pool * cap
+        ebitda = revenue * b.ebitda_margin
+        out[f"revenue_{label}"] = revenue
+        out[f"ebitda_{label}"] = ebitda
+        out[f"value_at_5x_{label}"] = ebitda * MULTIPLE_APPLIED["mid"]
+    out["setup_cost"] = b.setup_cost
+    out["payback_years_base"] = (
+        b.setup_cost / out["ebitda_base"] if out["ebitda_base"] else float("nan")  # type: ignore[operator]
+    )
+    return out
 
 
-def _write(df: pd.DataFrame, stem: str, sources: list[str], note: str) -> None:
+def csi_level_dcf(w: WaccInputs) -> list[dict[str, float]]:
+    """The one DCF, at CSI level, where every input is a measured CSI number."""
+    wacc = w.wacc
+    if wacc <= CSI_TERMINAL_GROWTH:
+        raise ValueError(f"WACC {wacc:.4f} must exceed terminal growth {CSI_TERMINAL_GROWTH}")
+    rows: list[dict[str, float]] = []
+    prev_rev = CSI_REVENUE_RUN_RATE
+    for i in range(1, CSI_FORECAST_YEARS + 1):
+        revenue = prev_rev * (1.0 + CSI_REVENUE_GROWTH)
+        ebitda = revenue * CSI_EBITDA_MARGIN
+        capex = revenue * CSI_CAPEX_PCT
+        ebit = ebitda - capex
+        tax = max(ebit, 0.0) * w.tax_rate
+        dnwc = (revenue - prev_rev) * WORKING_CAPITAL_PCT_OF_REVENUE
+        fcf = ebitda - tax - capex - dnwc
+        df = 1.0 / ((1.0 + wacc) ** i)
+        rows.append(
+            {
+                "year": float(i),
+                "revenue": revenue,
+                "ebitda": ebitda,
+                "capex": capex,
+                "tax": tax,
+                "delta_nwc": dnwc,
+                "fcf": fcf,
+                "discount_factor": df,
+                "pv": fcf * df,
+            }
+        )
+        prev_rev = revenue
+    return rows
+
+
+def csi_level_valuation(w: WaccInputs) -> dict[str, float]:
+    rows = csi_level_dcf(w)
+    pv_fcst = sum(r["pv"] for r in rows)
+    last = rows[-1]
+    tv_perp = last["fcf"] * (1.0 + CSI_TERMINAL_GROWTH) / (w.wacc - CSI_TERMINAL_GROWTH)
+    tv_exit = last["ebitda"] * MULTIPLE_APPLIED["mid"]
+    return {
+        "wacc": w.wacc,
+        "cost_of_equity": w.cost_of_equity,
+        "pv_forecast": pv_fcst,
+        "ev_perpetuity": pv_fcst + tv_perp * last["discount_factor"],
+        "ev_exit_multiple": pv_fcst + tv_exit * last["discount_factor"],
+        "ev_perpetuity_over_ebitda": (pv_fcst + tv_perp * last["discount_factor"])
+        / CSI_EBITDA_RUN_RATE,
+    }
+
+
+# ===========================================================================
+# 10. Output
+# ===========================================================================
+
+SOURCES: Final[list[str]] = [
+    "data/derived/annual-totals.csv",
+    "data/derived/adjacent-lane-sizing.csv",
+    "data/raw/geo_4_intl_dest_by_year.tsv",
+    "reports/carrier-margin-resolved.md",
+    "reports/the-25m-gap.md",
+    "reports/freightflow-agreement-review.md (Ex. C 5.1(b)-(c) revenue share tiers)",
+    "scripts/target_valuation_model.py (constants, each labelled)",
+]
+
+NOTE: Final[str] = (
+    "PRE-CONTACT FRAMEWORK. No target has supplied financials and no private intel "
+    "exists (confirmed 2026-11-29). Every volume and margin input is [ESTIMATE] or "
+    "[ASSUMPTION] with its basis in the script constants. No per-target DCF, by "
+    "decision. These are ranges, not prices. CLAUDE.md 7.3, 7.5."
+)
+
+
+def _write(df: pd.DataFrame, stem: str, note: str = NOTE) -> None:
     DERIVED.mkdir(parents=True, exist_ok=True)
     path = DERIVED / f"{stem}.csv"
     df.to_csv(path, index=False)
     meta = {
-        "source_files": sources,
+        "source_files": SOURCES,
         "output_rows": int(len(df)),
         "script": "scripts/target_valuation_model.py",
         "script_version": SCRIPT_VERSION,
@@ -833,90 +985,68 @@ def _write(df: pd.DataFrame, stem: str, sources: list[str], note: str) -> None:
 
 
 def main() -> None:
-    sources = [
-        "data/derived/annual-totals.csv",
-        "reports/carrier-margin-resolved.md",
-        "reports/the-25m-gap.md",
-        "data/derived/adjacent-lane-sizing.csv",
-        "data/raw/geo_4_intl_dest_by_year.tsv",
-        "scripts/target_valuation_model.py (constants)",
-    ]
+    annual = REPO / "data" / "derived" / "annual-totals.csv"
+    if annual.exists():
+        hist = pd.read_csv(annual)
+        print(f"read {annual.name}: {len(hist)} rows (provenance for CSI unit economics)")
 
     print(
-        f"WACC: base {WACC_BASE.wacc:.2%}  low {WACC_LOW.wacc:.2%}  high {WACC_HIGH.wacc:.2%}"
+        f"contract check: platform share on $2,800,000 portal revenue = "
+        f"${platform_revenue_share(2_800_000):,.0f} (contract's own example: $73,000)"
     )
-    print(f"  base cost of equity {WACC_BASE.cost_of_equity:.2%}, "
-          f"after-tax debt {WACC_BASE.cost_of_debt_after_tax:.2%}")
 
-    summary = pd.DataFrame([value_one_target(t) for t in TARGETS])
-    _write(
-        summary,
-        "target-valuation-summary",
-        sources,
-        "Pre-contact valuation framework. NO target has supplied financials. Every "
-        "volume and margin input is [ESTIMATE] or [ASSUMPTION] with its basis in the "
-        "script constants. Not a price. CLAUDE.md 7.3, 7.5.",
-    )
+    _write(pd.DataFrame([scorecard(t) for t in TARGETS]), "target-scorecard")
+
+    summary = pd.DataFrame([summarize(t) for t in TARGETS])
+    _write(summary, "target-valuation-summary")
 
     sens = pd.DataFrame([r for t in TARGETS for r in sensitivity(t)])
     sens = sens.sort_values(["target", "swing_abs"], ascending=[True, False])
+    _write(sens, "target-valuation-sensitivity")
+
+    _write(pd.DataFrame(unit_card()), "target-valuation-unit-card")
+    _write(pd.DataFrame([build_case_value(b) for b in BUILD_CASES]), "build-case-value")
+
+    dcf_rows: list[dict[str, float | str]] = []
+    for label, w in (("base", WACC_BASE), ("low", WACC_LOW), ("high", WACC_HIGH)):
+        v = csi_level_valuation(w)
+        dcf_rows.append({"scenario": label, **v})
     _write(
-        sens,
-        "target-valuation-sensitivity",
-        sources,
-        "One-at-a-time driver sensitivity on the base-case standalone DCF per target.",
+        pd.DataFrame(dcf_rows),
+        "csi-level-dcf",
+        "The ONE discounted cash flow in this work, at CSI level, where the inputs are "
+        "measured CSI numbers. Internal planning only. NOT a valuation of CSI for any "
+        "outside party. CLAUDE.md 7.5.",
     )
 
-    detail_rows: list[dict[str, float | str]] = []
-    for t in TARGETS:
-        res = project(
-            t, t.volume_base, t.standalone_ebitda_margin_base, WACC_BASE, include_synergy=True
-        )
-        for r in res.rows:
-            detail_rows.append(
-                {
-                    "target": t.key,
-                    "year": r.year,
-                    "revenue": r.revenue,
-                    "standalone_ebitda": r.ebitda,
-                    "synergy_ebitda": r.synergy_ebitda,
-                    "capex": r.capex,
-                    "delta_nwc": r.delta_nwc,
-                    "tax": r.tax,
-                    "fcf": r.fcf,
-                    "discount_factor": r.discount_factor,
-                    "pv": r.pv,
-                }
-            )
-    _write(
-        pd.DataFrame(detail_rows),
-        "target-valuation-dcf-detail",
-        sources,
-        "Year-by-year base-case FCF build including phased synergy, per target.",
-    )
+    print("\n--- strategic fit ---")
+    for row in pd.DataFrame([scorecard(t) for t in TARGETS]).itertuples():
+        score = "n/a" if pd.isna(row.score) else f"{row.score:5.1f}"
+        print(f"{row.name:16s} score {score}  coverage {row.coverage:5.0%}")
 
-    _write(
-        pd.DataFrame(unit_card()),
-        "target-valuation-unit-card",
-        sources,
-        "Value of one annual shipment of acquired volume. Multiply by a verified "
-        "volume figure the moment one exists.",
-    )
-
-    print("\n--- base case, standalone DCF (perpetuity TV) ---")
-    for row in summary.itertuples():
+    print("\n--- value ranges, $000 ---")
+    for r in summary.itertuples():
         print(
-            f"{row.key:16s} rev ${row.revenue_base/1e6:5.2f}M  "
-            f"EBITDA ${row.ebitda_base/1e3:6.0f}K  "
-            f"DCF ${row.dcf_standalone_base/1e6:5.2f}M  "
-            f"walk-away ${row.walk_away_ev/1e6:5.2f}M  "
-            f"all-in ${row.all_in_cost_at_base_dcf/1e6:5.2f}M"
+            f"{r.name:16s} EBITDA {r.standalone_ebitda_base/1e3:6.0f}  "
+            f"standalone {r.proxy_value_base/1e3:6.0f}  "
+            f"target {r.target_price_base/1e3:6.0f}  "
+            f"ceiling {r.walk_away_ceiling_base/1e3:6.0f}  "
+            f"all-in {r.all_in_cost_base/1e3:6.0f}  "
+            f"({r.implied_multiple_at_target_price:.1f}x)"
         )
 
-    print("\n--- top sensitivity driver per target ---")
+    print("\n--- what moves the price most ---")
     for key, grp in sens.groupby("target", sort=False):
-        top = grp.iloc[0]
-        print(f"{key:16s} {top['driver']:22s} swings {top['swing_pct_of_base']:6.1%} of base EV")
+        for row in grp.head(2).itertuples():
+            print(f"{key:14s} {row.driver:42s} {row.swing_pct_of_base:6.0%} of base price")
+
+    print("\n--- CSI-level DCF (internal planning only) ---")
+    for r in pd.DataFrame(dcf_rows).itertuples():
+        print(
+            f"{r.scenario:5s} WACC {r.wacc:6.2%}  EV(perpetuity) ${r.ev_perpetuity/1e6:5.1f}M  "
+            f"EV(exit mult) ${r.ev_exit_multiple/1e6:5.1f}M  "
+            f"= {r.ev_perpetuity_over_ebitda:4.1f}x EBITDA"
+        )
 
 
 if __name__ == "__main__":

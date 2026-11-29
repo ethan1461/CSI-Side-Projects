@@ -6,52 +6,351 @@
 <title>Repatriation from the United States to Iceland | Cargo Sales International</title>
 <meta name="description" content="Repatriation from the United States to Iceland: documentation, airline booking from eight US gateways, no booking fee, and a named agent available at any hour.">
 <link rel="canonical" href="https://www.cargosalesintl.com/repatriation/iceland/">
-<link rel="stylesheet" href="../assets/csi-pages.css">
+<meta property="og:title" content="Repatriation from the United States to Iceland | Cargo Sales International">
+<meta property="og:description" content="Repatriation from the United States to Iceland: documentation, airline booking from eight US gateways, no booking fee, and a named agent available at any hour.">
+<meta property="og:type" content="website">
+<link rel="icon" href="../assets/brand/csi-favicon.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Open+Sans:wght@300;400;500;600;700&family=Roboto:wght@400;700&display=swap">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+--csi-navy:#1b4a79;--csi-blue:#2386b3;--csi-teal:#3987ab;--csi-link:#1a78a1;
+--csi-form:#167dc1;--logo-sky:#3086af;--gradient-start:#1f4d7b;
+--gradient-end:#4f7399;--btn-outline-ink:#345e89;
+--footer-rule:#7692af;--surface:#ffffff;--surface-alt:#f9f9f9;
+--ink:#000000;--text-form:#393939;--text-muted:#616161;
+--border:#e5e5e5;--divider:#e0e4e5;
+--shadow-card:0 9px 22px 0 rgba(0,0,0,0.2);--shadow-header:0 2px 5px rgba(0,0,0,0.1);
+--font-display:Roboto,"Helvetica Neue",Arial,sans-serif;
+--font-body:"Open Sans","Segoe UI",Arial,sans-serif;
+--font-banner:"Bebas Neue",Impact,"Arial Narrow",sans-serif;
+}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--surface);color:var(--ink);
+font:400 18px/1.5 var(--font-body);-webkit-font-smoothing:antialiased;
+overflow-x:hidden}
+a,p,li,td,summary{overflow-wrap:anywhere}
+img,svg{max-width:100%;display:block}
+a{color:var(--csi-link)}
+.wrap{max-width:1200px;width:80%;margin:0 auto}
+@media (max-width:992px){.wrap{width:88%}}
+@media (max-width:575px){.wrap{width:100%;padding:0 18px}}
+
+/* ---- buttons: the kit's four treatments ---- */
+.btn{display:inline-flex;align-items:center;justify-content:center;
+padding:12px 30px;border-radius:5px;font:700 18px/1.5 var(--font-body);
+text-transform:uppercase;text-decoration:none;border:0;cursor:pointer;
+white-space:nowrap;max-width:100%}
+/* A destination name can make a button wider than a phone. Let it wrap rather
+   than push the whole page sideways. */
+@media (max-width:620px){.btn{white-space:normal;text-align:center}}
+.btn-primary{background:linear-gradient(var(--gradient-start),var(--gradient-end));
+color:#fff}
+.btn-primary:hover{background:var(--csi-blue)}
+.btn-outline{background:transparent;color:#fff;
+border:2px solid rgba(255,255,255,.7)}
+.btn-outline:hover{border-color:#fff}
+/* A documented extension to the kit's four treatments. On navy, the primary
+   gradient (#1f4d7b -> #4f7399) sits too close to the ground to read as a button,
+   so on dark sections it inverts to white with a navy label — the nav pill
+   reversed. Brand colours only; no new hue is introduced. */
+.hero .btn-primary,.band .btn-primary{background:#fff;color:var(--csi-navy)}
+.hero .btn-primary:hover,.band .btn-primary:hover{background:#e8eef4}
+.btn-pill{background:var(--csi-navy);color:#fff;padding:10px 20px;
+font:500 18px/1.5 var(--font-body);text-transform:none}
+.btn-pill:hover{background:var(--csi-blue)}
+
+/* ---- header: utility bar + nav, per the kit ---- */
+.topbar{background:var(--surface);border-bottom:1px solid var(--border);
+font:600 18px/1.5 var(--font-body)}
+.topbar .wrap{display:flex;justify-content:flex-end;align-items:center;gap:14px;
+padding:9px 0}
+.topbar a{color:var(--ink);text-decoration:none}
+.topbar a:hover{color:var(--csi-blue)}
+.topbar .sep{color:var(--border)}
+.main-header{position:sticky;top:0;z-index:60;background:var(--surface);
+box-shadow:var(--shadow-header)}
+.main-header .wrap{display:flex;align-items:center;justify-content:space-between;
+gap:24px;padding:12px 0}
+.logo img{width:170px;height:auto}
+.navbar{display:flex;align-items:center;gap:30px}
+.navbar a:not(.btn){font:500 18px/1.5 var(--font-body);color:var(--csi-navy);
+text-decoration:none}
+.navbar a:not(.btn):hover{color:var(--csi-blue)}
+
+/* ---- hero banner: Bebas Neue over photography, per the kit ---- */
+.hero{position:relative;background:var(--csi-navy);color:#fff;isolation:isolate}
+.hero .media{position:absolute;inset:0;z-index:-2;overflow:hidden}
+.hero .media img,.hero .media svg{width:100%;height:100%;object-fit:cover}
+.hero .scrim{position:absolute;inset:0;z-index:-1;
+background:linear-gradient(100deg,rgba(13,38,64,.93) 0%,rgba(13,38,64,.8) 44%,
+rgba(13,38,64,.42) 100%)}
+.hero.motif .scrim{background:linear-gradient(100deg,rgba(13,38,64,.8) 0%,
+rgba(13,38,64,.46) 52%,rgba(13,38,64,.08) 100%)}
+.hero .wrap{padding:72px 0 64px}
+.hero .inner{max-width:42rem}
+.crumb{font:400 16px/1.5 var(--font-body);color:#bcd0e2;margin-bottom:20px}
+.crumb a{color:#bcd0e2;text-decoration:none}
+.crumb a:hover{color:#fff;text-decoration:underline}
+.hero h1{font:400 clamp(2.4rem,5.2vw,65px)/1.08 var(--font-banner);
+letter-spacing:2px;text-transform:uppercase;margin:0 0 20px;text-wrap:balance}
+.hero .lead{font:300 clamp(1.05rem,2vw,22px)/1.4 var(--font-body);color:#dbe6f0;
+margin:0 0 22px;max-width:34em}
+.proof{display:inline-flex;align-items:baseline;gap:12px;padding:14px 22px;
+border-radius:5px;background:rgba(255,255,255,.1);
+border:1px solid rgba(255,255,255,.2);margin-bottom:26px}
+.proof .n{font:700 40px/1 var(--font-body)}
+.proof .t{font-size:16px;color:#cfdde9}
+.actions{display:flex;flex-wrap:wrap;gap:14px}
+
+/* ---- stat cards ---- */
+.stats{background:var(--surface-alt);padding:50px 0}
+.stats .row{display:grid;grid-template-columns:repeat(4,1fr);gap:30px}
+.stat{background:var(--surface);border-radius:20px;box-shadow:var(--shadow-card);
+padding:34px 24px;text-align:center}
+.stat .n{font:700 44px/1.2 var(--font-body);color:var(--csi-navy)}
+.stat .l{font:400 16px/1.3 var(--font-body);text-transform:uppercase;
+color:var(--text-muted);margin-top:8px;letter-spacing:.04em}
+
+/* ---- sections ---- */
+section{padding:70px 0}
+h2{font:400 clamp(1.8rem,3.6vw,50px)/1.2 var(--font-display);
+color:var(--csi-blue);margin:0 0 20px;text-wrap:balance}
+h2.navy{color:var(--csi-navy);font-weight:700;text-transform:uppercase}
+h3{font:600 20px/1.3 var(--font-body);color:var(--csi-navy);margin:0 0 8px}
+.eyebrow{font:700 14px/1.3 var(--font-body);letter-spacing:2px;
+text-transform:uppercase;color:var(--csi-teal);margin-bottom:12px}
+.intro{font:300 22px/1.4 var(--font-body);color:var(--text-form);max-width:60ch;
+margin:0 0 36px}
+p{margin:0 0 16px}
+
+/* ---- checklist ---- */
+.docs{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));
+gap:24px}
+.doc{background:var(--surface);border-radius:20px;box-shadow:var(--shadow-card);
+padding:28px 30px;display:flex;flex-direction:column}
+.doc p{margin:0;font-size:17px;color:var(--text-form)}
+.who{align-self:flex-start;margin-top:auto;padding-top:18px}
+.who b{display:inline-block;padding:5px 13px;border-radius:5px;
+background:rgba(35,134,179,.12);color:var(--csi-link);
+font:700 12px/1.3 var(--font-body);letter-spacing:1.4px;text-transform:uppercase}
+.reqs{display:grid;grid-template-columns:repeat(auto-fit,minmax(265px,1fr));
+gap:26px;margin-top:36px}
+.req{border-left:3px solid var(--csi-teal);padding:4px 0 4px 18px}
+.req p{margin:0;font-size:17px;color:var(--text-form)}
+.note{margin-top:36px;padding:24px 26px;background:var(--surface-alt);
+border-radius:20px;font-size:16px;color:var(--text-muted)}
+.note.warn{border-left:4px solid var(--csi-teal)}
+.note p{margin:0}
+details{margin-top:16px}
+details summary{cursor:pointer;font-weight:600;color:var(--csi-navy)}
+details ul,details ol{margin:12px 0 0;padding-left:22px;font-size:16px;
+color:var(--text-form)}
+details li{margin-bottom:8px}
+
+/* ---- features / faq / table ---- */
+.feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:34px}
+.feat p{margin:0;font-size:17px;color:var(--text-form)}
+.feat .rule{width:34px;height:3px;background:var(--csi-teal);margin-bottom:14px}
+.faq{max-width:74ch}
+.faq details{border-bottom:1px solid var(--divider);padding:20px 0;margin:0}
+.faq summary{font-size:19px}
+.faq details p{margin:12px 0 0;color:var(--text-form);font-size:17px}
+table{border-collapse:collapse;width:100%;max-width:460px;font-size:17px}
+th,td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--divider)}
+th{font:700 14px/1.3 var(--font-body);letter-spacing:1.6px;text-transform:uppercase;
+color:var(--text-muted)}
+td:last-child,th:last-child{text-align:right}
+
+/* ---- band + request form ---- */
+.band{background:var(--csi-navy);color:#fff;text-align:center;padding:80px 0}
+.band h2{font:700 clamp(1.9rem,4vw,60px)/1.1 var(--font-display);
+text-transform:uppercase;color:#fff;margin:0 auto 20px;max-width:20ch}
+.band p{font:300 22px/1.4 var(--font-body);color:#d4e1ed;max-width:54ch;
+margin:0 auto 30px}
+.band .actions{justify-content:center}
+.request{background:var(--surface-alt);padding:70px 0}
+.request .inner{display:grid;grid-template-columns:.85fr 1.15fr;gap:50px;
+align-items:start}
+.request .phone{margin-top:26px;padding-top:24px;
+border-top:1px solid var(--divider)}
+.request .phone .big{font:700 30px/1.2 var(--font-body);color:var(--csi-navy);
+margin-top:8px}
+.request .phone a{color:var(--csi-navy);text-decoration:none}
+.card{background:var(--surface);border-radius:20px;box-shadow:var(--shadow-card);
+padding:34px}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.f{display:flex;flex-direction:column;gap:7px}
+.f.wide{grid-column:1/-1}
+.f label{font:600 15px/1.3 var(--font-body);color:var(--text-form)}
+.f input,.f select,.f textarea{font:400 17px/1.5 var(--font-body);padding:11px 13px;
+border:1px solid var(--csi-form);border-radius:0;background:var(--surface);
+color:var(--text-form);width:100%}
+.f input:focus,.f select:focus,.f textarea:focus{outline:2px solid var(--csi-navy);
+outline-offset:1px}
+.f textarea{min-height:90px;resize:vertical}
+.card .btn{width:100%;margin-top:22px;padding:15px}
+.card .fine{font-size:14px;color:var(--text-muted);margin:16px 0 0}
+
+/* ---- places + footer ---- */
+.places{columns:3;column-gap:34px;list-style:none;padding:0;margin:0;font-size:17px}
+.places li{margin-bottom:9px;break-inside:avoid}
+.places a{text-decoration:none}
+.places a:hover{text-decoration:underline}
+footer{background:var(--csi-navy);color:#fff;padding:60px 0 34px}
+footer img{width:190px;margin-bottom:22px}
+footer a{color:#fff;font-weight:300}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr;gap:50px}
+footer .h{font:700 14px/1.3 var(--font-body);letter-spacing:2px;
+text-transform:uppercase;margin-bottom:20px}
+footer .fine{margin-top:30px;padding-top:20px;
+border-top:1px solid var(--footer-rule);font-size:15px;font-weight:300;
+color:#d4e1ed;max-width:76ch}
+
+@media (max-width:992px){
+.request .inner{grid-template-columns:1fr;gap:34px}
+.stats .row{grid-template-columns:repeat(2,1fr)}
+.places{columns:2}
+.navbar a:not(.btn){display:none}
+footer .cols{grid-template-columns:1fr;gap:30px}
+}
+@media (max-width:768px){
+.topbar{font-size:15px}
+.topbar .wrap{justify-content:center;flex-wrap:wrap;gap:8px}
+.logo img{width:140px}
+}
+@media (max-width:575px){
+.stats .row,.fields{grid-template-columns:1fr}
+.places{columns:1}
+section,.request,.band{padding:44px 0}
+.hero .wrap{padding:48px 0 44px}
+.card{padding:22px}
+.intro{font-size:19px}
+}
+@media print{.topbar,.main-header,.request,.band,footer{display:none}
+.hero{background:#fff;color:#000}.hero .media,.hero .scrim{display:none}
+.hero h1,.hero .lead,.crumb{color:#000}}
+</style>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Service", "name": "Repatriation from the United States to Iceland", "serviceType": "Repatriation of human remains from the United States to Iceland", "provider": {"@type": "Organization", "name": "Cargo Sales International", "url": "https://www.cargosalesintl.com", "telephone": "+1 (866) 287-2583", "email": "bookings@cargosalesintl.com"}, "areaServed": [{"@type": "Country", "name": "United States"}, {"@type": "Place", "name": "Iceland"}], "url": "https://www.cargosalesintl.com/repatriation/iceland/"}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How soon can you move someone to Iceland?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the consulate, the documentation and the flight schedule that week. Call us with the details and we will give you a real answer rather than a range — and if a date you have promised a family is not achievable, we will say so straight away."}}, {"@type": "Question", "name": "What does it cost?", "acceptedAnswer": {"@type": "Answer", "text": "You pay the air rate for the routing you choose. There is no Cargo Sales booking fee on top of it, and there never has been. Call or email and we will quote your specific case."}}, {"@type": "Question", "name": "What documentation does Iceland require?", "acceptedAnswer": {"@type": "Answer", "text": "Requirements differ by consulate and they change, so we confirm them case by case rather than publishing a list that may be wrong on the day you need it. The consular work is part of the booking, not an extra you arrange yourself."}}, {"@type": "Question", "name": "Can you collect from our funeral home?", "acceptedAnswer": {"@type": "Answer", "text": "In Miami, Houston and Los Angeles, yes. Elsewhere we will arrange the transfer to the gateway with you."}}, {"@type": "Question", "name": "Can you bring someone from Iceland into the United States?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We handle departures from the United States ourselves; for an arrival, a licensed customs partner from our network clears at the gateway and we carry the onward journey from there. Call us and we will arrange both halves."}}]}]</script>
 </head>
 <body>
-<main>
-<nav aria-label="Breadcrumb"><a href="index.html">Repatriation</a> &rsaquo;
-<a href="europe.html">Europe</a> &rsaquo;
-<span>Iceland</span></nav>
-
+<div class="topbar"><div class="wrap">
+<a href="tel:+18662872583">+1 (866) 287-2583</a>
+<span class="sep">|</span>
+<a href="mailto:bookings@cargosalesintl.com">bookings@cargosalesintl.com</a>
+</div></div>
+<header class="main-header"><div class="wrap">
+<a class="logo" href="/"><img src="../assets/brand/csi-logo-color.webp"
+alt="Cargo Sales International" width="170" height="84"></a>
+<nav class="navbar">
+<a href="index.html">Destinations</a>
+<a href="#documents">What you need</a>
+<a href="#questions">Questions</a>
+<a class="btn btn-pill" href="#request">Get a quote</a>
+</nav></div></header><section class="hero motif">
+<div class="media"><svg viewBox="0 0 1200 700" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Abstract flight path motif for Iceland" preserveAspectRatio="xMidYMid slice">
+<defs>
+<linearGradient id="f" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0%" stop-color="#143a5f"/><stop offset="100%" stop-color="#1b4a79"/>
+</linearGradient>
+<linearGradient id="a" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0%" stop-color="#3086af" stop-opacity="0.12"/>
+<stop offset="55%" stop-color="#3086af" stop-opacity="0.95"/>
+<stop offset="100%" stop-color="#2386b3" stop-opacity="0.35"/>
+</linearGradient>
+<radialGradient id="g" cx="0.74" cy="0.26" r="0.62">
+<stop offset="0%" stop-color="#2386b3" stop-opacity="0.3"/>
+<stop offset="100%" stop-color="#2386b3" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<rect width="1200" height="700" fill="url(#f)"/>
+<rect width="1200" height="700" fill="url(#g)"/>
+<path d="M0 482 Q 600 403 1200 478" stroke="#2386b3" stroke-width="1.6" fill="none" opacity="0.40"/><path d="M0 530 Q 600 477 1200 528" stroke="#3086af" stroke-width="1.4" fill="none" opacity="0.33"/><path d="M0 580 Q 600 541 1200 578" stroke="#2386b3" stroke-width="1.2" fill="none" opacity="0.26"/><path d="M0 630 Q 600 599 1200 630" stroke="#3086af" stroke-width="1.0" fill="none" opacity="0.19"/>
+<path d="M140 523 Q 600 59 1080 245" stroke="url(#a)"
+ stroke-width="2.6" fill="none" stroke-linecap="round"/>
+<circle cx="140" cy="523" r="5" fill="#3086af" opacity="0.9"/>
+<circle cx="1080" cy="245" r="7" fill="#3086af"/>
+<circle cx="1080" cy="245" r="16" fill="none" stroke="#3086af"
+ stroke-width="1" opacity="0.45"/>
+</svg></div><div class="scrim"></div>
+<div class="wrap"><div class="inner">
+<div class="crumb"><a href="index.html">Repatriation</a> &rsaquo; <a href="europe.html">Europe</a> &rsaquo; <span>Iceland</span></div>
 <h1>Repatriation from the United States to Iceland</h1>
-<p class="lede">Repatriation to Iceland is a route we have handled, though not often. The requirements are the ones we work with every day: consular authorisation, certified documentation, and an airline that will accept the booking on the day you need it.</p>
+<p class="lead">Repatriation to Iceland is a route we have handled, though not often. The requirements are the ones we work with every day: consular authorisation, certified documentation, and an airline that will accept the booking on the day you need it.</p>
 
-<h2>What is usually needed to ship a loved one to Iceland</h2><p>Requirements for Iceland differ by consulate and they change, so rather than publish a list that may be wrong on the day you need it, we confirm the current requirements with the consulate that covers the place of death and tell you what to assemble. That confirmation is part of the booking.</p>
-
-<h2>Shipping human remains from the United States to Iceland</h2>
-<dl class="handles"><dt>Consular documentation</dt><dd>Authorisations, apostilles, translations and the certified paperwork the destination requires. This is usually the part that decides the timing, and it is the part we are known for.</dd><dt>Airline booking and routing</dt><dd>We do not use airline interline departments. Interline typically takes three days or more to confirm and prices at the highest tariff. We hold the carrier relationships directly.</dd><dt>Routing options, not one answer</dt><dd>Eight US gateways means more than one way to get there, and on a week when the direct flight is full that is the difference between travelling tomorrow and travelling next week.</dd><dt>Tracking from acceptance to arrival</dt><dd>With a named person you can reach at any hour, not a ticket queue.</dd></dl>
-
-<div class="accent">
-<h2>There is no booking fee</h2>
-<p>You pay the air rate. Routing, documentation, tracking and a named agent at any
-hour of any day are included. There is no Cargo Sales booking fee, and in
-23 years there never has been.</p>
+<div class="actions"><a class="btn btn-primary" href="#request">Request a shipment</a><a class="btn btn-outline" href="tel:+18662872583">Call +1 (866) 287-2583</a></div>
+</div></div></section><div class="stats"><div class="wrap"><div class="row"><div class="stat"><div class="n">+100k</div><div class="l">Cases safely shipped</div></div><div class="stat"><div class="n">+24</div><div class="l">Years of logistics experience</div></div><div class="stat"><div class="n">24 hrs</div><div class="l">We are not a call center</div></div><div class="stat"><div class="n">100%</div><div class="l">Female owned</div></div></div></div></div><section id="documents"><div class="wrap"><div class="mono eyebrow">What you need</div><h2>What is usually needed to ship a loved one to Iceland</h2><p class="intro">Requirements for Iceland differ by consulate and they change, so rather than publish a list that may be wrong on the day you need it, we confirm the current requirements with the consulate that covers the place of death and tell you what to assemble. That confirmation is part of the booking.</p></div></section><section><div class="wrap"><div class="mono eyebrow">How we work</div><h2>Shipping human remains from the United States to Iceland</h2><p class="intro">We do not use airline interline departments. We hold the carrier relationships directly, which is why we confirm faster and at a better rate — and why you get options rather than one answer.</p><div class="feats"><div class="feat"><div class="rule"></div><h3>Consular documentation</h3><p>Authorisations, apostilles, translations and the certified paperwork the destination requires. This is usually the part that decides the timing, and it is the part we are known for.</p></div><div class="feat"><div class="rule"></div><h3>Airline booking and routing</h3><p>We do not use airline interline departments. Interline typically takes three days or more to confirm and prices at the highest tariff. We hold the carrier relationships directly.</p></div><div class="feat"><div class="rule"></div><h3>Routing options, not one answer</h3><p>Eight US gateways means more than one way to get there, and on a week when the direct flight is full that is the difference between travelling tomorrow and travelling next week.</p></div><div class="feat"><div class="rule"></div><h3>Tracking from acceptance to arrival</h3><p>With a named person you can reach at any hour, not a ticket queue.</p></div></div></div></section><section><div class="wrap"><div class="mono eyebrow">Departure</div><h2>Eight gateways to Iceland, not one</h2><p class="intro">More than one gateway usually means more than one routing. On a week when the direct flight is full, that is the difference between travelling tomorrow and travelling next week &mdash; and it is why we quote you choices instead of an answer. We collect from funeral homes in Miami, Houston and Los Angeles.</p><div class="feats"><div class="feat"><div class="rule"></div><h3>JFK</h3><p>New York</p></div><div class="feat"><div class="rule"></div><h3>IAD</h3><p>Washington Dulles</p></div><div class="feat"><div class="rule"></div><h3>MIA</h3><p>Miami — headquarters, and pickup</p></div><div class="feat"><div class="rule"></div><h3>BOS</h3><p>Boston</p></div><div class="feat"><div class="rule"></div><h3>DFW</h3><p>Dallas Fort Worth</p></div><div class="feat"><div class="rule"></div><h3>IAH</h3><p>Houston — pickup</p></div><div class="feat"><div class="rule"></div><h3>LAX</h3><p>Los Angeles — pickup</p></div><div class="feat"><div class="rule"></div><h3>SFO</h3><p>San Francisco</p></div></div></div></section><section class="request" id="request"><div class="wrap">
+<div class="inner">
+<div>
+<div class="eyebrow">Request a shipment</div>
+<h2 class="navy">Tell us the route</h2>
+<p class="intro" style="margin-bottom:0">We will come back with options, not one
+price and one routing &mdash; the choices, and what each one means for timing.
+There is no booking fee on any of them.</p>
+<div class="phone"><div class="eyebrow" style="margin-bottom:0">Or speak to someone
+now, any hour of any day</div>
+<div class="big"><a href="tel:+18662872583">
++1 (866) 287-2583</a></div>
+<p style="margin:10px 0 0"><a href="mailto:bookings@cargosalesintl.com">
+bookings@cargosalesintl.com</a></p></div>
 </div>
-
-<h2>Departing from any of eight gateways</h2>
-<p>We ship to Iceland from JFK, IAD, MIA, BOS, DFW, IAH, LAX and
-SFO. More than one gateway usually means more than one routing, and
-on a difficult week that is the difference between travelling tomorrow and travelling
-next week.</p>
-<p>We collect from funeral homes in Miami, Houston and
-Los Angeles.</p>
-
-<h2>Questions we are asked about Iceland</h2>
-<details><summary>How soon can you move someone to Iceland?</summary><p>It depends on the consulate, the documentation and the flight schedule that week. Call us with the details and we will give you a real answer rather than a range — and if a date you have promised a family is not achievable, we will say so straight away.</p></details><details><summary>What does it cost?</summary><p>You pay the air rate for the routing you choose. There is no Cargo Sales booking fee on top of it, and there never has been. Call or email and we will quote your specific case.</p></details><details><summary>What documentation does Iceland require?</summary><p>Requirements differ by consulate and they change, so we confirm them case by case rather than publishing a list that may be wrong on the day you need it. The consular work is part of the booking, not an extra you arrange yourself.</p></details><details><summary>Can you collect from our funeral home?</summary><p>In Miami, Houston and Los Angeles, yes. Elsewhere we will arrange the transfer to the gateway with you.</p></details><details><summary>Can you bring someone from Iceland into the United States?</summary><p>Yes. We handle departures from the United States ourselves; for an arrival, a licensed customs partner from our network clears at the gateway and we carry the onward journey from there. Call us and we will arrange both halves.</p></details>
-
-<div class="cta">
-<h2>Speak to someone now</h2>
-<p>We answer around the clock, every day of the year, and you will reach a named
-person rather than a queue.</p>
-<p class="lines"><a href="tel:+18662872583">+1 (866) 287-2583</a> &middot;
-<a href="mailto:bookings@cargosalesintl.com">bookings@cargosalesintl.com</a></p>
+<form class="card" method="post" action="#request">
+<div class="fields">
+<div class="f wide"><label for="home">Funeral home</label>
+<input id="home" name="home" required autocomplete="organization"></div>
+<div class="f"><label for="name">Your name</label>
+<input id="name" name="name" required autocomplete="name"></div>
+<div class="f"><label for="phone">Phone</label>
+<input id="phone" name="phone" type="tel" required autocomplete="tel"></div>
+<div class="f wide"><label for="email">Email</label>
+<input id="email" name="email" type="email" required autocomplete="email"></div>
+<div class="f"><label for="origin">Origin city or gateway</label>
+<input id="origin" name="origin" required></div>
+<div class="f"><label for="dest">Destination</label>
+<input id="dest" name="destination" required value="Iceland"></div>
+<div class="f"><label for="service">Service</label>
+<select id="service" name="service"><option>Full remains</option>
+<option>Cremated remains</option><option>Not sure yet</option></select></div>
+<div class="f"><label for="weight">Approximate weight (lbs)</label>
+<input id="weight" name="weight" inputmode="numeric"></div>
+<div class="f wide"><label for="notes">Anything we should know</label>
+<textarea id="notes" name="notes"></textarea></div>
 </div>
-
-<h2>Other destinations in Northern Europe</h2><ul class="places"><li><a href="united-kingdom.html">United Kingdom</a></li><li><a href="ireland.html">Ireland</a></li><li><a href="sweden.html">Sweden</a></li><li><a href="norway.html">Norway</a></li><li><a href="denmark.html">Denmark</a></li><li><a href="lithuania.html">Lithuania</a></li><li><a href="latvia.html">Latvia</a></li><li><a href="finland.html">Finland</a></li><li><a href="estonia.html">Estonia</a></li></ul>
-<footer class="quiet"><p>Cargo Sales International arranges air transportation for
-human remains on behalf of funeral directors and funeral home groups.</p></footer>
-</main>
+<button class="btn btn-primary" type="submit">Request a shipment</button>
+<p class="fine">We do not ask for the name of the person in your care on this form.
+That belongs in a conversation, not a web form, and we do not need it to quote.</p>
+</form>
+</div></div></section><section id="questions"><div class="wrap"><div class="mono eyebrow">Questions</div><h2>What funeral directors ask us about Iceland</h2><div class="faq"><details><summary>How soon can you move someone to Iceland?</summary><p>It depends on the consulate, the documentation and the flight schedule that week. Call us with the details and we will give you a real answer rather than a range — and if a date you have promised a family is not achievable, we will say so straight away.</p></details><details><summary>What does it cost?</summary><p>You pay the air rate for the routing you choose. There is no Cargo Sales booking fee on top of it, and there never has been. Call or email and we will quote your specific case.</p></details><details><summary>What documentation does Iceland require?</summary><p>Requirements differ by consulate and they change, so we confirm them case by case rather than publishing a list that may be wrong on the day you need it. The consular work is part of the booking, not an extra you arrange yourself.</p></details><details><summary>Can you collect from our funeral home?</summary><p>In Miami, Houston and Los Angeles, yes. Elsewhere we will arrange the transfer to the gateway with you.</p></details><details><summary>Can you bring someone from Iceland into the United States?</summary><p>Yes. We handle departures from the United States ourselves; for an arrival, a licensed customs partner from our network clears at the gateway and we carry the onward journey from there. Call us and we will arrange both halves.</p></details></div></div></section><section><div class="wrap"><div class="mono eyebrow">Nearby</div><h2>Other destinations in Northern Europe</h2><ul class="places"><li><a href="united-kingdom.html">United Kingdom</a></li><li><a href="ireland.html">Ireland</a></li><li><a href="sweden.html">Sweden</a></li><li><a href="norway.html">Norway</a></li><li><a href="denmark.html">Denmark</a></li><li><a href="lithuania.html">Lithuania</a></li><li><a href="latvia.html">Latvia</a></li><li><a href="finland.html">Finland</a></li><li><a href="estonia.html">Estonia</a></li></ul></div></section><section class="band"><div class="wrap">
+<h2>We are not a call center</h2>
+<p>A named agent is on the desk right now, at any hour of any day, who can tell you
+what this route needs and what it will take.</p>
+<div class="actions">
+<a class="btn btn-primary" href="#request">Request a shipment to
+Iceland</a>
+<a class="btn btn-outline" href="tel:+18662872583">
++1 (866) 287-2583</a>
+</div></div></section><footer><div class="wrap">
+<div class="cols">
+<div>
+<img src="../assets/brand/csi-logo-white.webp" alt="Cargo Sales International"
+width="190" height="94">
+<p style="font-weight:300;color:#d4e1ed;max-width:46ch">Mortuary transport since
+2000. Eight United States gateways, consular paperwork handled, and a named agent
+reachable at any hour of any day.</p>
+</div>
+<div>
+<div class="h">Contact</div>
+<p><a href="tel:+18662872583">+1 (866) 287-2583</a></p>
+<p><a href="mailto:bookings@cargosalesintl.com">bookings@cargosalesintl.com</a></p>
+<p><a href="index.html">All destinations</a></p>
+</div>
+</div>
+<p class="fine">Cargo Sales International arranges air transportation for human
+remains on behalf of funeral directors and funeral home groups. We do not work
+directly with families.</p>
+</div></footer>
 </body>
 </html>

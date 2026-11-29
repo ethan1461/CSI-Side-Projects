@@ -72,7 +72,7 @@ institutional buy-and-build investors screen for. Full working in
 
 The distinction matters and it is the whole of my recommendation:
 
-| | |
+| | What that means |
 |---|---|
 | **Buy for this** | Earnings, corridor density, gateway utilisation, and volume we cannot grow organically. Each deal pays for itself out of its own book. |
 | **Do not buy for this** | A story that the market will pay a higher multiple for a consolidator. Our own numbers do not support it, and pitching it to a lender would not survive their diligence. |
@@ -308,7 +308,7 @@ criteria that disqualifies it.**
 
 What we hold on it:
 
-| | |
+| Field | What we hold |
 |---|---|
 | **Record** | A HubSpot company record, ID 60897510440 |
 | **Location** | New Jersey |

@@ -40,7 +40,7 @@ INPUT   data/raw/geo_4_intl_dest_by_year.tsv      year, country, alpha_3, bookin
                                                    context/country-documentation-research-brief.md
 OUTPUT  html/        one page per destination and per continent, plus an index
         markdown/    the same content as Markdown, for pasting into a CMS
-        assets/      one stylesheet
+        assets/hero/ licensed hero photography, one file per slug
         sitemap.xml, manifest.csv, BUILD.json
 
 USAGE   python3 scripts/build_country_pages.py --out dist/repatriation-pages
@@ -81,6 +81,10 @@ from dataclasses import dataclass, field
 from datetime import UTC, datetime
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+import country_page_design as design
+
 SCRIPT_VERSION = "2.0.0"
 REPO = Path(__file__).resolve().parent.parent
 GEO = REPO / "data" / "raw" / "geo_4_intl_dest_by_year.tsv"
@@ -99,6 +103,19 @@ EMAIL = "bookings@cargosalesintl.com"
 
 GATEWAYS = ("JFK", "IAD", "MIA", "BOS", "DFW", "IAH", "LAX", "SFO")
 PICKUP = ("Miami", "Houston", "Los Angeles")
+
+# The eight gateways with the city each one serves, so the page is useful to a
+# funeral director searching for their own airport rather than for a country.
+GATEWAY_NOTES = (
+    ("JFK", "New York"),
+    ("IAD", "Washington Dulles"),
+    ("MIA", "Miami \u2014 headquarters, and pickup"),
+    ("BOS", "Boston"),
+    ("DFW", "Dallas Fort Worth"),
+    ("IAH", "Houston \u2014 pickup"),
+    ("LAX", "Los Angeles \u2014 pickup"),
+    ("SFO", "San Francisco"),
+)
 YEARS_IN_BUSINESS = 23
 
 # Below this many shipments the count is true but too thin to carry a page, so the
@@ -628,151 +645,6 @@ def heading(place: Place) -> str:
 # ---------------------------------------------------------------------- render
 
 
-STYLESHEET = """/* Cargo Sales International - repatriation pages
-   Brand & Marketing Kit v1, direction "Deep Field".
-   One stylesheet for every generated page. If these pages are lifted into the
-   website template, treat this file as the reference for type and colour, not as
-   the layout - drop it and let the template's own styles take over. */
-
-:root {
-  --navy: #071a2e;
-  --bone: #f5f2ec;
-  --ink: #0a0f14;
-  --cyan: #0088b3;
-  --slate: #3a444e;
-  --mute: #6a7480;
-  --rule: #d9d3c8;
-  --surface: #fffdf9;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --bone: #0b1420;
-    --ink: #eef2f6;
-    --slate: #b8c2cc;
-    --mute: #8b95a1;
-    --rule: #1e2b3a;
-    --surface: #0f1b2a;
-    --cyan: #4fb9dd;
-  }
-}
-
-:root[data-theme="dark"] {
-  --bone: #0b1420;
-  --ink: #eef2f6;
-  --slate: #b8c2cc;
-  --mute: #8b95a1;
-  --rule: #1e2b3a;
-  --surface: #0f1b2a;
-  --cyan: #4fb9dd;
-}
-
-* { box-sizing: border-box; }
-
-body {
-  margin: 0;
-  background: var(--bone);
-  color: var(--ink);
-  font: 400 17px/1.65 Archivo, "Helvetica Neue", Arial, sans-serif;
-  font-variant-numeric: tabular-nums;
-}
-
-main { max-width: 46rem; margin: 0 auto; padding: 2.5rem 1rem 5rem; }
-
-nav[aria-label="Breadcrumb"] {
-  font: 500 11px/1.6 "IBM Plex Mono", ui-monospace, monospace;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
-  color: var(--mute);
-  margin-bottom: 1.75rem;
-}
-
-h1 {
-  font-weight: 700;
-  font-size: clamp(1.9rem, 5vw, 2.7rem);
-  line-height: 1.12;
-  letter-spacing: -0.035em;
-  margin: 0 0 1rem;
-}
-
-h2 {
-  font-weight: 600;
-  font-size: 1.3rem;
-  letter-spacing: -0.02em;
-  margin: 2.75rem 0 0.75rem;
-  padding-top: 1.25rem;
-  border-top: 1px solid var(--rule);
-}
-
-.lede { font-size: 1.16rem; color: var(--slate); margin: 0 0 1.5rem; }
-
-a { color: var(--cyan); text-decoration-thickness: 1px; text-underline-offset: 2px; }
-
-.record {
-  background: var(--surface);
-  border: 1px solid var(--rule);
-  border-left: 3px solid var(--cyan);
-  padding: 1.25rem 1.4rem;
-  margin: 1.75rem 0;
-}
-.record p { margin: 0; font-size: 1.1rem; }
-
-.accent {
-  background: var(--navy);
-  color: #f5f2ec;
-  padding: 1.5rem 1.6rem;
-  margin: 2.5rem 0;
-}
-.accent h2 { border: 0; padding: 0; margin: 0 0 0.5rem; color: #fff; }
-.accent p { margin: 0; color: #cdd6e0; }
-
-dl.handles { margin: 0; }
-dl.handles dt { font-weight: 600; margin-top: 1.1rem; }
-dl.handles dd { margin: 0.15rem 0 0; color: var(--slate); }
-
-table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: 0.95rem; }
-th, td { text-align: left; padding: 0.5rem 0.6rem; border-bottom: 1px solid var(--rule); }
-th {
-  font: 500 11px/1.6 "IBM Plex Mono", ui-monospace, monospace;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--mute);
-}
-/* The year table reads better with the count right-aligned. The checklist does not:
-   its last column is a role, not a number. */
-table:not(.checklist) td:last-child,
-table:not(.checklist) th:last-child { text-align: right; }
-
-table.checklist td:first-child { width: 68%; }
-table.checklist td { vertical-align: top; }
-table.checklist td:last-child { white-space: nowrap; }
-@media (max-width: 34rem) {
-  table.checklist td:first-child { width: auto; }
-  table.checklist td:last-child { white-space: normal; }
-}
-
-details { border-bottom: 1px solid var(--rule); padding: 0.85rem 0; }
-summary { cursor: pointer; font-weight: 600; }
-details p { margin: 0.6rem 0 0; color: var(--slate); }
-
-.cta {
-  background: var(--surface);
-  border: 1px solid var(--rule);
-  padding: 1.5rem 1.6rem;
-  margin: 2.5rem 0 0;
-}
-.cta h2 { border: 0; padding: 0; margin: 0 0 0.5rem; }
-.cta .lines { font-size: 1.15rem; font-weight: 600; }
-
-.src, .quiet { color: var(--mute); font-size: 0.88rem; }
-
-ul.places { columns: 2; column-gap: 2rem; padding-left: 1.1rem; }
-@media (max-width: 34rem) { ul.places { columns: 1; } }
-
-footer { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--rule); }
-"""
-
-
 def bolded(text: str) -> str:
     """Turn the copy's ** markers into escaped markup."""
     parts = re.split(r"\*\*(.+?)\*\*", text)
@@ -783,45 +655,54 @@ def bolded(text: str) -> str:
 
 
 def render_checklist_html(place: Place) -> str:
-    """The section that wins the query, or the honest note that stands in for it."""
+    """The section that wins the query, or the honest note that stands in for it.
+
+    This sits above the marketing on every page, because it is what the search was
+    for and it is the one thing no competitor's generated page has.
+    """
     docs = place.docs
+    eyebrow = '<div class="mono eyebrow">What you need</div>'
     if not docs or not place.checklist:
         return (
-            f"<h2>{esc(checklist_heading(place))}</h2>"
-            f"<p>{esc(no_checklist_note(place))}</p>"
+            f"{eyebrow}<h2>{esc(checklist_heading(place))}</h2>"
+            f'<p class="intro">{esc(no_checklist_note(place))}</p>'
         )
 
-    rows = "".join(
-        f"<tr><td><strong>{esc(item.get('item', ''))}</strong>"
+    cards = "".join(
+        f'<div class="doc"><h3>{esc(item.get("item", ""))}</h3>'
         + (
-            f'<br><span class="src">{esc(item["detail"])}</span>'
+            f'<p>{esc(item["detail"])}</p>'
             if str(item.get("detail") or "").strip()
             else ""
         )
-        + f"</td><td>{esc(item.get('who_provides', 'unknown'))}</td></tr>"
+        + f'<div class="who"><b>{esc(item.get("who_provides", "unknown"))}</b></div>'
+        + "</div>"
         for item in place.checklist
     )
     summary = str(docs.get("summary") or "").strip()
     out = [
+        eyebrow,
         f"<h2>{esc(checklist_heading(place))}</h2>",
-        f"<p>{esc(summary)}</p>" if summary else "",
-        '<table class="checklist">',
-        "<tr><th>What is needed</th><th>Who produces it</th></tr>",
-        rows,
-        "</table>",
+        f'<p class="intro">{esc(summary)}</p>' if summary else "",
+        f'<div class="docs">{cards}</div>',
     ]
 
     if blocks := claim_blocks(place):
-        out.append('<dl class="handles">')
+        out.append('<div class="reqs">')
         out += [
-            f"<dt>{esc(label)}</dt><dd>{esc(detail)}</dd>" for label, detail in blocks
+            f'<div class="req"><h3>{esc(label)}</h3><p>{esc(detail)}</p></div>'
+            for label, detail in blocks
         ]
-        out.append("</dl>")
+        out.append("</div>")
 
     if note := str(docs.get("consulate_note") or "").strip():
-        out.append(f"<p>{esc(note)}</p>")
+        out.append(f'<div class="note"><p>{esc(note)}</p></div>')
 
-    out.append(f'<p class="src">{esc(checklist_provenance(place))}</p>')
+    low = str(docs.get("confidence") or "") == "low"
+    out.append(
+        f'<div class="note{" warn" if low else ""}">'
+        f"<p>{esc(checklist_provenance(place))}</p>"
+    )
 
     if questions := open_questions(place):
         items = "".join(f"<li>{esc(q)}</li>" for q in questions)
@@ -833,8 +714,8 @@ def render_checklist_html(place: Place) -> str:
     sources = docs.get("sources")
     if isinstance(sources, list) and sources:
         items = "".join(
-            f'<li><a href="{esc(s.get("url", ""))}" rel="nofollow noopener">'
-            f"{esc(s.get('title', ''))}</a>"
+            f'<li><a href="{esc(s.get("url", ""))}" rel="nofollow noopener"'
+            f' target="_blank">{esc(s.get("title", ""))}</a>'
             + (
                 f" ({esc(s['dated'])})"
                 if str(s.get("dated") or "") not in ("", "unknown")
@@ -844,10 +725,9 @@ def render_checklist_html(place: Place) -> str:
             for s in sources
             if isinstance(s, dict)
         )
-        out.append(
-            "<details><summary>Sources</summary>"
-            f'<ol class="src">{items}</ol></details>'
-        )
+        out.append(f"<details><summary>Sources</summary><ol>{items}</ol></details>")
+    out.append("</div>")
+
     return "".join(part for part in out if part)
 
 
@@ -918,107 +798,179 @@ def ld_json(place: Place, canonical: str) -> str:
     return json.dumps(graph, ensure_ascii=False).replace("<", "\\u003c")
 
 
-def render_place_html(place: Place, siblings: list[Place]) -> str:
+def hero_media(place: Place, image_dir: Path | None) -> tuple[str, bool]:
+    """A licensed photograph where one exists, the generated motif where it does not.
+
+    The fallback is not a degraded state: a page with no photograph still looks
+    finished, so the set can ship before every image has been sourced.
+    """
+    if image_dir is not None:
+        for suffix in (".jpg", ".jpeg", ".webp", ".png"):
+            if (image_dir / f"{place.slug}{suffix}").is_file():
+                return (
+                    (
+                        f'<img src="../assets/hero/{esc(place.slug)}{suffix}" alt="" '
+                        'loading="eager" decoding="async" width="2000" height="1100">'
+                    ),
+                    True,
+                )
+    return design.motif_svg(place.name), False
+
+
+def chrome() -> design.Chrome:
+    """Site-wide values shared by every page."""
+    return design.Chrome(
+        phone_display=PHONE_DISPLAY,
+        phone_href=PHONE_HREF,
+        email=EMAIL,
+        booking_href="#request",
+        index_href="index.html",
+        # Deliberately empty. Association logos are a membership claim and CSI's
+        # memberships are not recorded in this repo, so nothing is asserted here.
+        # Populate from a confirmed list, never from an assumption (CLAUDE.md §7.3).
+        associations=[],
+    )
+
+
+def render_place_html(
+    place: Place, siblings: list[Place], image_dir: Path | None = None
+) -> str:
     """One destination page."""
     canonical = f"{SITE}/{PATH_PREFIX}/{place.slug}/"
+    bits = chrome()
+    media, has_photo = hero_media(place, image_dir)
 
-    # The record splits in two: the one-line proof sits with the lede, the year table
-    # sits further down. The checklist goes between them, because the checklist is
-    # what the search was for.
-    record_box = ""
-    record_table = ""
-    if line := record_line(place):
+    crumbs = (
+        f'<a href="index.html">Repatriation</a> &rsaquo; '
+        f'<a href="{esc(slugify(place.continent))}.html">{esc(place.continent)}</a>'
+        f" &rsaquo; <span>{esc(place.name)}</span>"
+    )
+
+    proof_number, proof_text = "", ""
+    if place.tier == "served" and place.years_active:
+        proof_number = f"{place.total:,}"
+        years = place.years_active
+        span = (
+            f"since {years[0]}"
+            if len(years) == 1
+            else f"between {years[0]} and {years[-1]}"
+        )
+        proof_text = f"loved ones carried to {place.name} {span}"
+
+    parts = [
+        design.header(bits),
+        design.hero(
+            crumbs=crumbs,
+            title=heading(place),
+            lede=opening(place),
+            media=media,
+            has_photo=has_photo,
+            ctas=[
+                design.Cta("Request a shipment", "#request", primary=True),
+                design.Cta(f"Call {PHONE_DISPLAY}", f"tel:{PHONE_HREF}"),
+            ],
+            proof_number=proof_number,
+            proof_text=proof_text,
+        ),
+        design.stat_cards(),
+        (
+            f'<section id="documents"><div class="wrap">'
+            f"{render_checklist_html(place)}</div></section>"
+        ),
+    ]
+
+    # The shipment record, where there is one worth showing.
+    if place.tier == "served" and place.years_active:
         rows = "".join(
             f"<tr><td>{year}</td><td>{place.by_year.get(year, 0):,}</td></tr>"
             for year in place.years_active
         )
-        record_box = f'<div class="record"><p>{bolded(line)}</p></div>'
-        record_table = (
-            "<h2>Our record on this route</h2>"
+        parts.append(
+            f'<section><div class="wrap">'
+            f'<div class="mono eyebrow">Our record on this route</div>'
+            f"<h2>What we have carried to {esc(place.name)}</h2>"
+            f'<p class="intro">Counts of completed bookings by year of travel, from '
+            f"our own shipment records. We publish them because on this route the "
+            f"question behind every other question is whether we have done it "
+            f"before.</p>"
             f"<table><tr><th>Year</th><th>Loved ones carried</th></tr>{rows}</table>"
-            '<p class="src">From Cargo Sales International&rsquo;s own shipment '
-            "records. Counts are of completed bookings by year of travel.</p>"
+            f"</div></section>"
         )
 
-    handles = "".join(
-        f"<dt>{esc(title)}</dt><dd>{esc(body)}</dd>"
+    feats = "".join(
+        f'<div class="feat"><div class="rule"></div><h3>{esc(title)}</h3>'
+        f"<p>{esc(body)}</p></div>"
         for title, body in what_we_handle(place)
     )
+    parts.append(
+        f'<section><div class="wrap">'
+        f'<div class="mono eyebrow">How we work</div>'
+        f"<h2>Shipping human remains from the United States to {esc(place.name)}</h2>"
+        f'<p class="intro">We do not use airline interline departments. We hold the '
+        f"carrier relationships directly, which is why we confirm faster and at a "
+        f"better rate — and why you get options rather than one answer.</p>"
+        f'<div class="feats">{feats}</div></div></section>'
+    )
+
+    gateways = "".join(
+        f'<div class="feat"><div class="rule"></div><h3>{g}</h3>'
+        f"<p>{esc(label)}</p></div>"
+        for g, label in GATEWAY_NOTES
+    )
+    parts.append(
+        f'<section><div class="wrap">'
+        f'<div class="mono eyebrow">Departure</div>'
+        f"<h2>Eight gateways to {esc(place.name)}, not one</h2>"
+        f'<p class="intro">More than one gateway usually means more than one '
+        f"routing. On a week when the direct flight is full, that is the difference "
+        f"between travelling tomorrow and travelling next week &mdash; and it is why "
+        f"we quote you choices instead of an answer. We collect from funeral homes "
+        f'in {esc(", ".join(PICKUP[:-1]))} and {esc(PICKUP[-1])}.</p>'
+        f'<div class="feats">{gateways}</div></div></section>'
+    )
+
+    parts.append(design.request_form(bits, place.name))
+
     faqs = "".join(
         f"<details><summary>{esc(question)}</summary><p>{esc(answer)}</p></details>"
         for question, answer in faq(place)
     )
-    sibling_block = ""
+    parts.append(
+        f'<section id="questions"><div class="wrap">'
+        f'<div class="mono eyebrow">Questions</div>'
+        f"<h2>What funeral directors ask us about {esc(place.name)}</h2>"
+        f'<div class="faq">{faqs}</div></div></section>'
+    )
+
     if siblings:
         items = "".join(
             f'<li><a href="{esc(s.slug)}.html">{esc(s.name)}</a></li>' for s in siblings
         )
-        sibling_block = (
+        parts.append(
+            f'<section><div class="wrap">'
+            f'<div class="mono eyebrow">Nearby</div>'
             f"<h2>Other destinations in {esc(place.region)}</h2>"
-            f'<ul class="places">{items}</ul>'
+            f'<ul class="places">{items}</ul></div></section>'
         )
-    robots = (
-        "" if place.indexable else '<meta name="robots" content="noindex,follow">\n'
+
+    parts.append(design.closing_band(bits, place.name))
+    parts.append(design.footer(bits))
+
+    return design.document(
+        design.Page(
+            title=f"{heading(place)} | Cargo Sales International",
+            description=meta_description(place),
+            canonical=canonical,
+            ld=ld_json(place, canonical),
+            robots=(
+                ""
+                if place.indexable
+                else '<meta name="robots" content="noindex,follow">\n'
+            ),
+            body="".join(parts),
+        ),
+        bits,
     )
-
-    return f"""<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{esc(heading(place))} | Cargo Sales International</title>
-<meta name="description" content="{esc(meta_description(place))}">
-{robots}<link rel="canonical" href="{esc(canonical)}">
-<link rel="stylesheet" href="../assets/csi-pages.css">
-<script type="application/ld+json">{ld_json(place, canonical)}</script>
-</head>
-<body>
-<main>
-<nav aria-label="Breadcrumb"><a href="index.html">Repatriation</a> &rsaquo;
-<a href="{esc(slugify(place.continent))}.html">{esc(place.continent)}</a> &rsaquo;
-<span>{esc(place.name)}</span></nav>
-
-<h1>{esc(heading(place))}</h1>
-<p class="lede">{esc(opening(place))}</p>
-{record_box}
-{render_checklist_html(place)}
-{record_table}
-<h2>Shipping human remains from the United States to {esc(place.name)}</h2>
-<dl class="handles">{handles}</dl>
-
-<div class="accent">
-<h2>There is no booking fee</h2>
-<p>You pay the air rate. Routing, documentation, tracking and a named agent at any
-hour of any day are included. There is no Cargo Sales booking fee, and in
-{YEARS_IN_BUSINESS} years there never has been.</p>
-</div>
-
-<h2>Departing from any of eight gateways</h2>
-<p>We ship to {esc(place.name)} from {esc(", ".join(GATEWAYS[:-1]))} and
-{esc(GATEWAYS[-1])}. More than one gateway usually means more than one routing, and
-on a difficult week that is the difference between travelling tomorrow and travelling
-next week.</p>
-<p>We collect from funeral homes in {esc(", ".join(PICKUP[:-1]))} and
-{esc(PICKUP[-1])}.</p>
-
-<h2>Questions we are asked about {esc(place.name)}</h2>
-{faqs}
-
-<div class="cta">
-<h2>Speak to someone now</h2>
-<p>We answer around the clock, every day of the year, and you will reach a named
-person rather than a queue.</p>
-<p class="lines"><a href="tel:{esc(PHONE_HREF)}">{esc(PHONE_DISPLAY)}</a> &middot;
-<a href="mailto:{esc(EMAIL)}">{esc(EMAIL)}</a></p>
-</div>
-
-{sibling_block}
-<footer class="quiet"><p>Cargo Sales International arranges air transportation for
-human remains on behalf of funeral directors and funeral home groups.</p></footer>
-</main>
-</body>
-</html>
-"""
 
 
 def render_continent_html(name: str, members: list[Place]) -> str:
@@ -1026,116 +978,180 @@ def render_continent_html(name: str, members: list[Place]) -> str:
     served = [m for m in members if m.total > 0]
     total = sum(m.total for m in served)
     canonical = f"{SITE}/{PATH_PREFIX}/{slugify(name)}/"
+    bits = chrome()
 
     rows = "".join(
         f'<tr><td><a href="{esc(m.slug)}.html">{esc(m.name)}</a></td>'
         f"<td>{m.total:,}</td></tr>"
         for m in sorted(served, key=lambda x: -x.total)
     )
-    record = ""
-    if total:
-        record = (
-            '<div class="record"><p>Cargo Sales International has carried '
-            f"<strong>{total:,} loved ones</strong> to {len(served)} destinations in "
-            f"{esc(name)} since 2022.</p></div>"
+    rest = sorted((m for m in members if m.total == 0), key=lambda x: x.name)
+
+    parts = [
+        design.header(bits),
+        design.hero(
+            crumbs=(
+                f'<a href="index.html">Repatriation</a> &rsaquo; '
+                f"<span>{esc(name)}</span>"
+            ),
+            title=f"Repatriation from the United States to {name}",
+            lede=(
+                "Every country sets its own rules for bringing someone home, and the "
+                "consulate is usually the part that decides the timing. We handle "
+                "that work as part of the booking, from any of eight US gateways, "
+                "with no booking fee."
+            ),
+            media=design.motif_svg(name),
+            has_photo=False,
+            ctas=[
+                design.Cta("Request a shipment", "#request", primary=True),
+                design.Cta(f"Call {PHONE_DISPLAY}", f"tel:{PHONE_HREF}"),
+            ],
+            proof_number=f"{total:,}" if total else "",
+            proof_text=(
+                f"loved ones carried to {len(served)} destinations in {name} "
+                "since 2022"
+            ),
+        ),
+        design.stat_cards(),
+    ]
+
+    if served:
+        parts.append(
+            f'<section><div class="wrap">'
+            f'<div class="mono eyebrow">Our record</div>'
+            f"<h2>Where we have shipped in {esc(name)}</h2>"
+            f'<p class="intro">Completed bookings by destination since 2022, from '
+            f"our own shipment records. Choose a destination for what that route "
+            f"requires, document by document.</p>"
+            f'<table style="max-width:560px">'
+            f"<tr><th>Destination</th><th>Loved ones carried</th></tr>{rows}</table>"
+            f"</div></section>"
         )
 
-    rest = sorted((m for m in members if m.total == 0), key=lambda x: x.name)
-    rest_block = ""
     if rest:
         items = "".join(
             f'<li><a href="{esc(m.slug)}.html">{esc(m.name)}</a></li>' for m in rest
         )
-        rest_block = (
-            f"<h2>Also in {esc(name)}</h2>"
-            f"<p>Destinations in {esc(name)} we arrange but have no shipment history "
-            "on since 2022. Call us and we will tell you what the route requires.</p>"
-            f'<ul class="places">{items}</ul>'
+        parts.append(
+            f'<section><div class="wrap">'
+            f'<div class="mono eyebrow">Also in {esc(name)}</div>'
+            f"<h2>Destinations we arrange without a recent record</h2>"
+            f'<p class="intro">We have no shipments on these routes since 2022. '
+            f"Call us and we will tell you plainly what the route requires.</p>"
+            f'<ul class="places">{items}</ul></div></section>'
         )
+
+    parts.append(design.request_form(bits, ""))
+    parts.append(design.closing_band(bits, name))
+    parts.append(design.footer(bits))
 
     description = (
         f"Repatriation from the United States to {len(served)} destinations in {name}. "
         "Eight US gateways, consular documentation handled, no booking fee."
     )
-
-    return f"""<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Repatriation from the United States to {esc(name)} | Cargo Sales International</title>
-<meta name="description" content="{esc(description)}">
-<link rel="canonical" href="{esc(canonical)}">
-<link rel="stylesheet" href="../assets/csi-pages.css">
-</head>
-<body>
-<main>
-<nav aria-label="Breadcrumb"><a href="index.html">Repatriation</a> &rsaquo;
-<span>{esc(name)}</span></nav>
-<h1>Repatriation from the United States to {esc(name)}</h1>
-<p class="lede">Every country sets its own rules for bringing someone home, and the
-consulate is usually the part that decides the timing. We handle that work as part of
-the booking, from any of eight US gateways, with no booking fee.</p>
-{record}
-<h2>Where we have shipped in {esc(name)}</h2>
-<table><tr><th>Destination</th><th>Loved ones carried</th></tr>{rows}</table>
-<p class="src">From Cargo Sales International&rsquo;s own shipment records, 2022 to
-date.</p>
-{rest_block}
-<div class="cta">
-<h2>Speak to someone now</h2>
-<p class="lines"><a href="tel:{esc(PHONE_HREF)}">{esc(PHONE_DISPLAY)}</a> &middot;
-<a href="mailto:{esc(EMAIL)}">{esc(EMAIL)}</a></p>
-</div>
-</main>
-</body>
-</html>
-"""
+    return design.document(
+        design.Page(
+            title=(
+                f"Repatriation from the United States to {name} | "
+                "Cargo Sales International"
+            ),
+            description=description,
+            canonical=canonical,
+            ld=json.dumps(
+                {
+                    "@context": "https://schema.org",
+                    "@type": "Service",
+                    "serviceType": (
+                        f"Repatriation of human remains from the United States to "
+                        f"{name}"
+                    ),
+                    "provider": {
+                        "@type": "Organization",
+                        "name": "Cargo Sales International",
+                        "url": SITE,
+                        "telephone": PHONE_DISPLAY,
+                        "email": EMAIL,
+                    },
+                    "url": canonical,
+                },
+                ensure_ascii=False,
+            ).replace("<", "\\u003c"),
+            body="".join(parts),
+        ),
+        bits,
+    )
 
 
 def render_index_html(by_continent: dict[str, list[Place]]) -> str:
     """The hub every destination page links up to."""
+    bits = chrome()
+    total = sum(m.total for members in by_continent.values() for m in members)
+    countries = sum(
+        1 for members in by_continent.values() for m in members if m.total > 0
+    )
+
     blocks: list[str] = []
     for name in CONTINENT_ORDER:
         members = by_continent.get(name, [])
         if not members:
             continue
-        total = sum(m.total for m in members)
+        subtotal = sum(m.total for m in members)
         items = "".join(
             f'<li><a href="{esc(m.slug)}.html">{esc(m.name)}</a></li>'
             for m in sorted(members, key=lambda x: x.name)
         )
         blocks.append(
-            f'<h2><a href="{esc(slugify(name))}.html">{esc(name)}</a></h2>'
-            f'<p class="src">{total:,} loved ones carried since 2022.</p>'
-            f'<ul class="places">{items}</ul>'
+            f'<section><div class="wrap">'
+            f'<div class="mono eyebrow">{subtotal:,} carried since 2022</div>'
+            f'<h2><a href="{esc(slugify(name))}.html" '
+            f'style="text-decoration:none">{esc(name)}</a></h2>'
+            f'<ul class="places">{items}</ul></div></section>'
         )
-    return f"""<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Repatriation from the United States, country by country | Cargo Sales International</title>
-<meta name="description" content="Where Cargo Sales International arranges repatriation from the United States, country by country, with our shipment history on each route.">
-<link rel="canonical" href="{SITE}/{PATH_PREFIX}/">
-<link rel="stylesheet" href="../assets/csi-pages.css">
-</head>
-<body>
-<main>
-<h1>Repatriation from the United States, country by country</h1>
-<p class="lede">Cargo Sales International has arranged air transportation for human
-remains for {YEARS_IN_BUSINESS} years, from eight US gateways, with no booking fee.
-Choose a destination to see what the route requires and what we have carried on it.</p>
-{"".join(blocks)}
-<div class="cta">
-<h2>Speak to someone now</h2>
-<p class="lines"><a href="tel:{esc(PHONE_HREF)}">{esc(PHONE_DISPLAY)}</a> &middot;
-<a href="mailto:{esc(EMAIL)}">{esc(EMAIL)}</a></p>
-</div>
-</main>
-</body>
-</html>
-"""
+
+    parts = [
+        design.header(bits),
+        design.hero(
+            crumbs="<span>Repatriation</span>",
+            title="Repatriation from the United States, country by country",
+            lede=(
+                "What each destination requires, document by document, and what we "
+                "have carried on that route. Eight US gateways, consular work "
+                "handled, and no booking fee."
+            ),
+            media=design.motif_svg("Cargo Sales International"),
+            has_photo=False,
+            ctas=[
+                design.Cta("Request a shipment", "#request", primary=True),
+                design.Cta(f"Call {PHONE_DISPLAY}", f"tel:{PHONE_HREF}"),
+            ],
+            proof_number=f"{total:,}",
+            proof_text=(f"loved ones carried to {countries} destinations since 2022"),
+        ),
+        design.stat_cards(),
+        *blocks,
+        design.request_form(bits, ""),
+        design.closing_band(bits, "any destination"),
+        design.footer(bits),
+    ]
+
+    return design.document(
+        design.Page(
+            title=(
+                "Repatriation from the United States, country by country | "
+                "Cargo Sales International"
+            ),
+            description=(
+                "What each country requires to bring a loved one home from the "
+                "United States, document by document, with Cargo Sales "
+                "International's shipment record on every route."
+            ),
+            canonical=f"{SITE}/{PATH_PREFIX}/",
+            ld="{}",
+            body="".join(parts),
+        ),
+        bits,
+    )
 
 
 def render_checklist_markdown(place: Place) -> list[str]:
@@ -1321,7 +1337,7 @@ def main() -> int:
 
     places, tally = load_places()
     out: Path = args.out
-    for sub in ("html", "markdown", "assets"):
+    for sub in ("html", "markdown", "assets/hero", "assets/brand"):
         (out / sub).mkdir(parents=True, exist_ok=True)
 
     by_region: dict[str, list[Place]] = defaultdict(list)
@@ -1340,7 +1356,8 @@ def main() -> int:
             if s.slug != place.slug
         ][:14]
         (out / "html" / f"{place.slug}.html").write_text(
-            render_place_html(place, siblings), encoding="utf-8"
+            render_place_html(place, siblings, out / "assets" / "hero"),
+            encoding="utf-8",
         )
         (out / "markdown" / f"{place.slug}.md").write_text(
             render_place_markdown(place), encoding="utf-8"
@@ -1354,7 +1371,31 @@ def main() -> int:
     (out / "html" / "index.html").write_text(
         render_index_html(by_continent), encoding="utf-8"
     )
-    (out / "assets" / "csi-pages.css").write_text(STYLESHEET, encoding="utf-8")
+    # The CSS is inlined in every page, so nothing is written here. What this
+    # folder holds is the hero photography, once CSI has licensed it.
+    (out / "assets" / "hero" / "README.txt").write_text(
+        design.HERO_IMAGE_BRIEF, encoding="utf-8"
+    )
+    # The handover note travels with the folder. It lives in docs/ so it survives a
+    # rebuild — an earlier version sat loose in the output and was deleted every run.
+    handover = REPO / "docs" / "repatriation-pages-handover.md"
+    if handover.is_file():
+        (out / "README.md").write_text(
+            handover.read_text(encoding="utf-8"), encoding="utf-8"
+        )
+    # The logos and token file travel with the pages, so the folder handed to
+    # the agency renders on its own without hunting for brand assets.
+    brand = REPO / "assets" / "brand"
+    if brand.is_dir():
+        for asset in sorted(brand.iterdir()):
+            if asset.is_file():
+                (out / "assets" / "brand" / asset.name).write_bytes(asset.read_bytes())
+    else:
+        print(
+            f"warning: {brand} is missing, so pages will render without the "
+            "logo. Restore it from the website brand kit.",
+            file=sys.stderr,
+        )
 
     indexable = [p for p in written if p.indexable]
     urls = [f"{SITE}/{PATH_PREFIX}/"]

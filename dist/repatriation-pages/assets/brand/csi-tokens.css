@@ -1,0 +1,172 @@
+/* Cargo Sales International — generated from tokens.json */
+:root, [data-theme="light"] {
+  --csi-navy: #1b4a79; /* Primary brand color (CSS --primary). Nav links, Get a Quote pill, navy statement band, footer background, display headings, stat numbers. White text on it is 9.1:1. */
+  --csi-blue: #2386b3; /* Secondary brand color (CSS --secondary). Large section titles (Roboto 50px) and button hover. 4.1:1 on white: use at 24px and up only, never for body text. */
+  --csi-teal: #3987ab; /* Article and service-page headings, breadcrumb band, outline CTA on service pages. 4.0:1 on white: large text and fills only. */
+  --csi-link: #1a78a1; /* Article link buttons (3px outline, fills on hover). 4.95:1 on white, safe for text. */
+  --csi-form: #167dc1; /* Input, textarea and radio borders on the Get a Quote and Online Booking forms. */
+  --logo-sky: #3086af; /* Light wing of the logo mark. For brand graphics only; do not use for text. */
+  --logo-blue: #1479b9; /* Darker wing of the logo mark. For brand graphics only. */
+  --gradient-start: #1f4d7b; /* Top stop of the primary button gradient and outline-button border gradient. */
+  --gradient-end: #4f7399; /* Bottom stop of the primary button gradient. White text on it is 4.95:1. */
+  --btn-outline-ink: #345e89; /* Label color of the outline (secondary) button on white. 6.8:1. */
+  --footer-rule: #7692af; /* 1px divider line above the copyright row in the footer. Decorative only (2.8:1 on navy). */
+  --surface: #ffffff; /* Page and header background. */
+  --surface-alt: #f9f9f9; /* Light section band behind article sliders and tag breadcrumbs. */
+  --ink: #000000; /* Default body copy and top-bar phone/email links on surface. */
+  --text-form: #393939; /* Form labels, inputs and placeholders on the contact form (11.5:1 on white). */
+  --text-muted: #616161; /* Secondary button fill (multi-step form Previous) and quiet captions. */
+  --text-heading: var(--csi-navy); /* Headings and nav links on surface. Light theme resolves to csi-navy. */
+  --text-accent: var(--csi-blue); /* Section titles on surface (large sizes only). Light theme resolves to csi-blue. */
+  --band: var(--csi-navy); /* Background of the statement band and footer, both themes. Text on it is white. */
+  --on-band: #ffffff; /* All text, logo and link color on band and on csi-navy fills. */
+  --border: #e5e5e5; /* Dropdown menu item borders. */
+  --divider: #e0e4e5; /* Hairline under related-article rows. */
+  --shadow-header: 0 2px 5px rgba(0,0,0,0.1); /* Sticky header and mobile menu. */
+  --shadow-card: 0 9px 22px 0 rgba(0,0,0,0.2); /* Stat cards. */
+}
+[data-theme="dark"] {
+  --surface: #0f2238;
+  --surface-alt: #16304d;
+  --ink: #eef3f8;
+  --text-form: #d5dfea;
+  --text-muted: #a9b8c9;
+  --text-heading: #9cc8ec;
+  --text-accent: #7cc0e6;
+  --band: var(--csi-navy);
+  --border: #2a4766;
+  --divider: #2a4766;
+}
+:root {
+  --space-10: 10px; /* Title-to-subtitle gap; top-bar divider margin. */
+  --space-20: 20px; /* Footer heading to list; dropdown item padding. */
+  --space-30: 30px; /* Gap between stat cards; nav link spacing; card side padding. */
+  --space-40: 40px; /* Section heading to content row. */
+  --space-50: 50px; /* Paragraph to button; stat card top padding; footer column gap. */
+  --space-70: 70px; /* Between major blocks within a section. */
+  --space-80: 80px; /* Vertical padding of the navy statement band. */
+  --space-90: 90px; /* Footer top padding; section bottom padding. */
+  --container-max: 1200px; /* Max width of .max-page-container (width 80%, centered). */
+  --radius-sm: 5px; /* All buttons, the Get a Quote pill and outlined CTAs. */
+  --radius-lg: 20px; /* Stat cards (Why choose us). */
+  --bp-wide: 1380px; /* Font sizes step down (top bar 16px, footer 15px, subtitles 19px); logo 140px. */
+  --bp-desktop: 1280px; /* Nav tightens. */
+  --bp-tablet: 992px; /* Desktop nav swaps for the hamburger menu; footer stacks and centers. */
+  --bp-small: 768px; /* Two-column rows stack to one column. */
+  --bp-phone: 575px; /* Top bar centers on two lines; divider hidden. */
+  --font-display: Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-body: "Open Sans", "Segoe UI", Arial, sans-serif;
+  --font-banner: "Bebas Neue", Impact, "Arial Narrow", sans-serif;
+  --text-hero-statement: 700 60px/1.1 var(--font-display); /* Uppercase. White on the navy band. Home page H1. */
+  --text-display-title: 700 50px/1.2 var(--font-display); /* Uppercase, text-heading color, max-width 740px, centered. */
+  --text-section-title: 400 50px/1.2 var(--font-display); /* Sentence case, text-accent color, centered. Opens each content section. */
+  --text-banner-title: 400 65px/1.1 var(--font-banner); /* Uppercase, white, over photo banners on interior pages. */
+  --text-lead: 300 30px/1.3 var(--font-body); /* Under a display-title. Bold the company name at weight 600. */
+  --text-section-subtitle: 300 24px/1.3 var(--font-body); /* Under a section-title, text-heading color. 19px below 1380px. */
+  --text-stat-number: 700 50px/1.2 var(--font-body); /* Counter on stat cards, text-heading color. */
+  --text-body: 400 18px/1.5 var(--font-body); /* All paragraphs (p, li, a). */
+  --text-nav: 500 18px/1.5 var(--font-body); /* Header navigation, text-heading color, 30px apart. */
+  --text-top-bar: 600 18px/1.5 var(--font-body); /* Phone and email in the utility bar, ink color. 16px below 1380px. */
+  --text-button: 700 18px/1.5 var(--font-body); /* Uppercase label on section buttons. */
+  --text-card-label: 400 16px/1.3 var(--font-body); /* Uppercase caption under a stat-number. */
+  --text-footer-link: 300 18px/1.5 var(--font-body); /* Footer links, contact lines and copyright, white. 15px below 1380px. */
+  --text-footer-heading: 700 14px/1.3 var(--font-body); /* Uppercase column heading in the footer, white. */
+}
+.hero-statement {
+  font-family: var(--font-display);
+  font-size: 60px;
+  line-height: 1.1;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.display-title {
+  font-family: var(--font-display);
+  font-size: 50px;
+  line-height: 1.2;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.section-title {
+  font-family: var(--font-display);
+  font-size: 50px;
+  line-height: 1.2;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.banner-title {
+  font-family: var(--font-banner);
+  font-size: 65px;
+  line-height: 1.1;
+  font-weight: 400;
+  letter-spacing: 2px;
+}
+.lead {
+  font-family: var(--font-body);
+  font-size: 30px;
+  line-height: 1.3;
+  font-weight: 300;
+  letter-spacing: 0;
+}
+.section-subtitle {
+  font-family: var(--font-body);
+  font-size: 24px;
+  line-height: 1.3;
+  font-weight: 300;
+  letter-spacing: 0;
+}
+.stat-number {
+  font-family: var(--font-body);
+  font-size: 50px;
+  line-height: 1.2;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.body {
+  font-family: var(--font-body);
+  font-size: 18px;
+  line-height: 1.5;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.nav {
+  font-family: var(--font-body);
+  font-size: 18px;
+  line-height: 1.5;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+.top-bar {
+  font-family: var(--font-body);
+  font-size: 18px;
+  line-height: 1.5;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.button {
+  font-family: var(--font-body);
+  font-size: 18px;
+  line-height: 1.5;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.card-label {
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.3;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.footer-link {
+  font-family: var(--font-body);
+  font-size: 18px;
+  line-height: 1.5;
+  font-weight: 300;
+  letter-spacing: 0;
+}
+.footer-heading {
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 1.3;
+  font-weight: 700;
+  letter-spacing: 2px;
+}

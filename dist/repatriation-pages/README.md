@@ -8,7 +8,7 @@
 
 ## What this is
 
-**233 pages** — one for every country and territory in the world except Antarctica, plus six
+**233 self-contained pages** — one for every country and territory in the world except Antarctica, plus six
 continent pages and an index — aimed at the searches funeral directors actually use:
 
 > *"repatriation from the US to [country]"* · *"shipping human remains from the US to [country]"*
@@ -23,7 +23,8 @@ have, and it is the whole reason these pages should rank rather than be treated 
 |---|---|
 | `html/` | 227 destination pages + 6 continent pages + `index.html`. Semantic HTML, one shared stylesheet. |
 | `markdown/` | The same 227 pages as Markdown, with meta title, meta description and URL in a header block. **Use these if you are pasting into a CMS** — they are easier to drop into a template than the HTML. |
-| `assets/csi-pages.css` | One stylesheet. See "Styling" below — you probably want to drop it. |
+| `assets/brand/` | CSI logos, favicon and `csi-tokens.css`, copied from the website brand kit so the folder renders on its own. |
+| `assets/hero/` | Where the hero photography goes, one file per slug. `README.txt` there is the shot brief. Empty for now — every page falls back to a generated motif, so nothing looks unfinished. |
 | `sitemap.xml` | **143 URLs — the pages that should be indexed.** Not all 233. This is deliberate; see below. |
 | `manifest.csv` | One row per page: URL, files, shipment count, research confidence, and whether to index it. **Start here.** |
 | `BUILD.json` | What was built, from which source, when. |
@@ -76,7 +77,10 @@ called out here.
 
 1. **Eight gateways: JFK, IAD, MIA, BOS, DFW, IAH, LAX, SFO.** The brand kit says "6 U.S.
    GATEWAYS". That is stale. It is eight.
-2. **23 years in business.** Not 25.
+2. **Years in business — please settle this before launch.** The live site's stat cards say
+   **"+24 years"**; `CLAUDE.md` says 23. These pages use the site's figure, because a page
+   contradicting its own site is the worse error — but one of the two is wrong, and it is a
+   number a prospect can check.
 3. **CSI handles departures from the United States.** For an arrival, a licensed customs partner
    clears at the gateway and CSI runs the onward leg. **No page may say CSI clears inbound
    customs itself**, because it does not. Every page states this correctly already — please do
@@ -96,16 +100,44 @@ it is a one-line change in the generator rather than 233 edits — ask rather th
 
 ## Styling
 
-`assets/csi-pages.css` exists so the pages render decently if opened standalone. It follows the
-CSI Brand & Marketing Kit v1 "Deep Field" direction (navy `#071A2E`, bone `#F5F2EC`, cyan
-`#0088B3`, Archivo and IBM Plex Mono) and supports light and dark.
+**Built on the current website brand kit** (`styles.min.css` v1.14, captured 2026-11-29): navy
+`#1b4a79`, blue `#2386b3`, teal `#3987ab`, white surface, Roboto / Open Sans / Bebas Neue, 5px
+button radius, 20px card radius, 1200px container at 80% width. The header, nav pill, stat cards,
+navy statement band and footer follow the kit's own component specs, and the four stat-card proof
+points are the site's own published claims.
 
-**If you are putting these into the site template, drop this stylesheet** and let the template's
-own styles take over. The markup is semantic and plain for exactly that reason. Treat the file as
-a reference for type and colour, not as a layout.
+**The CSS is inlined in every page.** There is no shared stylesheet, deliberately — these pages
+get emailed and previewed before they are published, and a page that depends on a sibling file
+renders as bare Times New Roman the moment it is opened on its own. That is exactly what happened
+to the first draft.
 
-The only class worth keeping is `.checklist` on the document table — its last column is a role,
-not a number, so it should not be right-aligned.
+**When you build these into the site template, delete the inlined `<style>` block** and let
+`styles.min.css` take over. The markup follows the kit's component patterns, so it should land
+cleanly.
+
+**One documented extension to the kit.** On navy grounds the primary gradient button
+(`#1f4d7b` → `#4f7399`) sits too close to the background to read as a button, so on the hero and
+the statement band it inverts to white with a navy label — the nav pill reversed. No new colour is
+introduced.
+
+**Note for the new website.** CSI is separately rebuilding the site against the *marketing* brand
+kit ("Deep Field" — navy/bone/cyan, Archivo). When that lands, the tokens at the top of
+`scripts/country_page_design.py` are the single place to change; nothing else needs touching.
+
+## The request form
+
+Every page carries a shipment request form and a phone number that is visible at all times. The
+form asks for the funeral home, the contact, origin, destination, service type and approximate
+weight.
+
+**It does not ask for the name of the person in your care, and it must not be added.** A quote
+needs the route, the weight and the service — not a decedent's identity — so collecting it at
+first contact would put a family's name into a web form for no operational gain. The name belongs
+in the booking system, after a conversation. The nearest competitor's form does ask for it; this
+is a deliberate difference and the page says so in one line beneath the submit button.
+
+**The form posts to `#request` as a placeholder.** Point `booking_href` at the real endpoint
+before launch.
 
 ## Structured data
 
@@ -154,6 +186,13 @@ requirement changes.
 **What would improve this most:** the remaining 156 destinations, and lifting the 47 `medium`
 records to `high`. Both are blocked on reading official consular pages directly, which the
 research environment could not reach. It is a few hours of work with ordinary web access.
+
+## Associations
+
+The footer has a slot for trade association membership (the nearest competitor shows IATA, NFDA,
+TSA, CNS, ICCFA and FIAT-IFTA logos, which is effective). **It is empty, because CSI's memberships
+are not recorded anywhere in this repo and a membership claim is not something to infer.** Send a
+confirmed list and it is a one-line change.
 
 ## Regenerating
 

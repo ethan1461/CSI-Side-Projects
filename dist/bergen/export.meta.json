@@ -1,0 +1,16 @@
+{
+  "script": "scripts/export_docs_for_bergen.py v1.0.0",
+  "exported_at": "2026-11-29T02:00:10+00:00",
+  "records_read": 120,
+  "requirement_rows": 488,
+  "gap_rows_we_ship_to": 79,
+  "gap_rows_no_history": 90,
+  "confidence_mix": {
+    "low": 64,
+    "high": 9,
+    "medium": 47
+  },
+  "contains_decedent_or_family_data": false,
+  "privacy_check": "Country names, document categories, who produces each document, public source URLs, and an aggregate booking count per country. No shipment-level data, no individuals, no funeral home names.",
+  "approval": "Outbound to a partner. Ethan sends it; this script only writes files (CLAUDE.md \u00a77.1)."
+}

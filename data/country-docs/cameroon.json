@@ -1,0 +1,68 @@
+{
+  "slug": "cameroon",
+  "country": "Cameroon",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "medium",
+  "summary": "The Cameroon Embassy in Washington issues the mortuary travel document (laissez-passer mortuaire) for a loved one returning to Cameroon, on a file the funeral home sends in, and the file includes a prefectural order from the senior divisional officer where the deceased will enter Cameroon. We could not read the embassy's full current checklist, so call the consular section before assembling the file.",
+  "checklist": [
+    {
+      "item": "Mortuary travel document (laissez-passer mortuaire) from the Cameroon Embassy",
+      "detail": "The embassy issues it on a file mailed by the funeral home, with the payment the embassy specifies. The embassy marks its published fee as new and says updated fees are coming, so confirm directly.",
+      "who_provides": "destination consulate",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "item": "Prefectural order from the senior divisional officer where the deceased will enter Cameroon",
+      "detail": "Listed in the embassy's requirements for repatriation of human remains. It must come from the officer competent for the city of entry in Cameroon.",
+      "who_provides": "family / next of kin",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "consulate_note": "The Embassy of Cameroon in Washington is the post that issues the mortuary travel document for the US. The Cameroon High Commission in London lists a free-from-infection certificate and warns that without the authorisation a Certificate of Repatriation may not be issued; whether Washington asks for the same certificate was not confirmed.",
+  "conflicts": [
+    "The London High Commission (source 3) lists a free-from-infection certificate; the Washington embassy pages we could read do not itemise it.",
+    "An archived 2004 US State Department guide (source 4) lists documents for export from Cameroon, the reverse direction, so it is not used as an authority here."
+  ],
+  "unknowns": [
+    "The embassy's full current document list, including whether an embalming certificate, a certified death certificate and a free-from-infection certificate are required.",
+    "Embalming and casket specifications for Cameroon.",
+    "Whether the US death certificate must be apostilled or translated into French.",
+    "Requirements for cremated remains."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Requirements - Repatriation of Human Remains - Embassy of Cameroon in the United States",
+      "url": "https://www.cameroonembassyusa.org/main23/Images/documents_folder/RequirementsRepatriationofHumanRemains.pdf",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 2,
+      "title": "Overview of Consular Services - Embassy of Cameroon in the United States",
+      "url": "https://www.cameroonembassyusa.org/main23/services.html",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 3,
+      "title": "Repatriation - Cameroon High Commission, London",
+      "url": "https://cameroonhighcommission.co.uk/repatriation.html",
+      "kind": "official",
+      "dated": "2026"
+    },
+    {
+      "n": 4,
+      "title": "Return of Remains of Deceased Americans (archived US State Department guidance)",
+      "url": "https://webharvest.gov/peth04/20041017204052/http://foia.state.gov/masterdocs/07fam/07m0250.pdf",
+      "kind": "reverse_direction",
+      "dated": "2004"
+    }
+  ]
+}

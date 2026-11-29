@@ -1,0 +1,63 @@
+{
+  "slug": "france",
+  "country": "France",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "low",
+  "summary": "France has no agreement with the United States on the transfer of the deceased, so French sources describe the no-agreement route: authorisation from the French consular representative in the country of departure, a medical death certificate, a certificate of non-contagion, a record of coffin closure and a hermetic zinc-lined coffin. We found those requirements only in secondary sources, not on a French consulate page for the US.",
+  "checklist": [
+    {
+      "item": "Authorisation from the French consular representative in the United States",
+      "detail": "Where there is no international arrangement, French guidance says the entry of the deceased into France is authorised by the French consul in the country of departure.",
+      "who_provides": "destination consulate",
+      "sources": [3, 4]
+    },
+    {
+      "item": "Medical death certificate",
+      "detail": "Described as required in all cases.",
+      "who_provides": "issuing US state",
+      "sources": [3]
+    },
+    {
+      "item": "Certificate of non-contagion",
+      "detail": "Described as required in all cases. A parliamentary answer notes that states without a treaty on the subject generally require it. Who signs it in the US is not stated.",
+      "who_provides": "unknown",
+      "sources": [2, 3]
+    },
+    {
+      "item": "Record of coffin closure",
+      "detail": "Required in the same list. It records that the coffin was closed and sealed.",
+      "who_provides": "unknown",
+      "sources": [3]
+    }
+  ],
+  "container": {
+    "detail": "For international transport the coffin must be hermetic, which in practice means zinc-lined; for air transport a hermetic metal coffin is described as obligatory.",
+    "sources": [3, 4]
+  },
+  "legalisation": {
+    "method": "French consular authorisation; apostille and translation requirements not confirmed",
+    "detail": "Outside the Berlin and Strasbourg conventions each country sets its own conditions for entry. We found no source stating whether a French consulate in the US asks for an apostille or a French translation.",
+    "sources": [3, 4]
+  },
+  "consulate_note": "France has consulates general in New York, Los Angeles, Houston, Miami and San Francisco, among others. We found no page from any of them on receiving the deceased from the US, so we do not know whether their requirements differ. French funeral-law sources describe the prefect's authorisation for transport leaving France; that is the opposite direction.",
+  "conflicts": [
+    "Strasbourg question: France is a party to the 1973 Strasbourg Agreement and to the older Berlin Arrangement, and French prefectures sort destinations into those regimes. The United States is in neither, so the Strasbourg laissez-passer mortuaire is not the instrument for a US shipment. The coffin and non-contagion items above come from French descriptions of the no-agreement route; whether the consulate applies the Strasbourg coffin standard by analogy is not stated.",
+    "French sources attribute the authorisation to the prefect when the deceased leaves France (the prefect of the department where the coffin is closed) and to the consul when the deceased enters France. Do not read the prefect's role into a US export.",
+    "The two secondary sources differ on how soon after entry the deceased must be buried or cremated; no deadline is recorded here."
+  ],
+  "unknowns": [
+    "Whether embalming is required by France for a US origin.",
+    "Whether the US death certificate needs an apostille and a French translation.",
+    "Which French consulate covers which US states and whether they ask for different documents.",
+    "Whether a French health authority is notified on arrival, and what the arrival-side formalities are.",
+    "The French diplomatic ministry's own 2026 guide for French nationals abroad (fiche no. 4) appeared in search results but could not be opened, so it has not been used.",
+    "The full text of the cited pages could not be opened in this research session (the fetch tool could not reach foreign government hosts); entries reflect search excerpts. Re-read each source in full before publication."
+  ],
+  "sources": [
+    {"n": 1, "title": "Transport de corps - Agence regionale de sante Hauts-de-France", "url": "https://www.hauts-de-france.ars.sante.fr/transport-de-corps", "kind": "government", "dated": "unknown"},
+    {"n": 2, "title": "Question ecrite no. 36637 - reglementation - Assemblee nationale", "url": "https://questions.assemblee-nationale.fr/q14/14-36637QE.htm", "kind": "government", "dated": "unknown"},
+    {"n": 3, "title": "Organiser le transport international du corps - Resonance funeraire (fiche Weka)", "url": "https://www.resonance-funeraire.com/magazine/reglementation/4496-www-weka-fr-fiche-n-1328-organiser-le-transport-international-du-corps.html", "kind": "secondary", "dated": "unknown"},
+    {"n": 4, "title": "Le rapatriement des corps ou des urnes funeraires - Alliance Solidaire des Francais de l'Etranger", "url": "https://alliancesolidaire.org/2020/11/04/le-rapatriement-des-corps-ou-des-urnes-funeraires/", "kind": "secondary", "dated": "2020"}
+  ]
+}

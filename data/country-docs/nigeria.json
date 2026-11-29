@@ -1,0 +1,146 @@
+{
+  "slug": "nigeria",
+  "country": "Nigeria",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "medium",
+  "summary": "Nigeria's consulates in the US issue a shipment permit letter once they have a waiver from the Federal Ministry of Health's Port Health Services in Abuja, the death certificate, the burial transit permit, a non-communicable-disease letter and notarised embalmer and funeral home statements. The posts' own pages differ on details, so confirm with the consulate covering the place of death.",
+  "checklist": [
+    {
+      "item": "Waiver for the repatriation of the deceased from the Federal Ministry of Health, Port Health Services, Abuja",
+      "detail": "Atlanta, Washington and New York all list the waiver.",
+      "who_provides": "unknown",
+      "sources": [
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "item": "Copy of the death certificate",
+      "detail": "Atlanta's main checklist asks for one copy; Atlanta's separate burial transit permit page asks for four certified copies.",
+      "who_provides": "issuing US state",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "item": "Copy of the transit or burial permit",
+      "detail": "The US burial transit permit for the shipment.",
+      "who_provides": "issuing US state",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Original non-communicable disease letter from a coroner, medical examiner or state or city health agency",
+      "detail": "Atlanta's burial transit permit page asks for the letter to be signed and notarised.",
+      "who_provides": "issuing US state",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "item": "Notarised embalmer's affidavit stating how the person was embalmed",
+      "detail": "Original, notarised.",
+      "who_provides": "US embalmer",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Notarised funeral home letter confirming the person is in a hermetically sealed metal casket",
+      "detail": "Atlanta's burial transit permit page also describes a sealed metal casket inside an outer wood box.",
+      "who_provides": "US funeral home",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "item": "Funeral home letter asking the consulate to issue the shipment permission letter, with the receiving party's name, address and telephone in Nigeria",
+      "detail": "The consulate needs to know who receives the person in Nigeria.",
+      "who_provides": "US funeral home",
+      "sources": [
+        1,
+        3
+      ]
+    },
+    {
+      "item": "The deceased's Nigerian passport, or a relative's notarised affidavit of relationship and Nigerian status",
+      "detail": "If the passport is not available, a relative holding a valid Nigerian passport swears the affidavit.",
+      "who_provides": "family / next of kin",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Prepaid return envelope",
+      "detail": "Atlanta and Washington ask for a certified prepaid return envelope (USPS, UPS or FedEx).",
+      "who_provides": "US funeral home",
+      "sources": [
+        1,
+        3
+      ]
+    }
+  ],
+  "embalming": {
+    "required": true,
+    "detail": "Atlanta requires a notarised embalmer's affidavit stating how the person was embalmed.",
+    "sources": [
+      1
+    ]
+  },
+  "container": {
+    "detail": "A hermetically sealed metal casket, confirmed in a notarised funeral home letter. Atlanta's burial transit permit page also describes an outer wood box.",
+    "sources": [
+      1,
+      2
+    ]
+  },
+  "consulate_note": "Nigeria's consulates in Atlanta and New York and the embassy in Washington each publish their own pages, and the two Atlanta pages disagree with each other. Which post covers which US states was not mapped. Confirm with the post covering the place of death and note that the Port Health waiver in Abuja is the item common to every list.",
+  "conflicts": [
+    "Atlanta's main requirements page and its separate burial transit permit page list different documents and different numbers of death certificate copies; the transit permit page appears older. Atlanta's fee pages also give different fee figures; fees are not published in this record.",
+    "The pages describe the Port Health waiver as a letter or permit to be obtained but do not say consistently who files the request in Abuja, the consulate or the funeral home."
+  ],
+  "unknowns": [
+    "Whether the US documents must be apostilled or legalised; no page reviewed mentions it.",
+    "How long the Port Health waiver stays valid and who applies for it.",
+    "The Lagos or Abuja airport arrival procedure; no Port Health arrival source was found.",
+    "Whether Nigeria's consulate in Houston or other posts add requirements.",
+    "Dates of the consulate pages; several are undated.",
+    "Page text for this record was read through web-search excerpts; direct page reads were blocked in the research session, so check every requirement against the live page before it is published."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Requirements for Shipping Human Remains to Nigeria - Consulate General of Nigeria, Atlanta",
+      "url": "https://www.nigeriaconsulateatlanta.org/requirements-for-shipping-human-remains-to-nigeria/",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 2,
+      "title": "Burial Transit Permit - Consulate General of Nigeria, Atlanta",
+      "url": "https://www.nigeriaconsulateatlanta.org/burial-transit-permit/",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 3,
+      "title": "Burial Transit Permit - Embassy of Nigeria, Washington DC",
+      "url": "https://washingtondc.foreignaffairs.gov.ng/documents/burial-transit-permit/",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 4,
+      "title": "Permit Letter to Ship Human Remains - Consulate General of Nigeria, New York",
+      "url": "https://nigeriaconsulatenewyork.org/consular-services/permit-letter-to-ship-human-remains-to-nigeria/",
+      "kind": "official",
+      "dated": "unknown"
+    }
+  ]
+}

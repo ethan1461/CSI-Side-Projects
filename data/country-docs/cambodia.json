@@ -1,0 +1,43 @@
+{
+  "slug": "cambodia",
+  "country": "Cambodia",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "medium",
+  "summary": "The Royal Embassy of Cambodia in Washington lists transport of human remains among its consular services and asks for a request letter from the family stating where in Cambodia the person will be buried. We did not find a full document list.",
+  "checklist": [
+    {
+      "item": "Request letter from the family",
+      "detail": "A letter from the family of the deceased that states the burial location in Cambodia. The embassy's services page lists it for the transport of human remains.",
+      "who_provides": "family / next of kin",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "consulate_note": "The Royal Embassy of Cambodia in Washington, D.C. publishes the service. We did not find whether Cambodian consulates elsewhere in the United States handle it or how states are divided.",
+  "conflicts": [],
+  "unknowns": [
+    "The rest of the embassy's document list for transport of human remains. The page was fragmentary in search results. Source text was read through search-result extracts only; the page itself could not be opened from this environment, so re-check wording against the live page.",
+    "Whether embalming, a sealed container, a death certificate with apostille or a Khmer translation is required. Cambodia's status under the Hague Apostille Convention was not checked.",
+    "Which Cambodian authority in Cambodia (health ministry or local) must approve entry or burial, and whether the family must obtain anything there.",
+    "Airline routing and acceptance conditions for Cambodia.",
+    "Fee and processing time are deliberately not recorded."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Services and fees - Royal Embassy of Cambodia, Washington D.C.",
+      "url": "https://embassyofcambodiadc.org/servicesfees.html",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 2,
+      "title": "Cambodia bereavement information - UK FCDO (a death in Cambodia)",
+      "url": "https://www.gov.uk/government/publications/cambodia-bereavement-information/cambodia-bereavement-death-abroad",
+      "kind": "reverse_direction",
+      "dated": "unknown"
+    }
+  ]
+}

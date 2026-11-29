@@ -1,0 +1,144 @@
+{
+  "slug": "argentina",
+  "country": "Argentina",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "high",
+  "summary": "Argentina's consulates in the United States do not issue a permit to bring the deceased home. The funeral home assembles the documents, each carrying a Hague apostille, and presents them to the airline.",
+  "checklist": [
+    {
+      "item": "Death certificate, apostilled",
+      "detail": "Every document on the New York list carries its own Hague apostille.",
+      "who_provides": "issuing US state",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "item": "Certificate that the death was not from a communicable disease, apostilled",
+      "detail": "Listed for bodies on the New York page; issued by the local health authority according to the Miami-area pages.",
+      "who_provides": "issuing US state",
+      "sources": [
+        1,
+        3
+      ]
+    },
+    {
+      "item": "Funeral home certificate of embalming and an approved sealed container, notarised by the county clerk and apostilled",
+      "detail": "The New York page says the funeral home certificate must be notarised by the county clerk before apostille.",
+      "who_provides": "US funeral home",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Cremation certificate from the crematory, apostilled (ashes)",
+      "detail": "Must name the deceased and state that the urn holds only human ashes.",
+      "who_provides": "US funeral home",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Documents presented to the airline",
+      "detail": "The consulate does not legalise them; they go directly to the airline.",
+      "who_provides": "US funeral home",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Airline acceptance confirmed in advance",
+      "detail": "The consulate says the funeral home and airline coordinate the shipment.",
+      "who_provides": "airline",
+      "sources": [
+        1,
+        3
+      ]
+    }
+  ],
+  "embalming": {
+    "required": true,
+    "detail": "The New York page lists a funeral home certificate that the deceased was embalmed and placed in an approved container.",
+    "sources": [
+      1
+    ]
+  },
+  "container": {
+    "detail": "An approved sealed container, certified by the funeral home.",
+    "sources": [
+      1
+    ]
+  },
+  "translation": {
+    "required": false,
+    "detail": "The New York and Miami pages do not mention translation. The Argentine embassy in Germany mentions a public Spanish translation where applicable, but that is a different mission.",
+    "sources": [
+      1,
+      4
+    ]
+  },
+  "legalisation": {
+    "method": "Hague apostille only; no consular legalisation",
+    "detail": "The New York consulate states every document needs the Hague apostille and that the consulate does not need to legalise them. Apostilles are issued by the Secretary of State of the issuing state, and some documents are notarised first.",
+    "sources": [
+      1,
+      3
+    ]
+  },
+  "cremated_remains": {
+    "detail": "Cremation certificate from the crematory stating the name and that the urn contains only human ashes, with a Hague apostille.",
+    "sources": [
+      1
+    ]
+  },
+  "consulate_note": "The New York and Miami consulates both say they do not issue permits and that the funeral home and airline coordinate the shipment. The Chicago consulate adds that the name on the death certificate must match the passport, DNI or birth certificate exactly. Pages for Los Angeles and Houston were not found. The New York Spanish and English pages list different phone numbers and email domains, so confirm which is current.",
+  "conflicts": [
+    "The Argentine embassy in Germany asks for a public Spanish translation where applicable; the New York page does not mention one. The 2013 archived US embassy page mentions a consular mortuary certificate, which is a different regime."
+  ],
+  "unknowns": [
+    "Whether any airline serving Buenos Aires asks for a Spanish translation.",
+    "Which Argentine post covers each US state.",
+    "Whether the Los Angeles and Houston consulates publish different lists.",
+    "Argentine customs or health requirement on arrival.",
+    "Source text was read through search-result extracts; WebFetch could not open official hosts."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Repatriation of human remains to Argentina — Consulate General, New York",
+      "url": "https://cnyor.cancilleria.gob.ar/en/repatriation-human-remains-argentina-0",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 2,
+      "title": "Tramites relacionados con el fallecimiento — Consulado General, Nueva York",
+      "url": "https://cnyor.cancilleria.gob.ar/es/tr%C3%A1mites-relacionados-con-el-fallecimiento-de-ciudadanos-argentinos-en-la-jurisdicci%C3%B3n",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 3,
+      "title": "Fallecimientos — Consulado General, Miami",
+      "url": "https://cmiam.cancilleria.gob.ar/es/fallecimientos-2",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 4,
+      "title": "Repatrio de restos humanos — Embajada de Argentina en Alemania",
+      "url": "https://ealem.cancilleria.gob.ar/es/2-repatrio-de-restos-humanos",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 5,
+      "title": "Consulado General en Chicago — fallecimientos",
+      "url": "https://cchic.cancilleria.gob.ar/es/node/31670",
+      "kind": "official",
+      "dated": "unknown"
+    }
+  ]
+}

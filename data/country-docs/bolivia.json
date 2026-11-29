@@ -1,0 +1,61 @@
+{
+  "slug": "bolivia",
+  "country": "Bolivia",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "low",
+  "summary": "We could not find an official Bolivian page setting out what is needed to send a loved one from the United States to Bolivia. Bolivia is reported to accept apostilles in place of consular legalisation, but the document list needs to be confirmed with the Bolivian consulate for the place of death.",
+  "checklist": [],
+  "translation": {
+    "required": true,
+    "language": "Spanish",
+    "detail": "A secondary source says documents issued in another language need an official Spanish translation, and that a certified translation usually needs its own apostille. This is a vendor's statement and is unconfirmed.",
+    "sources": [
+      2
+    ]
+  },
+  "legalisation": {
+    "method": "apostille (reported); no Bolivian official source found",
+    "detail": "Secondary sources state that Bolivia is a party to the Hague Apostille Convention, so an apostille on US state-issued documents replaces consular legalisation. Not confirmed from a Bolivian government source.",
+    "sources": [
+      1,
+      2
+    ]
+  },
+  "consulate_note": "Bolivia has consulates in the United States (a New York consulate appears in a third-party directory). We did not find which consulate covers which state, and the Bolivian consulate in Washington is reported to have published a notice dated 2022 that we could not locate to cite. Confirm with the consulate for the place of death.",
+  "conflicts": [
+    "The US Embassy in La Paz report (source 3) lists an embalming or formaldehyde certificate, a funeral home statement that the container holds only the deceased and packing materials, and a transport letter from the Bolivian police. It describes a death in Bolivia, the reverse direction, and is not used as our requirement.",
+    "A secondary source says a certified translation needs its own apostille; whether Bolivia asks for that is not confirmed."
+  ],
+  "unknowns": [
+    "The document list Bolivia asks for on a shipment from the United States, and who issues each item.",
+    "Whether embalming is required, and whether the funeral home must supply an embalming certificate that is apostilled and translated. A 2022 notice reported to say so could not be located.",
+    "Whether a county health certificate that the death was not from a contagious disease is required, as that notice is reported to say.",
+    "Container specification.",
+    "Cremated remains requirements. The US Embassy report (reverse direction) says ashes need a cremation certificate and a consular report, which is not used here.",
+    "Spanish-language searching for an official Bolivian page returned none. Source text was read through search-result extracts; the page itself could not be opened from this environment, so wording should be re-checked against the live page."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Apostille and consular legalization from Bolivia - Schmidt Export",
+      "url": "https://schmidt-export.com/consular-legalization-and-apostille/apostille-bolivia",
+      "kind": "secondary",
+      "dated": "unknown"
+    },
+    {
+      "n": 2,
+      "title": "Apostilla documentos americanos para boliviana - Miami Apostilla",
+      "url": "https://miamiapostilla.com/apostilla-documentos-americanos-para-boliviana/",
+      "kind": "secondary",
+      "dated": "unknown"
+    },
+    {
+      "n": 3,
+      "title": "Mission Bolivia Disposition of Remains Report - U.S. Embassy in La Paz",
+      "url": "https://bo.usembassy.gov/wp-content/uploads/sites/16/2025/07/Mission-Bolivia-Disposition-of-Remains-Report.pdf",
+      "kind": "reverse_direction",
+      "dated": "2025"
+    }
+  ]
+}

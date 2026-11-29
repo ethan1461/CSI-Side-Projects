@@ -1,0 +1,109 @@
+{
+  "slug": "united-kingdom",
+  "country": "United Kingdom",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "medium",
+  "summary": "For England and Wales, UK government guidance asks for a certified English translation of any foreign-language death certificate, permission to remove the person from the country of death issued by a coroner or equivalent, and notice to a coroner where the cause of death is unknown, violent or unnatural. There is no consulate step; a UK funeral director and the local coroner are the points of contact.",
+  "checklist": [
+    {
+      "item": "Death certificate, with a certified English translation if it is not in English",
+      "detail": "GOV.UK lists a certified English translation of the death certificate. A US certificate is already in English, so the translation step should not arise; confirm with the receiving coroner.",
+      "who_provides": "issuing US state",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "item": "Permission to remove the person from the country of death",
+      "detail": "GOV.UK says it is issued by a coroner or equivalent official in the country of death. In US practice this is the burial transit permit or removal permit; confirm which document the receiving UK coroner accepts.",
+      "who_provides": "issuing US state",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "item": "Embalming certificate",
+      "detail": "Listed by Newham's council guidance on repatriation.",
+      "who_provides": "US embalmer",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "item": "Notice to a coroner in England or Wales where the cause of death is unknown, violent or unnatural",
+      "detail": "GOV.UK says a coroner is told in these cases. Councils add that a coroner may be involved even for a natural death and an inquest may sometimes be needed.",
+      "who_provides": "unknown",
+      "sources": [
+        1,
+        2
+      ]
+    }
+  ],
+  "embalming": {
+    "required": true,
+    "detail": "Newham lists an embalming certificate, and UK funeral industry guidance describes embalming before air travel.",
+    "sources": [
+      2,
+      3
+    ]
+  },
+  "container": {
+    "detail": "UK funeral industry guidance describes a sealed, zinc-lined coffin for air travel, which can later be placed in a wooden coffin for the funeral. No official source reviewed states the specification.",
+    "sources": [
+      3
+    ]
+  },
+  "translation": {
+    "required": false,
+    "language": "English",
+    "detail": "GOV.UK requires a certified English translation of a death certificate that is not in English. A US certificate is in English, so no translation is expected.",
+    "sources": [
+      1
+    ]
+  },
+  "consulate_note": "There is no consular step for the UK. The entry is arranged with the UK funeral director and the coroner for the district where the person arrives. England and Wales are covered by the GOV.UK page; Scotland and Northern Ireland have their own procedures that were not researched.",
+  "conflicts": [
+    "UK council pages describe the Form 104 notice to a coroner for taking a person out of England and Wales. That is the opposite direction and was not used.",
+    "UK funeral industry guides describe embalming and a zinc-lined coffin as standard; GOV.UK's list for bringing someone home does not mention either."
+  ],
+  "unknowns": [
+    "Which UK authority needs to see the paperwork on arrival at Heathrow, and whether notification of the coroner is routine for a natural death.",
+    "Whether an apostille on the US documents is expected by the receiving coroner or registrar; GOV.UK does not mention it.",
+    "Procedures for Scotland and Northern Ireland.",
+    "Which US document counts as 'permission to remove' for a UK coroner.",
+    "Page text for this record was read through web-search excerpts; direct page reads were blocked in the research session, so check every requirement against the live page before it is published."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "What to do if someone dies abroad - GOV.UK",
+      "url": "https://www.gov.uk/after-a-death/death-abroad",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 2,
+      "title": "Repatriation of bodies - Newham Council",
+      "url": "https://www.newham.gov.uk/births-deaths-marriages/repatriation-bodies",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 3,
+      "title": "Repatriation: Bringing a Loved One's Body Back to the UK - Funeral Directory",
+      "url": "https://www.funeral-directory.co.uk/guides/repatriation-bringing-a-body-home/",
+      "kind": "secondary",
+      "dated": "unknown"
+    },
+    {
+      "n": 4,
+      "title": "Repatriation of deceased - moving a body out of England and Wales - Central Bedfordshire Council",
+      "url": "https://www.centralbedfordshire.gov.uk/coroner-service/repatriation-deceased-moving-body-out-england-and-wales",
+      "kind": "reverse_direction",
+      "dated": "unknown"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "slug": "brazil",
+  "country": "Brazil",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "medium",
+  "summary": "Brazil's route runs through the Brazilian consulate for the place of death, which registers the death and authorises the transfer, alongside Brazilian health-regulator rules (Anvisa) on how the deceased is prepared and sealed. The exact list of US documents and whether translation and apostille apply was not confirmed, so the consulate should be asked before the file is assembled.",
+  "checklist": [
+    {
+      "item": "Death registered at the Brazilian consulate (consular death certificate)",
+      "detail": "The consulate registers the death and issues a consular death certificate. At the Washington consulate general the certificate is requested through the e-consular system. Brazilian government guidance says the family contacts the consulate first.",
+      "who_provides": "destination consulate",
+      "sources": [1, 2, 3]
+    },
+    {
+      "item": "Consulate authorisation for the transfer",
+      "detail": "After registration the consulate issues an authorisation to move the deceased to Brazil.",
+      "who_provides": "destination consulate",
+      "sources": [3]
+    },
+    {
+      "item": "Original death certificate issued by the local physician or authority",
+      "detail": "Press reporting on a recent high-profile case lists the original death certificate first among the documents.",
+      "who_provides": "issuing US state",
+      "sources": [4]
+    },
+    {
+      "item": "Embalming declaration",
+      "detail": "A declaration that embalming was carried out. Brazilian rules require a conservation record (Ata de Conservacao de Restos Mortais Humanos) under the newer Anvisa resolution.",
+      "who_provides": "US embalmer",
+      "sources": [4, 5]
+    },
+    {
+      "item": "Report from the local health authority",
+      "detail": "Listed in press reporting as the 'laudo da autoridade sanitaria local'. Which US body issues this is not stated, and no official source confirmed it.",
+      "who_provides": "unknown",
+      "sources": [4]
+    }
+  ],
+  "embalming": {
+    "required": true,
+    "detail": "Embalming is treated as mandatory in the guidance found. A Brazilian legal-bar opinion notes mandatory embalming as a cost driver for families.",
+    "sources": [4, 6]
+  },
+  "container": {
+    "detail": "Under Anvisa's 2011 resolution, an embalmed deceased is placed in a waterproof, hermetically sealed container. Whether the 2022 resolution changed this is not confirmed.",
+    "sources": [5]
+  },
+  "cremated_remains": {
+    "detail": "Brazilian government guidance says cremated remains travel in a sealed, waterproof urn, and cites Anvisa's rules on transport.",
+    "sources": [1]
+  },
+  "consulate_note": "Brazil has several consulates general in the US, each with jurisdiction over a group of states. The Washington post runs its death certificate request through an online system; other posts may work differently, and guidance found says instructions vary by post. Confirm with the consulate for the state of death.",
+  "conflicts": [
+    "Anvisa Resolution 33 of 2011 and the newer Resolution 662 of 2022 both appear in results; we could not confirm which governs sealing and documentation today.",
+    "Secondary sources list documents (health authority report, embalming declaration) that the official government pages found do not itemise."
+  ],
+  "unknowns": [
+    "Whether the US death certificate needs an apostille and a sworn Portuguese translation.",
+    "Which US body issues the local health authority report.",
+    "Whether a Brazilian-side receiving funeral home must be named before departure.",
+    "Whether requirements differ between Brazilian consulates general in the US."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Registrar obito no exterior - gov.br",
+      "url": "https://www.gov.br/pt-br/servicos/registrar-obito-no-exterior",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 2,
+      "title": "Death Certificate - Consulate General of Brazil in Washington",
+      "url": "https://www.gov.br/mre/pt-br/consulado-washington/consulate-general-of-brazil-in-washington-dc/death-certificate",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 3,
+      "title": "Entenda novas regras para traslado de corpo de brasileiros no exterior - Politize",
+      "url": "https://www.politize.com.br/traslado-de-corpo-de-brasileiros-no-exterior/",
+      "kind": "secondary",
+      "dated": "2025"
+    },
+    {
+      "n": 4,
+      "title": "Correio Braziliense - report on repatriation documents",
+      "url": "https://www.correiobraziliense.com.br/aqui/?p=34928",
+      "kind": "secondary",
+      "dated": "2025"
+    },
+    {
+      "n": 5,
+      "title": "Resolucao DC/ANVISA no 33 de 08/07/2011",
+      "url": "https://www.normasbrasil.com.br/norma/resolucao-33-2011_114986.html",
+      "kind": "government",
+      "dated": "2011"
+    },
+    {
+      "n": 6,
+      "title": "Parecer na Indicacao no 63/2025 - Instituto dos Advogados Brasileiros",
+      "url": "https://iabnacional.org.br/wp-content/uploads/2026/03/Parecer-na-Indicacao-no-63_2025-Comissao-de-Direito-Internacional-e-de-Direito-Comparado.pdf",
+      "kind": "secondary",
+      "dated": "2026"
+    }
+  ]
+}

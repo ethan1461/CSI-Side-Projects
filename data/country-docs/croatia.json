@@ -1,0 +1,114 @@
+{
+  "slug": "croatia",
+  "country": "Croatia",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "medium",
+  "summary": "Croatia's foreign ministry requires a transfer permit called a sprovodnica, issued by the Croatian embassy or consulate in the country of death, before the deceased is moved to Croatia. It is applied for by the family or the funeral company, with a death record, a medical statement on cause of death, and proof of citizenship.",
+  "checklist": [
+    {
+      "item": "Sprovodnica application to the Croatian embassy or consulate",
+      "detail": "The transfer permit for the deceased. The form can be completed by relatives or by the funeral company arranging transport.",
+      "who_provides": "family / next of kin",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "item": "Extract from the death register on the international form",
+      "detail": "The extract of the death record as issued in the country of death. The ministry names the international form.",
+      "who_provides": "issuing US state",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Medical certificate of cause of death",
+      "detail": "Showing that the death was not from an infectious disease.",
+      "who_provides": "US funeral home",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Proof of citizenship",
+      "detail": "The deceased's identity card or passport may also be requested and is cancelled.",
+      "who_provides": "family / next of kin",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Permission to take the deceased out of the departure country",
+      "detail": "Issued by the state the deceased is leaving. For the United States this is understood to be the local burial or removal transit permit; the document's name is not confirmed by the Croatian sources.",
+      "who_provides": "issuing US state",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Carrier details",
+      "detail": "The funeral company supplies the flight number and airport, or the vehicle and driver details for road transport.",
+      "who_provides": "US funeral home",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Cemetery confirmation of a grave place",
+      "detail": "Needed where the deceased was not a Croatian citizen and burial is in Croatia.",
+      "who_provides": "family / next of kin",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "legalisation": {
+    "method": "apostille reported by a secondary source; official sources silent",
+    "detail": "A Croatian funeral company states that documents from abroad are often asked to carry an apostille, including from the United States. The ministry pages we saw do not state the legalisation route.",
+    "sources": [
+      3
+    ]
+  },
+  "cremated_remains": {
+    "detail": "Cremated remains do not need a sprovodnica. They travel with the crematorium's certificate of cremation, which the police check on entry to Croatia. The ministry says the embassy and consulates general need not be contacted for an urn.",
+    "sources": [
+      1
+    ]
+  },
+  "consulate_note": "The sprovodnica is issued by the Croatian diplomatic mission or consular office in the country of death. Sources that were read do not name which Croatian post covers which US state; confirm with the Embassy in Washington or the nearest Croatian consulate. The 1973 Strasbourg Agreement on the Transfer of Corpses is a Council of Europe treaty and the United States is not a party; the sprovodnica process above is what the Croatian ministry describes, and we have not reasoned from Strasbourg for any entry in this file.",
+  "conflicts": [
+    "Source 3, a Croatian funeral company, says an apostille is often required; the ministry pages summarised in sources 1 and 2 do not mention one.",
+    "The ministry asks for an extract on the international form. We found no evidence that US states issue that form, so how a US-issued death certificate is accepted in its place is not documented."
+  ],
+  "unknowns": [
+    "Whether Croatia is a party to the Strasbourg Agreement and whether the sprovodnica process changes for a country that is not. We could not confirm party status from the sources reached.",
+    "Which Croatian post covers which US state.",
+    "The official name of the US document that satisfies the departure-country permission, and whether embalming or a sealed container is required on the Croatian side. The extracts we read do not say.",
+    "Whether a Croatian translation of US documents is needed. Source text was read through search-result extracts; the page itself could not be opened from this environment, so wording should be re-checked against the live page."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Sprovodnica za prijevoz pokojnika u Hrvatsku - Ministarstvo vanjskih i europskih poslova RH",
+      "url": "https://mvep.gov.hr/konzularne-informacije-91352/sprovodnica-za-prijevoz-pokojnika-u-hrvatsku/91383",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 2,
+      "title": "SPROVODNICA (Odobrenje za prijevoz posmrtnih ostataka) - Ministarstvo vanjskih i europskih poslova RH",
+      "url": "https://mvep.gov.hr/konzularne-informacije-144119/sprovodnica-odobrenje-za-prijevoz-posmrtnih-ostataka/144145?big=1",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 3,
+      "title": "Medunarodni prijevoz pokojnika - Krizantema usluge",
+      "url": "https://krizantema-usluge.hr/usluge/medunarodni-prijevoz-pokojnika/",
+      "kind": "secondary",
+      "dated": "unknown"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "slug": "poland",
+  "country": "Poland",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "high",
+  "summary": "Poland's consulate in the United States issues a certificate permitting the deceased to be brought to Poland. It is issued against the death certificate, a burial permit from the Polish local authority, and the funeral director's sanitary documents, or the cremation certificate for ashes.",
+  "checklist": [
+    {
+      "item": "Burial permit issued in Poland",
+      "detail": "Written permission for shipment and burial from the starosta or city president in the Polish place of burial. The Polish office can send it to the consulate by fax or email.",
+      "who_provides": "family / next of kin",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Death certificate",
+      "detail": "Original or certified copy.",
+      "who_provides": "issuing US state",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Funeral director's certificate and affidavit of embalming and sealed coffin",
+      "detail": "States that the deceased was embalmed and placed in a hermetically sealed coffin.",
+      "who_provides": "US funeral home",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Certificate that death was not caused by a communicable disease",
+      "detail": "Listed among the sanitary documents the US or Polish authorities may ask for.",
+      "who_provides": "US funeral home",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Permission from the proper US authorities for removal out of the state",
+      "detail": "The state or local permit allowing the deceased to leave the state, commonly called a burial transit permit.",
+      "who_provides": "issuing US state",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Application to the competent Polish consulate",
+      "detail": "Filed in person, through a representative, or by post. An appointment is made with the consulate whose district covers the place of death or the family.",
+      "who_provides": "family / next of kin",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "embalming": {
+    "required": true,
+    "detail": "The consulate's list calls for a funeral director's certificate that the deceased was embalmed and placed in a hermetically sealed coffin.",
+    "sources": [
+      1
+    ]
+  },
+  "container": {
+    "detail": "A hermetically sealed coffin, confirmed by the funeral director's certificate and affidavit.",
+    "sources": [
+      1
+    ]
+  },
+  "legalisation": {
+    "method": "not specified on the consulate page",
+    "detail": "The consulate page lists a death certificate as an original or certified copy and does not mention an apostille or a Polish translation. Whether either is asked for in practice is not stated.",
+    "sources": [
+      1
+    ]
+  },
+  "cremated_remains": {
+    "detail": "For ashes the consulate asks for the death certificate and a certificate of cremation.",
+    "sources": [
+      1
+    ]
+  },
+  "consulate_note": "The certificate is issued by the Polish consulate whose district covers the place of death or the family. One search extract states that the Consulate General in New York covers Connecticut, Maine, Massachusetts, New Hampshire, New Jersey, New York, Rhode Island and Vermont (source 2). We did not find the district lists for the other Polish posts in the United States, so confirm which post applies before assembling the file.",
+  "conflicts": [
+    "Source 3, a Polish government page for a different country's consulate, states a fee and a processing deadline; neither is repeated here because they are not confirmed for the US posts and CSI does not publish them.",
+    "Registering the death in the Polish civil register (transcription) is a separate procedure and, according to the consulate material, is not a condition for the transport certificate."
+  ],
+  "unknowns": [
+    "Whether a Polish translation or an apostille is expected on the US death certificate.",
+    "District lists for the Polish posts other than New York.",
+    "Whether the burial permit must be physically in hand or is accepted as a faxed or emailed copy from the Polish office. Source text was read through search-result extracts; the page itself could not be opened from this environment, so wording should be re-checked against the live page.",
+    "Any Polish customs or border-sanitary requirement on arrival, beyond what the consulate certificate covers."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Certificate allowing the repatriation of body or ashes remains into Poland - Consulate of Poland in the USA",
+      "url": "https://www.gov.pl/web/usa-en/certificate-allowing-the-repatriation-of-body-or-ashes-remains-into-poland",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 2,
+      "title": "Konsulat Generalny RP w Nowym Jorku",
+      "url": "https://www.gov.pl/usa/konsulat-generalny-rp-w-nowym-jorku",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 3,
+      "title": "Zaswiadczenie na sprowadzenie zwlok lub prochow (szczatkow) do kraju - Polish mission in Chile",
+      "url": "https://www.gov.pl/web/chile/zaswiadczenie-na-sprowadzenie-zwlok-lub-prochow-szczatkow-do-kraju",
+      "kind": "official",
+      "dated": "unknown"
+    }
+  ]
+}

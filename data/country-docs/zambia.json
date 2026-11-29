@@ -1,0 +1,18 @@
+{
+  "slug": "zambia",
+  "country": "Zambia",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "low",
+  "summary": "No requirements are recorded for Zambia. It was not researched in this pass.",
+  "checklist": [],
+  "consulate_note": "Not researched. The Zambian mission handling this in the United States was not identified.",
+  "conflicts": [],
+  "unknowns": [
+    "This destination was not researched in this pass: the shared web-search budget ran out before any search was made for it, and the environment cannot open foreign government sites directly. No requirement is recorded.",
+    "Which Zambian authority (health ministry, immigration) approves entry and what the embassy in Washington asks for.",
+    "Embalming, container, translation and legalisation requirements.",
+    "Airline routing to Lusaka, likely via a connection; not checked."
+  ],
+  "sources": []
+}

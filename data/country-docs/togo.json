@@ -1,0 +1,26 @@
+{
+  "slug": "togo",
+  "country": "Togo",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "low",
+  "summary": "We found no Togolese embassy or ministry page that lists what is required to bring the deceased from the United States to Togo. The Embassy of Togo in Washington is the post to ask.",
+  "checklist": [],
+  "consulate_note": "The Embassy of Togo in Washington was named in a US State Department country page as the contact; no consular page on remains was found, and it is not known whether other posts serve any state.",
+  "conflicts": [],
+  "unknowns": [
+    "Every Togolese requirement: death certificate form and legalisation, health certificate, embalming, container, French translation, burial permit.",
+    "Who issues any laissez-passer mortuaire and whether the embassy or Lome does.",
+    "Carrier acceptance into Lome.",
+    "Source text was read through search extracts; WebFetch could not open official hosts."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "International Travel — Togo, travel.state.gov (embassy contact)",
+      "url": "https://travel.state.gov/content/passports/en/country/togo.html",
+      "kind": "government",
+      "dated": "unknown"
+    }
+  ]
+}

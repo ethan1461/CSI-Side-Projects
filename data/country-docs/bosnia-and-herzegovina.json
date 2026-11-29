@@ -1,0 +1,104 @@
+{
+  "slug": "bosnia-and-herzegovina",
+  "country": "Bosnia and Herzegovina",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "medium",
+  "summary": "Bosnia and Herzegovina moves the deceased under a transfer document called a sprovodnica, issued by the Bosnian embassy or consulate in the country of death. In the United States the Consulate General in Chicago publishes a checklist; other posts and the Washington embassy should be confirmed directly.",
+  "checklist": [
+    {
+      "item": "Sprovodnica application",
+      "detail": "Completed by the next of kin, with a formal shipment request from the funeral home director. Source 1 is the Consulate General in Chicago's checklist.",
+      "who_provides": "family / next of kin",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Funeral director's shipment request",
+      "detail": "A formal request from the funeral home director handling the transfer.",
+      "who_provides": "US funeral home",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Ministry of Health form",
+      "detail": "Listed on the Chicago consulate's checklist; the form itself was not seen.",
+      "who_provides": "unknown",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Death record issued in the country of death, with a physician's statement of cause of death",
+      "detail": "Listed by Bosnian missions in Sweden and the Netherlands for the same sprovodnica. Not confirmed on the Chicago page.",
+      "who_provides": "issuing US state",
+      "sources": [
+        2,
+        3
+      ]
+    },
+    {
+      "item": "Proof of Bosnian identity or citizenship of the deceased",
+      "detail": "A valid Bosnian identity document with photograph, or a birth certificate with proof of citizenship, per other Bosnian missions.",
+      "who_provides": "family / next of kin",
+      "sources": [
+        2,
+        3
+      ]
+    },
+    {
+      "item": "Confirmation of a secured grave place in Bosnia and Herzegovina",
+      "detail": "Listed by other Bosnian missions.",
+      "who_provides": "family / next of kin",
+      "sources": [
+        2,
+        3
+      ]
+    },
+    {
+      "item": "Transport details",
+      "detail": "Vehicle, driver and border crossing for road transport; the funeral home supplies these. For air transport the flight is the equivalent, which the sources do not describe.",
+      "who_provides": "US funeral home",
+      "sources": [
+        2,
+        3
+      ]
+    }
+  ],
+  "consulate_note": "In the United States the Consulate General of Bosnia and Herzegovina in Chicago publishes a shipment checklist dated 2022 (source 1). We did not find a Washington embassy page on the sprovodnica, and did not find which post covers which state. Items 4 to 7 are taken from Bosnian missions in Sweden, Norway and the Netherlands, which issue the same document under the same Bosnian ministry; they are not US-specific and are listed as the closest official statement of the standard form. The 1973 Strasbourg Agreement is a Council of Europe treaty to which the United States is not a party; nothing in this file is derived from it.",
+  "conflicts": [
+    "The Chicago checklist (source 1) and the European missions' lists (sources 2 and 3) overlap but are not identical. Which items the Washington embassy and the Chicago consulate each require of a US-origin shipment is not confirmed."
+  ],
+  "unknowns": [
+    "Whether Bosnia and Herzegovina is a party to the Strasbourg Agreement and whether that affects a US-origin shipment. Not confirmed from the sources reached.",
+    "Whether embalming, a sealed zinc-lined container, translation or an apostille is required on the Bosnian side; the Bosnian sources read do not say.",
+    "The contents of the Ministry of Health form on the Chicago list.",
+    "Which Bosnian post covers which US state.",
+    "The Washington embassy's own requirements. Source text was read through search-result extracts; the page itself could not be opened from this environment, so wording should be re-checked against the live page."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Shipment of human remains - Consulate General of Bosnia and Herzegovina, Chicago",
+      "url": "https://cgbhchicago.com/wp-content/uploads/2022/11/Shipment-of-human-remains.pdf",
+      "kind": "official",
+      "dated": "2022"
+    },
+    {
+      "n": 2,
+      "title": "Izdavanje sprovodnice - Embassy of Bosnia and Herzegovina in Sweden",
+      "url": "https://www.bihambasada.se/izdavanje-sprovodnice/",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 3,
+      "title": "Consular Services - Embassy of Bosnia and Herzegovina to the Netherlands",
+      "url": "https://www.bhembassy.nl/consular-services/consular-services",
+      "kind": "official",
+      "dated": "unknown"
+    }
+  ]
+}

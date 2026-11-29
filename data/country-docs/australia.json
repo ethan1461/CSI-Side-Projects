@@ -1,0 +1,86 @@
+{
+  "slug": "australia",
+  "country": "Australia",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "medium",
+  "summary": "Australia treats remains arriving for burial or cremation as a biosecurity matter: they need official documentation such as a copy of the death certificate, an Australian funeral director or customs broker must be engaged beforehand, and the Department of Agriculture publishes further conditions on its BICON database. Cremated remains have no human biosecurity requirement.",
+  "checklist": [
+    {
+      "item": "Official death certificate (copy)",
+      "detail": "Remains arriving for burial or cremation must be accompanied by official documentation such as a copy of the official death certificate. Without it, permission is needed from a Commonwealth Human Biosecurity Officer.",
+      "who_provides": "issuing US state",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "item": "Australian funeral director or customs broker engaged before shipment",
+      "detail": "Both the Health and Border Force pages direct importers to engage one. The sources do not say who in the chain appoints them.",
+      "who_provides": "unknown",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "item": "Biosecurity import conditions (BICON) for human remains",
+      "detail": "The Department of Agriculture, Fisheries and Forestry sets additional requirements on the BICON database, separate from the health documentation. The contents of the BICON entry were not retrieved, so CSI should read the current entry before every booking.",
+      "who_provides": "CSI",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Notice to the Agriculture office at the port of entry before arrival",
+      "detail": "The Health page asks that the Agriculture office at the port of entry be told ahead of arrival. The notice period was not recorded. The sources do not say who lodges it.",
+      "who_provides": "unknown",
+      "sources": [
+        1,
+        3
+      ]
+    }
+  ],
+  "cremated_remains": {
+    "detail": "From a human biosecurity perspective there are no restrictions or requirements for importing cremated remains, and no import permit, death certificate or cremation certificate is required. Biosecurity (agriculture) rules can still apply to the container, for example wood.",
+    "sources": [
+      1,
+      3
+    ]
+  },
+  "consulate_note": "Australia has no consular legalisation step in the sources found; the controls are administered by the Department of Health (human biosecurity) and the Department of Agriculture, Fisheries and Forestry (BICON), plus Australian Border Force for customs.",
+  "conflicts": [
+    "The Health page points to the 2016 Managing Human Remains instrument; a 2026 legislative instrument (F2026L01166) appeared in search and may replace it. Its content was not read, so the legal basis may have changed."
+  ],
+  "unknowns": [
+    "BICON entry for human remains: embalming, sealed coffin or liner, timber treatment and packing conditions were not retrieved.",
+    "The notice period and who lodges the notice to Agriculture.",
+    "Whether the death certificate needs an apostille or translation (English is the language of Australia, but this was not sourced).",
+    "Whether the Health and Agriculture pages were opened directly in this session: they were not; the content comes from search extracts and needs a person to read the pages.",
+    "Which Australian airports accept human remains and which carriers fly the routing."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Importing human remains and biosecurity - Australian Government Department of Health, Disability and Ageing",
+      "url": "https://www.health.gov.au/topics/communicable-diseases/biosecurity/importing-human-remains",
+      "kind": "government",
+      "dated": "unknown"
+    },
+    {
+      "n": 2,
+      "title": "Importing human remains or ashes - Australian Border Force",
+      "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/importing/how-to-import/types-of-imports/importing-human-remains-ashes",
+      "kind": "government",
+      "dated": "unknown"
+    },
+    {
+      "n": 3,
+      "title": "Human health - Department of Agriculture, Fisheries and Forestry, advice to travellers",
+      "url": "https://www.agriculture.gov.au/biosecurity-trade/travelling/to-australia/advice-to-travellers/human-health",
+      "kind": "government",
+      "dated": "unknown"
+    }
+  ]
+}

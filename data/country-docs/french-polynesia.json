@@ -1,0 +1,17 @@
+{
+  "slug": "french-polynesia",
+  "country": "French Polynesia",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "low",
+  "summary": "No requirements are recorded for French Polynesia. It was not researched in this pass.",
+  "checklist": [],
+  "consulate_note": "French Polynesia is a French overseas collectivity, so requirements may run through French consular channels in the United States rather than a separate office. That is unconfirmed; no source was read.",
+  "conflicts": [],
+  "unknowns": [
+    "This destination was not researched in this pass: the shared web-search budget ran out before any search was made for it, and the environment cannot open foreign government sites directly. No requirement is recorded.",
+    "Whether French consular posts in the United States or the Polynesian territorial health authority set the requirements, and how they differ from metropolitan France (see france.json).",
+    "Embalming, container, translation, legalisation and routing (usually via Pacific gateways)."
+  ],
+  "sources": []
+}

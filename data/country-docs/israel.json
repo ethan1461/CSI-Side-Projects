@@ -1,0 +1,83 @@
+{
+  "slug": "israel",
+  "country": "Israel",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "low",
+  "summary": "Sending a loved one to Israel runs through an Israeli consul, who issues a permit to transport the casket once the family submits the required documents, and the burial itself is arranged through the Hevra Kadisha, the burial society. We found no current Israeli checklist for the US and no source on religious preparation or timing, so every step needs confirming with the Israeli consulate and the receiving burial society.",
+  "checklist": [
+    {
+      "item": "Application for a permit to transfer the deceased to Israel",
+      "detail": "Israeli missions publish a form titled as an application for a permit to transfer a body to Israel. The version found is from a mission outside the US, so the US posts' own form should be confirmed.",
+      "who_provides": "unknown",
+      "sources": [1, 2]
+    },
+    {
+      "item": "Required documents submitted to the local Israeli consul",
+      "detail": "The Israeli foreign ministry guidance on transferring a coffin for burial in Israel says the family submits the required documents to the local consul, and the consul issues a permit for transportation of the coffin to Israel. The itemised list was not visible to us.",
+      "who_provides": "family / next of kin",
+      "sources": [1]
+    },
+    {
+      "item": "National Insurance Institute burial certificate, handed to the Hevra Kadisha in Israel",
+      "detail": "Israeli government pages say the National Insurance Institute certificate must be passed to the Hevra Kadisha (burial society) for burial in Israel. How it is obtained for a death in the US was not confirmed.",
+      "who_provides": "unknown",
+      "sources": [3, 4]
+    }
+  ],
+  "embalming": {
+    "required": null,
+    "detail": "Not established for a shipment entering Israel. We found no current Israeli source on preparation requirements, no source on religious preparation such as ritual washing (tahara), and nothing on whether embalming is declined at the family's request or by the burial society. The only embalming statement found is from US Embassy Jerusalem material about remains leaving Israel (the reverse direction), which treats embalming as needed before export from Israel and describes an embalmer's statement and a non-infectious disease certificate; it is not used as our requirement. Funeral directors should ask the family and the receiving Hevra Kadisha what preparation they want before any embalming is done.",
+    "sources": [1, 5]
+  },
+  "consulate_note": "Israel has an embassy in Washington and consulates in several US cities. We did not retrieve which post covers which state or whether posts differ, and the Israeli pages found are from missions outside the US.",
+  "conflicts": [
+    "Archived US Embassy Jerusalem material says Israel does not permit cremation; a UK government guide says cremation is permitted. The UK guide is more recent. Neither is about shipments from the US, and cremated-remains rules for entry into Israel were not found.",
+    "Reverse-direction sources (leaving Israel) describe an Interior Ministry death certificate, an embalmer's statement, a transit permit and an inspection with a non-infectious disease certificate; none of this is confirmed for remains entering Israel."
+  ],
+  "unknowns": [
+    "The itemised list of documents an Israeli consul in the US requires.",
+    "Whether embalming is required, accepted, or declined for burial in Israel, and what the Hevra Kadisha requires on preparation and timing.",
+    "Casket and container specification.",
+    "Whether the US death certificate needs an apostille, and whether Hebrew translation is required.",
+    "How religious timing requirements interact with consular office hours and airline schedules.",
+    "Requirements for cremated remains."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Repatriation - Transfer of coffin for burial in Israel - Embassy of Israel (Nairobi)",
+      "url": "https://embassies.gov.il/nairobi/ConsularServices/Pages/Repatriation-–-Transfer-of-coffin-for-Burial-in-Israel.aspx",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 2,
+      "title": "Application for a permit to transfer a body to Israel - Israeli mission form",
+      "url": "https://embassies.gov.il/astana/Departments/mashav/mashavcourses/Application%20for%20a%20permit%20to%20transfer%20a%20body%20to%20Israel.Заявление%20на%20разрешение%20транспортировки%20тела%20в%20Израиль.pdf",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 3,
+      "title": "Burial expenses for those who died abroad - National Insurance Institute of Israel",
+      "url": "https://www.btl.gov.il/English Homepage/Benefits/Burial_expenses/Pages/diedabroad.aspx",
+      "kind": "government",
+      "dated": "unknown"
+    },
+    {
+      "n": 4,
+      "title": "Burial Services - Embassy of Israel (Stockholm)",
+      "url": "https://embassies.gov.il/stockholm-en/ConsularServices/Pages/Burial-Services.aspx",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 5,
+      "title": "Death of U.S. Citizen - US Embassy Jerusalem (archived 2013)",
+      "url": "https://webarchive.library.unt.edu/web/20130213204942/http://israel.usembassy.gov/consular/acs/death.html",
+      "kind": "reverse_direction",
+      "dated": "2013"
+    }
+  ]
+}

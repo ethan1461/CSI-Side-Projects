@@ -1,0 +1,95 @@
+{
+  "slug": "costa-rica",
+  "country": "Costa Rica",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "medium",
+  "summary": "Costa Rica's foreign ministry says documents for moving the deceased to Costa Rica are presented to the consulate with jurisdiction for legalisation where it applies. A Costa Rican health regulation calls for embalming and a hermetically sealed, watertight coffin, but we could not confirm the full document list from an official source.",
+  "checklist": [
+    {
+      "item": "Documents legalised at the Costa Rican consulate with jurisdiction",
+      "detail": "The foreign ministry's guide to consular procedures says documents for moving the deceased to Costa Rica are presented to the consulate for legalisation 'when applicable'. Which documents it applies to is not stated in the extract we read.",
+      "who_provides": "destination consulate",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Death certificate",
+      "detail": "A copy of the death certificate accompanies the shipment, according to the Costa Rican health regulation. It is treated as a document that must be in the file; whether it is legalised or apostilled is not confirmed.",
+      "who_provides": "issuing US state",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "embalming": {
+    "required": true,
+    "detail": "A Costa Rican health regulation states that the deceased must be properly embalmed and placed in a watertight coffin that is closed hermetically. The direction the regulation covers (into or out of Costa Rica) is not clear from the extract we read.",
+    "sources": [
+      2
+    ]
+  },
+  "container": {
+    "detail": "A watertight coffin closed hermetically, per the same regulation.",
+    "sources": [
+      2
+    ]
+  },
+  "legalisation": {
+    "method": "consular legalisation where applicable; apostille reported by a secondary source",
+    "detail": "The foreign ministry refers to legalisation at the consulate. A commercial apostille provider says embalming certificates may need an apostille while a death certificate generally carries the county seal and translation instead. This is a vendor's statement and is not confirmed.",
+    "sources": [
+      1,
+      3
+    ]
+  },
+  "cremated_remains": {
+    "detail": "A document from the Costa Rican consulate in Mexico stated that Costa Rica had no specific legislation on the entry of cremated remains. It is about four years old and is for a different post.",
+    "sources": [
+      4
+    ]
+  },
+  "consulate_note": "Documents are presented to the Costa Rican consulate with jurisdiction over the place (source 1). We did not find a published list of Costa Rican consulates in the United States with their state coverage, nor whether posts differ in what they ask for.",
+  "conflicts": [
+    "A vendor source (source 3) says the death certificate generally does not need an apostille but the embalming certificate may; another source we saw says certificates must be apostilled or legalised and be accompanied by a letter that the death was not from an infectious disease. We did not locate that second source to cite, so it is not recorded as a requirement.",
+    "The foreign ministry says legalisation applies 'when applicable' without saying when."
+  ],
+  "unknowns": [
+    "Whether the Costa Rican Ministry of Health issues an import authorisation, and what the funeral home must submit to it. A shipping vendor cites a Ministry of Health authorisation, which is not an official source and is not used.",
+    "Whether a Spanish translation is required, and if it must be certified.",
+    "Whether a letter confirming that death was not from an infectious disease is required.",
+    "Which Costa Rican consulate covers which US state.",
+    "Direction of the regulation in source 2, and its date. Source text was read through search-result extracts; the page itself could not be opened from this environment, so wording should be re-checked against the live page."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "I.III Traslado de restos humanos a Costa Rica - Ministerio de Relaciones Exteriores y Culto, Direccion del Servicio Exterior",
+      "url": "https://www.rree.go.cr/files/includes/files.php?id=1678&tipo=documentos",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 2,
+      "title": "Transporte internacional de cadaveres - Costa Rican health regulation (BINASSS library)",
+      "url": "https://www.binasss.sa.cr/opac-ms/media/digitales/Transporte%20internacional%20de%20cad%c3%a1veres.pdf",
+      "kind": "government",
+      "dated": "unknown"
+    },
+    {
+      "n": 3,
+      "title": "Traslado Internacional de Cadaveres documentos - Miami Apostilla",
+      "url": "https://miamiapostilla.com/traslado-internacional-de-cadaveres-documentos/",
+      "kind": "secondary",
+      "dated": "unknown"
+    },
+    {
+      "n": 4,
+      "title": "Requisitos Importacion de Animales y Traslado de Cenizas Mortuorias - Consulado General de Costa Rica en Mexico",
+      "url": "http://embajadadecostarica.com.mx/wp-content/uploads/2022/12/COSTA-RICA-Requisitos-Importacion-de-Animales-y-Traslado-de-Cenizas-Mortuorias.pdf",
+      "kind": "official",
+      "dated": "2022"
+    }
+  ]
+}

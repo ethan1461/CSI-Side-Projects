@@ -1,0 +1,200 @@
+{
+  "slug": "mexico",
+  "country": "Mexico",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "high",
+  "summary": "Mexico's consulates in the US visa a county or state transit permit and the embalmer's certificate before a loved one can be sent, and ask for an apostilled death certificate with a Spanish translation. Each consulate publishes its own list, so the post that covers the place of death should be checked first.",
+  "checklist": [
+    {
+      "item": "Certified death certificate, apostilled, with Spanish translation",
+      "detail": "A certified copy, original plus a photocopy. Chicago and Atlanta both list the apostille and the Spanish translation. Documents with corrections or alterations are not accepted by Chicago.",
+      "who_provides": "issuing US state",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "item": "Transit permit (burial or ashes transit permit) naming the place of final disposition in Mexico",
+      "detail": "Issued by the local health department or local registrar with an official raised seal, and it names the Mexican town or city and state where the person will be laid to rest. Mexican consulates visa the transit permit.",
+      "who_provides": "issuing US state",
+      "sources": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "item": "Embalmer's certificate (or crematory certificate for ashes), notarised, on funeral home letterhead",
+      "detail": "Chicago asks that the embalmer's statement list the type and quantity of fluids used. Posts ask for it to follow US standards; Albuquerque asks that a separate certificate of no contagious disease accompany it if the embalming certificate does not say so.",
+      "who_provides": "US embalmer",
+      "sources": [
+        1,
+        3
+      ]
+    },
+    {
+      "item": "Certificate that death was not from a contagious disease",
+      "detail": "Albuquerque asks for it with the embalming certificate where the embalming certificate does not already say so.",
+      "who_provides": "US funeral home",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "item": "Spanish translations of the death certificate, transit permit and embalmer's or cremation certificate",
+      "detail": "Chicago requires translations of all three documents. Atlanta asks that every document be presented in the original and translated into Spanish.",
+      "who_provides": "US funeral home",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "item": "Consular visa (visado) on the transit permit and the embalming certificate",
+      "detail": "This is the Mexican consulate's own step. The consulate does not apostille a US death certificate; the apostille is obtained from the US authority before the file is presented.",
+      "who_provides": "destination consulate",
+      "sources": [
+        3,
+        7
+      ]
+    },
+    {
+      "item": "Funeral home quotation, itinerary and receiving funeral home in Mexico",
+      "detail": "Atlanta's guide asks for the funeral home's quotation. Posts also ask for the name, address and telephone of the funeral home that receives the person in Mexico and the flight itinerary; confirm which items the post covering the place of death requires.",
+      "who_provides": "US funeral home",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "item": "Identification of the person arranging the shipment and proof of relationship",
+      "detail": "Atlanta asks for the deceased's identity and nationality and the applicant's relationship. Raleigh asks the applicant for identification and two adult witnesses with current identification and proof of address in the US. This is mainly for the consular support application.",
+      "who_provides": "family / next of kin",
+      "sources": [
+        2,
+        8
+      ]
+    },
+    {
+      "item": "Mexican death certificate (acta de defunción mexicana) for the Mexican registry",
+      "detail": "Recommended in every case by the foreign ministry's guide and compulsory where the final destination is Mexico City or its metropolitan area. Los Angeles says the same for Mexico City and Estado de México. Chicago directs families to its civil registry office for it.",
+      "who_provides": "destination consulate",
+      "sources": [
+        1,
+        4,
+        5
+      ]
+    }
+  ],
+  "embalming": {
+    "required": true,
+    "detail": "Mexican consulates ask for an embalmer's certificate unless the person has been cremated. The sources reviewed do not state a separate technical standard beyond the certificate itself.",
+    "sources": [
+      1,
+      3
+    ]
+  },
+  "translation": {
+    "required": true,
+    "language": "Spanish",
+    "detail": "Documents issued in English are translated into Spanish. Chicago specifies the death certificate, the transit permit and the embalmer's or crematory certificate. The sources do not say whether a notarised or certified translator is needed; confirm with the post.",
+    "sources": [
+      1,
+      2,
+      4
+    ]
+  },
+  "legalisation": {
+    "method": "apostille on the US death certificate, plus consular visa of the transit permit and embalming certificate",
+    "detail": "The apostille on the death certificate comes from the US authority, not from the consulate. Mexican consulates also visa the transit permit and the embalming certificate. The foreign ministry's guide notes that where a country is not party to the Apostille Convention legalisation is used instead; the US is a party.",
+    "sources": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "cremated_remains": {
+    "detail": "A cremation certificate replaces the embalmer's certificate, with the apostilled and translated death certificate and the consular visa. Mexico's health authority treats ashes as inert and a health permit is not required for air transport, but customs or the airline may still ask for the cremation certificate and death certificate, so carry both.",
+    "sources": [
+      1,
+      2,
+      4,
+      6
+    ]
+  },
+  "consulate_note": "Mexico has many posts in the US and each publishes its own list, which differ in detail: Chicago asks for a notarised embalmer's statement listing fluids, Albuquerque for a separate no-contagious-disease certificate, Raleigh for witnesses, Los Angeles for the Mexican death certificate where the destination is Mexico City. Confirm with the post covering the place of death before assembling the file, and do not schedule the shipment until the visa is in hand.",
+  "conflicts": [
+    "One consulate page says its post does not apostille a US death certificate and only carries out the visa step with the US authority, while Chicago and Atlanta list an apostilled death certificate as a document the funeral home must bring. We read these as consistent (apostille first from the US authority, then visa by the consulate) but no page says so in one place.",
+    "Posts differ on the sealing of the file: Chicago requires the embalmer's statement to be notarised and to list fluids; other posts accept an embalming certificate issued under US norms, with a separate non-contagion certificate.",
+    "The foreign ministry's guide says a cremation certificate is not always required for ashes; Atlanta lists it as the certificate that replaces the embalming certificate. Customs and airlines may ask for it either way."
+  ],
+  "unknowns": [
+    "Atlanta posted an updated shipment guide in February 2025 (Actualizacion_Traslado_de_Restos_v060225.pdf); only the 2023 guide's content could be read, so any change in the 2025 version is not reflected here.",
+    "Whether the translation must be by a certified or notarised translator at each post.",
+    "Which posts require the funeral home's itinerary letter and the receiving funeral home's details, as opposed to only a quotation.",
+    "Whether some Mexican states accept only ashes; the foreign ministry's guide mentions it but the states were not named in the excerpt reviewed.",
+    "Consular jurisdiction by US state was not mapped for this record.",
+    "Page text for this record was read through web-search excerpts; direct page reads were blocked in the research session, so check every requirement against the live page before it is published."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Requisitos para traslado de restos humanos o cenizas a México - Consulado de México en Chicago",
+      "url": "https://consulmex.sre.gob.mx/chicago/images/stories/2022/PDF/traslado-restos-2022.pdf",
+      "kind": "official",
+      "dated": "2022"
+    },
+    {
+      "n": 2,
+      "title": "Traslado de restos humanos a México - Consulado General de México en Atlanta (información general v3)",
+      "url": "https://consulmex.sre.gob.mx/atlanta/images/stories/content/prote/2023/Informacion_general-Traslado_de_restos_humanos_a_Mexico_v3.pdf",
+      "kind": "official",
+      "dated": "2023"
+    },
+    {
+      "n": 3,
+      "title": "Visado para traslado de restos - Consulado de México en Albuquerque",
+      "url": "https://consulmex.sre.gob.mx/albuquerque/index.php/avisos/47-visado-para-traslado-de-restos",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 4,
+      "title": "Folleto - Traslado de Restos, Secretaría de Relaciones Exteriores (gob.mx)",
+      "url": "https://www.gob.mx/cms/uploads/attachment/file/803737/Folleto_-_Traslado_de_Restos.pdf",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 5,
+      "title": "Repatriación de restos - Consulado de México en Los Ángeles",
+      "url": "https://consulmex.sre.gob.mx/losangeles/index.php/es/proteccion-menu2020/repatriacion-de-restos",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 6,
+      "title": "Repatriación de restos humanos (Traslado de cenizas) - Consulado de México en São Paulo",
+      "url": "https://consulmex.sre.gob.mx/saopaulo/index.php/mexicanos/tramites-menu?id=471",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 7,
+      "title": "Visado a certificado de tránsito de restos y certificado de embalsamamiento - Consulado de México en El Paso",
+      "url": "https://consulmex.sre.gob.mx/elpaso/index.php/servicio-a-personas-mexicanas?id=307",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 8,
+      "title": "Traslado de restos a México - Consulado de México en Raleigh",
+      "url": "https://consulmex.sre.gob.mx/raleigh/images/articulos/traslado-de-restos-a-mexico.pdf",
+      "kind": "official",
+      "dated": "unknown"
+    }
+  ]
+}

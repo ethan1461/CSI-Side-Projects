@@ -1,0 +1,67 @@
+{
+  "slug": "lebanon",
+  "country": "Lebanon",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "medium",
+  "summary": "The Embassy of Lebanon in Washington asks for the original death certificate and the burial transit permit, sent to its Legalization and Registration departments. The Consulate General in New York has a separate Shipping of Human Remains Application that asks for the deceased's Lebanese civil registration details.",
+  "checklist": [
+    {
+      "item": "Original death certificate",
+      "detail": "Sent to the embassy's Legalization and Registration departments.",
+      "who_provides": "issuing US state",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Burial transit permit",
+      "detail": "Sent with the death certificate.",
+      "who_provides": "issuing US state",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Shipping of Human Remains Application (New York consulate)",
+      "detail": "Asks for the deceased's full name, the applicant's relationship, the deceased's Lebanese civil registration details (district, town, number) and a Lebanese address and telephone for the applicant. It points to a separate page of supporting documents that we could not read.",
+      "who_provides": "family / next of kin",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "consulate_note": "The Embassy of Lebanon in Washington and the Consulate General in New York each publish their own page (sources 1 and 2). The Consulate General in Detroit also has a remains page (source 3) that we did not read. We did not confirm which post covers which state, nor whether the posts ask for the same documents.",
+  "conflicts": [
+    "The embassy page (source 1) lists two documents; the New York consulate's form (source 2) refers to further supporting documents on a page we could not read, so the full list is longer than the embassy page shows."
+  ],
+  "unknowns": [
+    "Whether the US death certificate must be authenticated or apostilled before the embassy accepts it, and whether a translation is needed. The embassy page does not say.",
+    "Embalming and container requirements for Lebanon. The only container statement found describes remains leaving Lebanon (reverse direction) and is not used.",
+    "Whether proof of Lebanese nationality is needed and what form it takes.",
+    "The supporting-documents page of the New York consulate. Source text was read through search-result extracts; the page itself could not be opened from this environment, so wording should be re-checked against the live page."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Transfer of Body - Embassy of Lebanon, Washington",
+      "url": "https://www.lebanonembassyus.org/?p=467",
+      "kind": "official",
+      "dated": "2026"
+    },
+    {
+      "n": 2,
+      "title": "Shipping of Human Remains Application - Consulate General of Lebanon, New York",
+      "url": "https://nylebcons.org/wp-content/uploads/2024/09/Shipping-of-Human-Remains-Application.pdf",
+      "kind": "official",
+      "dated": "2024"
+    },
+    {
+      "n": 3,
+      "title": "Remains - Consulate General of Lebanon, Detroit",
+      "url": "https://www.lebanonconsulategdetroit.org/remains.html",
+      "kind": "official",
+      "dated": "unknown"
+    }
+  ]
+}

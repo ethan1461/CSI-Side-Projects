@@ -1,0 +1,21 @@
+{
+  "slug": "turks-and-caicos-islands",
+  "country": "Turks and Caicos Islands",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "low",
+  "summary": "We found no published requirements for sending a deceased person from the United States to the Turks and Caicos Islands. As a British Overseas Territory its rules are likely to run through local health authorities and customs rather than a consulate, but that is not confirmed.",
+  "checklist": [],
+  "consulate_note": "The Turks and Caicos Islands is a British Overseas Territory with its own government; there is no consulate or embassy of the territory in the United States that we found. Requirements are expected to come from the local Ministry of Health, the Public Health Department and Customs, with the UK Foreign Office as a possible channel, but no source was found for any of that.",
+  "conflicts": [],
+  "unknowns": [
+    "Which local authority issues an import permit for human remains, and what documents it asks for.",
+    "Whether embalming, a sealed container or a death certificate with apostille is required.",
+    "Whether the Public and Environmental Health Ordinance covers inbound remains; only its table of contents was seen.",
+    "Whether Customs treats remains as restricted goods.",
+    "Cremated remains.",
+    "Carrier routing and acceptance into Providenciales.",
+    "CDC rules found in the search results govern imports into the United States and are the reverse direction; they are not used."
+  ],
+  "sources": []
+}

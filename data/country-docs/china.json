@@ -1,0 +1,79 @@
+{
+  "slug": "china",
+  "country": "China",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "medium",
+  "summary": "China joined the Hague Apostille Convention on 7 November 2023, so US public documents for use in mainland China need a US apostille and not Chinese consular legalisation. We found no Chinese embassy page that lists what is required to bring the deceased to China, so the remains-specific checklist is unconfirmed.",
+  "checklist": [
+    {
+      "item": "Death certificate with US apostille",
+      "detail": "The Chinese embassy says public documents issued in the US need only a US apostille for use in mainland China. Whether a remains shipment asks for this is not stated.",
+      "who_provides": "issuing US state",
+      "sources": [
+        1,
+        2
+      ]
+    }
+  ],
+  "legalisation": {
+    "method": "Hague apostille (since 7 November 2023); notarisation may precede it",
+    "detail": "The Hague Conference and the Chinese embassy in the US state that US public documents need a US apostille only. The embassy's notarisation page says documents needed in China are notarised in the US and apostilled, and that it does not itself notarise death certificates. An authentication guide from May 2023 describes a death-certificate legalisation form; it predates accession and is treated as superseded.",
+    "sources": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "consulate_note": "We did not find which Chinese post in the US handles remains or whether posts differ. The Shanghai municipal page (reverse direction) says international transfers there go through designated funeral homes; that applies to deaths in China.",
+  "conflicts": [
+    "The embassy's May 2023 authentication guide describes legalisation by the embassy using a death-certificate form; the later apostille announcement ends consular legalisation. Treat apostille as current.",
+    "The embassy's notarisation page says it does not handle death certificates; the 2023 guide says it legalises them. Both are consistent with legalisation having ended."
+  ],
+  "unknowns": [
+    "What Chinese customs, quarantine or health authority requires on arrival for human remains.",
+    "Whether a Chinese post issues any transport permit or letter.",
+    "Whether embalming, a sealed container, or translation into Chinese is required.",
+    "Whether notarisation of the death certificate is needed before apostille.",
+    "Cremated remains requirements.",
+    "Source text was read through search extracts; WebFetch could not open official hosts."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Apostille Convention enters into force for the People's Republic of China — HCCH",
+      "url": "https://www.hcch.net/en/news-archive/details/?varevent=947",
+      "kind": "official",
+      "dated": "2023"
+    },
+    {
+      "n": 2,
+      "title": "Notarization — Embassy of the People's Republic of China in the United States",
+      "url": "https://us.china-embassy.gov.cn/lsfw/zj/gz/202305/t20230519_11079794.htm",
+      "kind": "official",
+      "dated": "2025"
+    },
+    {
+      "n": 3,
+      "title": "Guidelines for Authentication — Embassy of the People's Republic of China in the United States",
+      "url": "http://us.china-embassy.gov.cn/eng/lsfw/zj/gz/202305/t20230519_11079806.htm",
+      "kind": "official",
+      "dated": "2023"
+    },
+    {
+      "n": 4,
+      "title": "Notice of apostille — Embassy of the People's Republic of China in the United States",
+      "url": "https://us.china-embassy.gov.cn/eng/lsfw/zj/gz/202310/t20231025_11167576.htm",
+      "kind": "official",
+      "dated": "2023"
+    },
+    {
+      "n": 5,
+      "title": "Handling post-death affairs for foreign nationals in Shanghai",
+      "url": "https://english.shanghai.gov.cn/en-FuneralServices/20260519/aee8d96328664c73a5f3a01c2514a9a9.html",
+      "kind": "reverse_direction",
+      "dated": "2026"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "kosovo",
+  "country": "Kosovo",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "low",
+  "summary": "The Kosovo embassy in Washington does not appear to publish instructions for sending a loved one to Kosovo, and no requirements could be sourced. Kosovo's own authorities, not another country's, must be the source for this.",
+  "checklist": [],
+  "consulate_note": "Listings show an Embassy of Kosovo in Washington, DC, whose address appears to have changed from older sources. No consular page on remains was found. Kosovo is not recognised by every state, which may affect how its documents are treated elsewhere; how that affects legalisation of US documents for Kosovo was not researched.",
+  "conflicts": [
+    "A search surfaced a Serbian embassy page on transporting remains. Serbia's rules are not Kosovo's and the page is not used as a source for any requirement here."
+  ],
+  "unknowns": [
+    "Which Kosovo authority issues or approves the transfer and whether the embassy is involved.",
+    "Document list, apostille and translation requirements.",
+    "Embalming and container requirements.",
+    "Whether Kosovo accepts a US apostille; whether legalisation differs because of recognition status.",
+    "Airline routing and acceptance for Pristina.",
+    "Cremated remains."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "When someone dies in Kosovo - UK FCDO",
+      "url": "https://www.gov.uk/guidance/when-someone-dies-in-kosovo",
+      "kind": "reverse_direction",
+      "dated": "unknown"
+    },
+    {
+      "n": 2,
+      "title": "Transport of human remains - Embassy of Serbia in Washington (a different state; not used)",
+      "url": "https://washington.mfa.gov.rs/en/citizens/services/transport-human-remains",
+      "kind": "secondary",
+      "dated": "unknown"
+    }
+  ]
+}

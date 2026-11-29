@@ -1,0 +1,102 @@
+{
+  "slug": "nepal",
+  "country": "Nepal",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "high",
+  "summary": "Nepal's embassy in Washington issues a No Objection Letter for sending a deceased Nepali national home, and asks that the request come through a licensed funeral shipping company. It is issued against the passport for cancellation, the death certificate, a burial transit permit and a local health authority certificate.",
+  "checklist": [
+    {
+      "item": "Application for the No Objection Letter",
+      "detail": "Made online by the next of kin through Nepal's Department of Consular Services, or by an authorization letter from the next of kin through local government. The embassy page says the request should be made through a licensed or registered funeral shipping company.",
+      "who_provides": "family / next of kin",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Passport of the deceased",
+      "detail": "Submitted for cancellation. The embassy page asks for a copy of the passport.",
+      "who_provides": "family / next of kin",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Death certificate",
+      "detail": "Issued by the US state or local authority.",
+      "who_provides": "issuing US state",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Burial transit permit",
+      "detail": "Listed by the Washington embassy among its required documents.",
+      "who_provides": "issuing US state",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Local health authority certificate that death was not from a quarantinable disease",
+      "detail": "The Washington page lists a health authority certificate confirming the death was not caused by a quarantinable disease.",
+      "who_provides": "US funeral home",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Police report, where the death was unnatural or accidental",
+      "detail": "Only for unnatural or accidental death.",
+      "who_provides": "family / next of kin",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "No Objection Letter",
+      "detail": "The embassy's own document, issued once the application is accepted.",
+      "who_provides": "destination consulate",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "embalming": {
+    "required": null,
+    "detail": "The Washington embassy page, as read through search extracts, does not mention an embalming certificate. Whether the embassy or the airline asks for one is not stated.",
+    "sources": [
+      1
+    ]
+  },
+  "legalisation": {
+    "method": "not specified on the embassy page",
+    "detail": "The extract does not mention an apostille or a Nepali translation of the US documents.",
+    "sources": [
+      1
+    ]
+  },
+  "consulate_note": "The page reviewed is the Washington embassy's. Nepal also has a consulate general in New York; we found no separate repatriation page for it, so we cannot say whether it issues the letter or the Washington embassy does for all states. Other Nepali missions (Japan, Canada, UAE) publish different lists, so do not carry one mission's list to another.",
+  "conflicts": [
+    "One search summary of the Washington page said the request goes through licensed funeral shipping companies with copies of the passport and death certificate only; another listed the burial transit permit, health certificate and police report as well. We use the longer list and flag it for confirmation.",
+    "Other Nepali missions ask for attested originals and next-of-kin consent (Japan) or a funeral home letter (Canada); the Washington page does not."
+  ],
+  "unknowns": [
+    "Whether embalming, a sealed metal liner or a funeral director's letter is required.",
+    "Whether Nepal's New York consulate general handles repatriation or only the Washington embassy.",
+    "Whether the US death certificate needs an apostille or translation.",
+    "Whether the letter is required for a deceased person who is not a Nepali national.",
+    "Page text was read through search extracts only; WebFetch could not reach the host. Re-check against the live page.",
+    "Customs or health requirements on arrival at Kathmandu."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Dead body repatriation to Nepal - Embassy of Nepal, Washington D.C.",
+      "url": "https://us.nepalembassy.gov.np/pages/other-services-11/",
+      "kind": "official",
+      "dated": "unknown"
+    }
+  ]
+}

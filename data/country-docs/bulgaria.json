@@ -1,0 +1,87 @@
+{
+  "slug": "bulgaria",
+  "country": "Bulgaria",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "medium",
+  "summary": "Bulgaria's Ministry of Foreign Affairs says a coffin sent to Bulgaria must travel with the local death certificate, legalised by the Bulgarian embassy, or an embassy-issued death certificate if the local one cannot be produced in time. The ministry does not itself arrange or fund the transport.",
+  "checklist": [
+    {
+      "item": "Death certificate issued by the local authority, legalised by the Bulgarian embassy",
+      "detail": "The ministry's page for a coffin being sent to Bulgaria. Whether the US apostille replaces embassy legalisation is not stated for the US.",
+      "who_provides": "issuing US state",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "item": "Embassy certificate of death, where the local certificate cannot be issued in time",
+      "detail": "Issued by the Bulgarian mission as the alternative.",
+      "who_provides": "destination consulate",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Funeral agency in the country of death to arrange the transport",
+      "detail": "The ministry says missions do not fund or carry out the transport; relatives contact a funeral agency where the person lived.",
+      "who_provides": "US funeral home",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Proof that all repatriation costs are covered",
+      "detail": "Repatriation goes ahead once relatives have covered costs, by payment to the ministry or proof of payment at the embassy.",
+      "who_provides": "family / next of kin",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "translation": {
+    "required": null,
+    "language": "Bulgarian",
+    "detail": "The civil status page says documents used to register a death in Bulgaria carry a Bulgarian translation. That is the registration procedure, not stated as a condition of shipping the coffin.",
+    "sources": [
+      2
+    ]
+  },
+  "legalisation": {
+    "method": "embassy legalisation of the local death certificate (general rule); apostille position for the US not stated",
+    "detail": "The ministry says the local death certificate is legalised by the Bulgarian embassy, and that legalisation is not needed where a treaty waives it. It describes apostille recognition in general terms for Hague Convention countries. How this applies to a US certificate is not set out on the pages reviewed.",
+    "sources": [
+      1,
+      2
+    ]
+  },
+  "consulate_note": "Bulgaria has an embassy in Washington (the only US mission we confirmed; we did not check for consulates in other cities). The pages found are the ministry's general death-abroad guidance, not a US-specific list, and the Washington embassy's own page on remains was not found.",
+  "conflicts": [
+    "The ministry page speaks of embassy legalisation while the same ministry describes apostille recognition for Hague Convention countries; the US is a Hague party, so which route Bulgaria applies to a US certificate is not stated."
+  ],
+  "unknowns": [
+    "Embalming, container and sealing standards required by Bulgaria; none were found.",
+    "Whether Bulgarian health authorities issue an import permit, and who applies for it.",
+    "Whether the Washington embassy publishes its own list.",
+    "The 1973 Strasbourg Agreement checklist was not applied: the US is not a party. Anything resembling a laissez-passer mortuaire has not been established for a US origin.",
+    "Cremated remains requirements.",
+    "Extract-only reading; WebFetch could not reach mfa.bg."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Death abroad - Ministry of Foreign Affairs of Bulgaria",
+      "url": "https://mfa.bg/en/services-travel/consular-services/death-abroad",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 2,
+      "title": "Civil status: marriage, birth and death abroad - Ministry of Foreign Affairs of Bulgaria",
+      "url": "https://www.mfa.bg/en/services-travel/consular-services/consular-services-abroad/civil-status",
+      "kind": "official",
+      "dated": "unknown"
+    }
+  ]
+}

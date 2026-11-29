@@ -1,0 +1,78 @@
+{
+  "slug": "sri-lanka",
+  "country": "Sri Lanka",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "low",
+  "summary": "We did not find the Sri Lankan embassy in Washington's own page. Sri Lankan missions in other countries ask for an embassy no-objection letter before the deceased is shipped, with supporting certificates; confirm Washington's list before relying on it.",
+  "checklist": [
+    {
+      "item": "No-objection letter from the Sri Lankan embassy",
+      "detail": "Other Sri Lankan missions (Stockholm, Abu Dhabi) issue this before shipment. Not confirmed for Washington.",
+      "who_provides": "destination consulate",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "item": "Embalming certificate",
+      "detail": "Listed by the Abu Dhabi mission. Not confirmed for Washington.",
+      "who_provides": "US embalmer",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "item": "Freight certificate from the transport company",
+      "detail": "Listed by the Stockholm mission as supporting the no-objection letter.",
+      "who_provides": "CSI",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Cremation certificate, for cremated remains",
+      "detail": "Listed by the Stockholm mission where the remains are ashes.",
+      "who_provides": "US funeral home",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Police report or coroner's certificate for an unnatural death",
+      "detail": "Listed by the Abu Dhabi mission for unnatural deaths only.",
+      "who_provides": "issuing US state",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "consulate_note": "The Embassy of Sri Lanka in Washington and the Consulate in Los Angeles exist; which covers which states, and what either asks for, was not found. Every item above comes from other Sri Lankan posts and may differ in the United States.",
+  "conflicts": [
+    "Missions describe different supporting documents (Stockholm: freight certificate and cremation certificate; Abu Dhabi: embalming certificate and police or coroner report). We read these as post-specific, not as one national list."
+  ],
+  "unknowns": [
+    "The Washington embassy's own requirements. Source text was read through search-result extracts only; the page itself could not be opened from this environment, so re-check wording against the live page.",
+    "Whether religious preparation practice (Buddhist, Hindu, Muslim or Christian families) interacts with embalming. No source was found, so it is not stated; confirm with the family and the embassy.",
+    "Translation (Sinhala or Tamil) and apostille requirements; Sri Lanka's Hague Apostille status was not checked.",
+    "Approval by Sri Lankan Customs and Immigration, which the Oman mission says it arranges by forwarding documents; whether Washington does the same is unknown.",
+    "The UN mission circular describes a non-permeable inner bag inside a coffin disinfected with sodium hypochlorite; it was seen as a snippet and is not recorded as a requirement."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Repatriation of Human Remains to Sri Lanka - Embassy of Sri Lanka, Stockholm",
+      "url": "https://www.stockholm.embassy.gov.lk/en/services-to-sri-lankan-citizens/repatriation-of-human-remains-to-sri-lanka",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 2,
+      "title": "Repatriation / Burial Dead Bodies - Embassy of Sri Lanka, Abu Dhabi",
+      "url": "https://abudhabi.embassy.gov.lk/consular-services/repatriation-burial-dead-bodies/",
+      "kind": "official",
+      "dated": "unknown"
+    }
+  ]
+}

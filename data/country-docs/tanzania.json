@@ -1,0 +1,19 @@
+{
+  "slug": "tanzania",
+  "country": "Tanzania",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "low",
+  "summary": "We did not find published requirements for sending a deceased person from the United States to Tanzania. Contact the destination's embassy or consulate before accepting a booking.",
+  "checklist": [],
+  "consulate_note": "Tanzania's embassy is in Washington; whether it or the Ministry of Health issues the document, and whether a consulate is involved, was not checked.",
+  "conflicts": [],
+  "unknowns": [
+    "Documents the destination's consular or health authority requires for an inbound shipment, and who issues each.",
+    "Whether embalming, a sealed metal liner, a death certificate with apostille, or a translation is required.",
+    "Which consular post has jurisdiction over which US states.",
+    "Cremated remains requirements.",
+    "This destination was not researched in this session: the web-search allowance ran out before it was reached, so its absence of findings is not evidence that nothing is published."
+  ],
+  "sources": []
+}

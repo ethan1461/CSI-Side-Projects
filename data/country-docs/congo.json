@@ -1,0 +1,18 @@
+{
+  "slug": "congo",
+  "country": "Congo",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "low",
+  "summary": "No requirements are recorded for the Republic of the Congo (Brazzaville). It was not researched in this pass.",
+  "checklist": [],
+  "consulate_note": "This file is the Republic of the Congo (Brazzaville), not the Democratic Republic of the Congo. Not researched; the Congolese mission handling this in the United States was not identified.",
+  "conflicts": [],
+  "unknowns": [
+    "This destination was not researched in this pass: the shared web-search budget ran out before any search was made for it, and the environment cannot open foreign government sites directly. No requirement is recorded.",
+    "Which Congolese authority issues entry permission and what the embassy in Washington asks for.",
+    "Embalming, container, translation (French) and legalisation requirements.",
+    "Airline routing to Brazzaville, which is likely to involve a connection; not checked."
+  ],
+  "sources": []
+}

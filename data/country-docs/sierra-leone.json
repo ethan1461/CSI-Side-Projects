@@ -1,0 +1,95 @@
+{
+  "slug": "sierra-leone",
+  "country": "Sierra Leone",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "medium",
+  "summary": "The Sierra Leone Embassy in Washington lists the documents it needs to process repatriation of a loved one to Sierra Leone, including the death certificate, the burial-transit permit, an embalmer's letter and a certificate of no contagious disease. Documents are mailed to the consular section.",
+  "checklist": [
+    {
+      "item": "Death certificate",
+      "detail": "Listed by the embassy; the extracts do not say whether an original or a certified copy is required.",
+      "who_provides": "issuing US state",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Burial / transit permit",
+      "detail": "Listed by the embassy.",
+      "who_provides": "issuing US state",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Letter from the embalmer",
+      "detail": "Listed by the embassy.",
+      "who_provides": "US embalmer",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Certificate of non-contagious disease from the treating physician or the local health department",
+      "detail": "Listed by the embassy.",
+      "who_provides": "US funeral home",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Current Sierra Leone passport of the deceased",
+      "detail": "If the passport is not available the embassy asks for an Emergency Travel Certificate, for which the form is on its website.",
+      "who_provides": "family / next of kin",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Prepaid self-addressed return envelope",
+      "detail": "The embassy recommends US Postal Express Mail. A money order for processing is also asked for; the amount is not published here.",
+      "who_provides": "family / next of kin",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "embalming": {
+    "required": true,
+    "detail": "The embassy asks for a letter from the embalmer; no source states embalming as a stand-alone rule.",
+    "sources": [
+      1
+    ]
+  },
+  "legalisation": {
+    "method": "not specified for the repatriation documents",
+    "detail": "The embassy's authentication service asks for notarisation and, where applicable, an apostille. Whether the repatriation documents go through it is not stated.",
+    "sources": [
+      1
+    ]
+  },
+  "consulate_note": "Only the Embassy in Washington was found, and its consular section handles this by post. Whether a Sierra Leone post elsewhere in the US takes these requests was not established.",
+  "conflicts": [
+    "One search extract summarised the page as asking for an original death certificate, an original burial or transit permit and a money order only; a second extract listed the embalmer's letter, the disease certificate and the passport as well. The longer list is recorded above; confirm the full list with the consular section.",
+    "The page's guidance on authentication says documents are first notarised and, where applicable, carry an apostille before submission. It is not clear whether that applies to the repatriation documents or only to the embassy's separate authentication service."
+  ],
+  "unknowns": [
+    "Whether originals or certified copies of the death certificate and permit are required.",
+    "Whether a Sierra Leone translation or apostille is expected.",
+    "Whether the passport requirement applies to non-citizens or to dual nationals.",
+    "Embalming: the embalmer's letter implies it, but no source states it as mandatory.",
+    "Cremated remains.",
+    "Sierra Leone health or customs requirements on arrival.",
+    "Source text was read through search-result extracts; the page itself could not be opened from this environment, so wording should be re-checked against the live page."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Consular Services - Embassy of Sierra Leone, Washington DC",
+      "url": "https://www.embassyofsierraleone.net/consular-services",
+      "kind": "official",
+      "dated": "unknown"
+    }
+  ]
+}

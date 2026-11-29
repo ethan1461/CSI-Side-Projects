@@ -1,0 +1,6 @@
+source_name,reason
+,"Destination country blank in the OMS record. 58 bookings. Needs a data-quality fix, not a page."
+United State of America,"A domestic booking mis-filed as international. 14 bookings. Not a repatriation destination."
+Czechoslovakia (former),"Dissolved 1993. 8 bookings that are Czechia or Slovakia; the export does not say which, so they are not folded into either."
+Yugoslavia (Serbia and Montenegro),"Dissolved. 30 bookings spread across Serbia, Montenegro, Kosovo, Bosnia, Croatia, Slovenia and North Macedonia; the export does not say which."
+Netherlands Antilles,"Dissolved 2010. 8 bookings that are Curacao, Sint Maarten or Bonaire; the export does not say which."

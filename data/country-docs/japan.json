@@ -1,0 +1,76 @@
+{
+  "slug": "japan",
+  "country": "Japan",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "low",
+  "summary": "Japan's embassy and consulates in the United States say that, where the deceased is taken to Japan for cremation or burial, the death notification goes directly to the municipal office in Japan, supported by the original US death certificate with a Japanese translation. We found no Japanese rules on embalming, containers or entry of the deceased.",
+  "checklist": [
+    {
+      "item": "Original US death certificate",
+      "detail": "County or city health department certificate, original, to be attached to the death notification in Japan. A Japanese translation is also needed.",
+      "who_provides": "issuing US state",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "item": "Japanese translation of the death certificate",
+      "detail": "The embassy guidance says a Japanese translation of the foreign document is needed. Who may translate was not stated.",
+      "who_provides": "family / next of kin",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "item": "Cremation or burial permit from the municipal office in Japan",
+      "detail": "Obtained in Japan by the family through the municipal mayor's office when the death notification is filed there, rather than through the embassy, because routing through a mission delays delivery to the registered domicile.",
+      "who_provides": "family / next of kin",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "translation": {
+    "required": true,
+    "language": "Japanese",
+    "detail": "Japanese translation of the death certificate is required for the death notification.",
+    "sources": [
+      1,
+      2
+    ]
+  },
+  "cremated_remains": {
+    "detail": "The embassy guidance says an embassy certificate for ashes is not required; the person carrying the ashes declares them to customs on entering Japan.",
+    "sources": [
+      1
+    ]
+  },
+  "consulate_note": "The guidance found is aimed at Japanese nationals and is issued by the Embassy of Japan in Washington and its consulates; it covers death registration rather than the import of remains. Jurisdiction between the posts was not examined.",
+  "conflicts": [],
+  "unknowns": [
+    "Whether Japanese quarantine or health authorities set conditions on inbound remains (embalming, container, entry permit).",
+    "Whether the death certificate needs an apostille.",
+    "Whether the guidance applies when the deceased was not a Japanese national.",
+    "Airport and carrier acceptance for Japan.",
+    "The Japanese embassy pages were reached through search extracts only and were not opened directly."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Death notification (shibou todoke) - Embassy of Japan in the United States",
+      "url": "https://www.us.emb-japan.go.jp/itpr_ja/shibou-todoke.html",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 2,
+      "title": "Death Registration/Death Certificate - Embassy of Japan in the United States",
+      "url": "https://www.us.emb-japan.go.jp/itpr_en/death-registration-and-certificate.html",
+      "kind": "official",
+      "dated": "unknown"
+    }
+  ]
+}

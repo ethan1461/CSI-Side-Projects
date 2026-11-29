@@ -1,0 +1,137 @@
+{
+  "slug": "pakistan",
+  "country": "Pakistan",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "high",
+  "summary": "Pakistan's missions in the United States issue a no-objection certificate for shipping the deceased, against a death certificate, a transit burial permit, a non-communicable disease certificate, an embalming certificate and notarised proof of Pakistani citizenship. The mission that covers the state of death handles the file.",
+  "checklist": [
+    {
+      "item": "Death certificate",
+      "detail": "Listed first on the Los Angeles, Houston and Washington pages. Whether originals or photocopies are wanted is not stated on the Los Angeles page.",
+      "who_provides": "issuing US state",
+      "sources": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "item": "Transit burial permit",
+      "detail": "Listed on all three mission pages as a requirement for the no-objection certificate.",
+      "who_provides": "issuing US state",
+      "sources": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "item": "Non-communicable disease certificate",
+      "detail": "Listed on all three pages. A Vancouver checklist describes it as mandatory where the deceased is being transported.",
+      "who_provides": "US funeral home",
+      "sources": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "item": "Embalming certificate",
+      "detail": "Listed on all three pages. The Vancouver checklist describes it as mandatory where the deceased is being transported.",
+      "who_provides": "US embalmer",
+      "sources": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "item": "Notarised copy of the deceased's Pakistani or foreign passport, CNIC, NICOP or other proof of Pakistani citizenship",
+      "detail": "Los Angeles and Houston ask for the copy to be notarised.",
+      "who_provides": "family / next of kin",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "item": "Self-addressed prepaid return envelope",
+      "detail": "Los Angeles prefers a tracked USPS envelope for the certificate's return.",
+      "who_provides": "family / next of kin",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "embalming": {
+    "required": true,
+    "detail": "Every mission page we found lists an embalming certificate among the documents for the no-objection certificate. We found no Pakistani source on how religious preparation interacts with embalming or on any exemption, so none is stated here.",
+    "sources": [
+      1,
+      2,
+      3
+    ]
+  },
+  "legalisation": {
+    "method": "no-objection certificate issued by the Pakistani mission",
+    "detail": "The mission page names a no-objection certificate rather than an apostille or consular legalisation of the death certificate. Whether the mission also asks for the death certificate to be apostilled was not stated on the pages found. The Washington embassy states that it accepts documents by fax or email and charges nothing for the certificate.",
+    "sources": [
+      1,
+      3
+    ]
+  },
+  "consulate_note": "Jurisdiction is split. The Washington embassy page assigns the District of Columbia, Maryland, West Virginia, Virginia, North Carolina, South Carolina, Pennsylvania and Tennessee to Washington. The New York consulate is described as covering New York, New Jersey, several New England states, Kentucky, Delaware and Wyoming, but that is a search-extract summary and not the page itself. Los Angeles and Houston publish their own pages. Los Angeles and Houston list the same five documents; Washington's extract lists the same items without the notarisation wording, so the post matters. We did not find the New York or Chicago page, and the Los Angeles and Houston state lists were not retrieved.",
+  "conflicts": [
+    "The Los Angeles and Houston pages ask for a notarised copy of the proof of citizenship; the Washington extract does not mention notarisation.",
+    "The Washington page is reported to state that no fee is charged for the certificate; a different Pakistani page in the same results gives a fee for document attestation. They are different services, and CSI does not publish fees.",
+    "Source 4 is a Vancouver checklist, a different mission, and is used only to show that the embalming and disease certificates are described as mandatory for transport."
+  ],
+  "unknowns": [
+    "Whether originals or copies are required at each US post.",
+    "Whether the US death certificate must be apostilled or attested before the no-objection certificate is issued.",
+    "Which post covers each remaining US state; New York and Chicago pages were not retrieved.",
+    "Any Pakistani customs or health-authority requirement on arrival.",
+    "How Islamic burial preparation is handled where embalming is required. No Pakistani source was found.",
+    "Source text was read through search-result extracts; WebFetch could not open the official hosts, so wording should be re-checked against the live pages."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Shipment of Dead Bodies — Consulate General of Pakistan, Los Angeles",
+      "url": "https://mofa.gov.pk/los-angeles-shipment-of-dead-bodies",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 2,
+      "title": "Transportation of Deceased — Consulate General of Pakistan, Houston",
+      "url": "https://www.pakistanconsulatehouston.org/consular-services/transportation-of-deceased",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 3,
+      "title": "Washington - Transportation of Deceased — Embassy of Pakistan",
+      "url": "https://mofa.gov.pk/washington-transportation-of-deceased",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 4,
+      "title": "Requirements: Transportation of dead body to Pakistan — Consulate General of Pakistan, Vancouver",
+      "url": "https://pcgv.org/wp-content/uploads/2021/06/Requirements-Transportation-of-dead-body-to-Pakistan-Issuance-of-certificate-confirming-death.pdf",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 5,
+      "title": "Jurisdiction — Consulate General of Pakistan, Los Angeles",
+      "url": "https://mofa.gov.pk/los-angeles-jurisdiction",
+      "kind": "official",
+      "dated": "unknown"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "antigua-and-barbuda",
+  "country": "Antigua and Barbuda",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "low",
+  "summary": "We found no published Antiguan requirements for receiving a deceased person from the United States. The only sourcing is UK government guidance, which says Antigua and Barbuda has no local cremation, so cremated remains come from abroad.",
+  "checklist": [],
+  "cremated_remains": {
+    "detail": "UK government guidance says Antigua and Barbuda does not perform local cremations; cremations are carried out abroad and the ashes shipped back. It lists no documents for the incoming ashes.",
+    "sources": [
+      1
+    ]
+  },
+  "consulate_note": "No embassy or Ministry of Health guidance was found. The Antigua and Barbuda embassy in Washington and the Ministry of Health are the first calls.",
+  "conflicts": [],
+  "unknowns": [
+    "Documents the Ministry of Health requires for an inbound shipment, and whether a permit is issued in advance.",
+    "Whether embalming, a sealed liner, a death certificate or an apostille is required.",
+    "Whether the embassy in Washington has a role.",
+    "Carrier and routing into St John's."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Antigua and Barbuda bereavement pack - UK FCDO",
+      "url": "https://www.gov.uk/government/publications/antigua-and-barbuda-bereavement-pack/antigua-and-barbuda-bereavement-pack",
+      "kind": "government",
+      "dated": "unknown"
+    }
+  ]
+}

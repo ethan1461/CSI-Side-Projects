@@ -1,0 +1,33 @@
+{
+  "slug": "albania",
+  "country": "Albania",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "low",
+  "summary": "The only Albanian source we found says remains arriving from another state need a transport permit issued by an Albanian consular authority. We found no published list of the other documents, the coffin standard or an embalming rule for a shipment from the United States, so everything else needs confirming with the Albanian embassy in Washington.",
+  "checklist": [
+    {
+      "item": "Transport permit (leje transporti) issued by the Albanian consular authority",
+      "detail": "A Tirana municipality article states that remains arriving from other states must carry a transport permit for entry into Albania, issued by the Albanian consular authority. It does not list what the consulate requires to issue it.",
+      "who_provides": "destination consulate",
+      "sources": [1]
+    }
+  ],
+  "consulate_note": "The Embassy of Albania is at 2100 S Street NW in Washington. We found no consular page on this subject, and we do not know whether Albania has consulates in the US that take these applications.",
+  "conflicts": [
+    "Strasbourg question: the brief for this batch states that Albania is a party to the 1973 Strasbourg Agreement. We did not independently verify Albania's status. The United States is not a party, so a Strasbourg mortuary pass cannot be issued in the US. The transport permit above is the only Albanian-specific instrument found, and its relationship to the Strasbourg pass is unknown.",
+    "The Albanian embassy in London and a 2013 US Embassy page in Tirana describe other directions (remains leaving Albania) and are not used as authority."
+  ],
+  "unknowns": [
+    "Every document the consulate requires to issue the transport permit.",
+    "Whether embalming is required, and the coffin standard (including a zinc lining).",
+    "Whether documents need an apostille and an Albanian translation.",
+    "Whether the Albanian Ministry of Health or border health authority also approves entry.",
+    "Whether the permit is applied for through the e-Albania portal as a London embassy page suggests for passports and body-transport permits.",
+    "The full text of the cited pages could not be opened in this research session (the fetch tool could not reach foreign government hosts); entries reflect search excerpts. Re-read each source in full before publication."
+  ],
+  "sources": [
+    {"n": 1, "title": "Pajisje me leje zhvarrimi ne momentin e aplikimit - Bashkia Tirane", "url": "https://tirana.al/artikull/pajisje-me-leje-zhvarrimi-ne-momentin-e-aplikimit", "kind": "official", "dated": "unknown"},
+    {"n": 2, "title": "Death of an American Citizen in Albania - U.S. Embassy Tirana (archived 2013)", "url": "https://webarchive.library.unt.edu/web/20130214013538/http://tirana.usembassy.gov/death-abroad.html", "kind": "reverse_direction", "dated": "2013"}
+  ]
+}

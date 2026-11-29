@@ -1,0 +1,44 @@
+{
+  "slug": "cuba",
+  "country": "Cuba",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "low",
+  "summary": "We could not find a Cuban consular or health-ministry list of what is required to bring the deceased to Cuba. US sanctions on Cuba also apply to this lane and changed recently, so this needs legal-risk review before CSI says anything about it.",
+  "checklist": [],
+  "consulate_note": "No Cuban consular source was found, so it is not known which Cuban post in the US handles remains or whether requirements differ.",
+  "conflicts": [
+    "OFAC's September 2026 alert describes expanded Cuba sanctions under a new executive order, while a May 2026 general license authorises transactions authorised under the existing Cuban Assets Control Regulations. How these interact for a funeral shipment was not found and is a legal question."
+  ],
+  "unknowns": [
+    "Cuban requirements for receiving the deceased: documents, health-ministry permit, embalming, container.",
+    "Whether a US general or specific licence covers transport of the deceased to Cuba, who holds it, and whether airlines will accept the shipment.",
+    "Which carriers fly the lane and their acceptance conditions.",
+    "Spanish translation or legalisation requirements.",
+    "Reverse-direction material (Cuban death certificate, embalming certificate, export permit) exists but describes leaving Cuba and is not used.",
+    "Source text was read through search extracts; WebFetch could not open official hosts."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Cuba Sanctions — OFAC",
+      "url": "https://ofac.treasury.gov/sanctions-programs-and-country-information/cuba-sanctions",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 2,
+      "title": "OFAC Alert: Expanded Sanctions Against Cuba, September 29, 2026",
+      "url": "https://ofac.treasury.gov/media/937026/download",
+      "kind": "official",
+      "dated": "2026"
+    },
+    {
+      "n": 3,
+      "title": "When someone dies in Cuba — UK FCDO",
+      "url": "https://www.gov.uk/guidance/when-someone-dies-in-cuba",
+      "kind": "reverse_direction",
+      "dated": "unknown"
+    }
+  ]
+}

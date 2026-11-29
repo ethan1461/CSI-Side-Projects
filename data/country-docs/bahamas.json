@@ -1,0 +1,66 @@
+{
+  "slug": "bahamas",
+  "country": "Bahamas",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "low",
+  "summary": "We found no Bahamian government page that lists what is required to bring the deceased from the United States to the Bahamas. The Bahamas High Commission in Canada describes, for shipments from Canada, a notarised embalming statement from the funeral home and police notification by the receiving undertaker; whether the same applies from the US is unconfirmed.",
+  "checklist": [
+    {
+      "item": "Notarised statement from the funeral home describing the embalming and confirming the casket holds only the named deceased",
+      "detail": "Described by the Bahamas High Commission in Canada for shipments from Canada; not confirmed for the US.",
+      "who_provides": "US funeral home",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Airway bill",
+      "detail": "Listed by the same source.",
+      "who_provides": "airline",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "embalming": {
+    "required": true,
+    "detail": "The same source describes the embalming statement as part of the documents for the receiving undertaker.",
+    "sources": [
+      1
+    ]
+  },
+  "cremated_remains": {
+    "detail": "The same source says a death certificate in English and a cremation certificate are needed.",
+    "sources": [
+      1
+    ]
+  },
+  "consulate_note": "No Bahamian consular source was found, including for the Miami consulate.",
+  "conflicts": [
+    "The UK pack lists a registry death certificate, embalming certificate and permission to transfer, but that describes leaving the Bahamas."
+  ],
+  "unknowns": [
+    "Any Ministry of Health or Registrar General permit.",
+    "Who in the Bahamas receives the documents, and the police notification step.",
+    "Apostille requirement.",
+    "The only source is a Bahamian mission in Canada, not one in the US.",
+    "Source text was read through search extracts; WebFetch could not open official hosts."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Bahamas High Commission, Canada — page on shipping human remains (as summarised in search)",
+      "url": "https://www.bahighco.ca/?p=235",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 2,
+      "title": "When someone dies in the Bahamas — UK FCDO",
+      "url": "https://gov.uk/guidance/when-someone-dies-in-the-bahamas",
+      "kind": "reverse_direction",
+      "dated": "unknown"
+    }
+  ]
+}

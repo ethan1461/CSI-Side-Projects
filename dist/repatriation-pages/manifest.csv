@@ -1,0 +1,228 @@
+url_path,html,markdown,destination,continent,region,kind,shipments_2022_to_date,tier,checklist_items,checklist_confidence,researched_on,index
+/repatriation/dominican-republic/,html/dominican-republic.html,markdown/dominican-republic.md,Dominican Republic,North America,Caribbean,country,4529,served,6,medium,2026-11-29,yes
+/repatriation/mexico/,html/mexico.html,markdown/mexico.md,Mexico,North America,North America,country,4169,served,9,high,2026-11-29,yes
+/repatriation/guatemala/,html/guatemala.html,markdown/guatemala.md,Guatemala,North America,Central America,country,2804,served,7,medium,2026-11-29,yes
+/repatriation/el-salvador/,html/el-salvador.html,markdown/el-salvador.md,El Salvador,North America,Central America,country,2611,served,5,low,2026-11-29,yes
+/repatriation/puerto-rico/,html/puerto-rico.html,markdown/puerto-rico.md,Puerto Rico,North America,Caribbean,us_territory,2211,served,4,medium,2026-11-29,yes
+/repatriation/honduras/,html/honduras.html,markdown/honduras.md,Honduras,North America,Central America,country,1886,served,4,medium,2026-11-29,yes
+/repatriation/jamaica/,html/jamaica.html,markdown/jamaica.md,Jamaica,North America,Caribbean,country,594,served,7,medium,2026-11-29,yes
+/repatriation/nicaragua/,html/nicaragua.html,markdown/nicaragua.md,Nicaragua,North America,Central America,country,291,served,3,low,2026-11-29,yes
+/repatriation/canada/,html/canada.html,markdown/canada.md,Canada,North America,North America,country,238,served,3,medium,2026-11-29,yes
+/repatriation/us-virgin-islands/,html/us-virgin-islands.html,markdown/us-virgin-islands.md,US Virgin Islands,North America,Caribbean,us_territory,121,served,1,low,2026-11-29,yes
+/repatriation/haiti/,html/haiti.html,markdown/haiti.md,Haiti,North America,Caribbean,country,69,served,6,medium,2026-11-29,yes
+/repatriation/trinidad-and-tobago/,html/trinidad-and-tobago.html,markdown/trinidad-and-tobago.md,Trinidad and Tobago,North America,Caribbean,country,61,served,7,medium,2026-11-29,yes
+/repatriation/costa-rica/,html/costa-rica.html,markdown/costa-rica.md,Costa Rica,North America,Central America,country,56,served,2,medium,2026-11-29,yes
+/repatriation/barbados/,html/barbados.html,markdown/barbados.md,Barbados,North America,Caribbean,country,47,served,0,low,2026-11-29,yes
+/repatriation/bermuda/,html/bermuda.html,markdown/bermuda.md,Bermuda,North America,North America,dependency,38,served,0,low,2026-11-29,yes
+/repatriation/belize/,html/belize.html,markdown/belize.md,Belize,North America,Central America,country,32,served,0,low,2026-11-29,yes
+/repatriation/panama/,html/panama.html,markdown/panama.md,Panama,North America,Central America,country,27,served,6,medium,2026-11-29,yes
+/repatriation/saint-lucia/,html/saint-lucia.html,markdown/saint-lucia.md,Saint Lucia,North America,Caribbean,country,27,served,2,low,2026-11-29,yes
+/repatriation/antigua-and-barbuda/,html/antigua-and-barbuda.html,markdown/antigua-and-barbuda.md,Antigua and Barbuda,North America,Caribbean,country,26,served,0,low,2026-11-29,yes
+/repatriation/saint-kitts-and-nevis/,html/saint-kitts-and-nevis.html,markdown/saint-kitts-and-nevis.md,Saint Kitts and Nevis,North America,Caribbean,country,23,served,7,medium,2026-11-29,yes
+/repatriation/grenada/,html/grenada.html,markdown/grenada.md,Grenada,North America,Caribbean,country,21,served,2,medium,2026-11-29,yes
+/repatriation/cuba/,html/cuba.html,markdown/cuba.md,Cuba,North America,Caribbean,country,19,served,0,low,2026-11-29,yes
+/repatriation/bahamas/,html/bahamas.html,markdown/bahamas.md,Bahamas,North America,Caribbean,country,18,served,2,low,2026-11-29,yes
+/repatriation/saint-vincent-and-the-grenadines/,html/saint-vincent-and-the-grenadines.html,markdown/saint-vincent-and-the-grenadines.md,Saint Vincent and the Grenadines,North America,Caribbean,country,11,served,0,low,2026-11-29,yes
+/repatriation/turks-and-caicos-islands/,html/turks-and-caicos-islands.html,markdown/turks-and-caicos-islands.md,Turks and Caicos Islands,North America,Caribbean,dependency,11,served,0,low,2026-11-29,yes
+/repatriation/anguilla/,html/anguilla.html,markdown/anguilla.md,Anguilla,North America,Caribbean,dependency,0,capability,0,,,no
+/repatriation/aruba/,html/aruba.html,markdown/aruba.md,Aruba,North America,Caribbean,dependency,0,capability,0,,,no
+/repatriation/bonaire/,html/bonaire.html,markdown/bonaire.md,Bonaire,North America,Caribbean,dependency,0,capability,0,,,no
+/repatriation/british-virgin-islands/,html/british-virgin-islands.html,markdown/british-virgin-islands.md,British Virgin Islands,North America,Caribbean,dependency,0,capability,0,,,no
+/repatriation/cayman-islands/,html/cayman-islands.html,markdown/cayman-islands.md,Cayman Islands,North America,Caribbean,dependency,0,capability,0,,,no
+/repatriation/curacao/,html/curacao.html,markdown/curacao.md,Curacao,North America,Caribbean,dependency,0,capability,0,,,no
+/repatriation/dominica/,html/dominica.html,markdown/dominica.md,Dominica,North America,Caribbean,country,0,capability,0,,,no
+/repatriation/greenland/,html/greenland.html,markdown/greenland.md,Greenland,North America,North America,dependency,0,capability,0,,,no
+/repatriation/guadeloupe/,html/guadeloupe.html,markdown/guadeloupe.md,Guadeloupe,North America,Caribbean,dependency,0,capability,0,,,no
+/repatriation/martinique/,html/martinique.html,markdown/martinique.md,Martinique,North America,Caribbean,dependency,0,capability,0,,,no
+/repatriation/montserrat/,html/montserrat.html,markdown/montserrat.md,Montserrat,North America,Caribbean,dependency,0,capability,0,,,no
+/repatriation/saint-barthelemy/,html/saint-barthelemy.html,markdown/saint-barthelemy.md,Saint Barthelemy,North America,Caribbean,dependency,0,capability,0,,,no
+/repatriation/saint-martin/,html/saint-martin.html,markdown/saint-martin.md,Saint Martin,North America,Caribbean,dependency,0,capability,0,,,no
+/repatriation/saint-pierre-and-miquelon/,html/saint-pierre-and-miquelon.html,markdown/saint-pierre-and-miquelon.md,Saint Pierre and Miquelon,North America,North America,dependency,0,capability,0,,,no
+/repatriation/sint-maarten/,html/sint-maarten.html,markdown/sint-maarten.md,Sint Maarten,North America,Caribbean,dependency,0,capability,0,,,no
+/repatriation/ecuador/,html/ecuador.html,markdown/ecuador.md,Ecuador,South America,South America,country,1153,served,5,high,2026-11-29,yes
+/repatriation/colombia/,html/colombia.html,markdown/colombia.md,Colombia,South America,South America,country,402,served,4,medium,2026-11-29,yes
+/repatriation/brazil/,html/brazil.html,markdown/brazil.md,Brazil,South America,South America,country,277,served,5,medium,2026-11-29,yes
+/repatriation/peru/,html/peru.html,markdown/peru.md,Peru,South America,South America,country,217,served,4,low,2026-11-29,yes
+/repatriation/guyana/,html/guyana.html,markdown/guyana.md,Guyana,South America,South America,country,88,served,0,low,2026-11-29,yes
+/repatriation/bolivia/,html/bolivia.html,markdown/bolivia.md,Bolivia,South America,South America,country,58,served,0,low,2026-11-29,yes
+/repatriation/argentina/,html/argentina.html,markdown/argentina.md,Argentina,South America,South America,country,24,served,6,high,2026-11-29,yes
+/repatriation/paraguay/,html/paraguay.html,markdown/paraguay.md,Paraguay,South America,South America,country,16,served,0,low,2026-11-29,yes
+/repatriation/venezuela/,html/venezuela.html,markdown/venezuela.md,Venezuela,South America,South America,country,14,served,0,low,2026-11-29,yes
+/repatriation/chile/,html/chile.html,markdown/chile.md,Chile,South America,South America,country,11,served,0,low,2026-11-29,yes
+/repatriation/uruguay/,html/uruguay.html,markdown/uruguay.md,Uruguay,South America,South America,country,4,thin,0,low,2026-11-29,yes
+/repatriation/suriname/,html/suriname.html,markdown/suriname.md,Suriname,South America,South America,country,2,thin,0,,,yes
+/repatriation/falkland-islands/,html/falkland-islands.html,markdown/falkland-islands.md,Falkland Islands,South America,South America,dependency,0,capability,0,,,no
+/repatriation/french-guiana/,html/french-guiana.html,markdown/french-guiana.md,French Guiana,South America,South America,dependency,0,capability,0,,,no
+/repatriation/united-kingdom/,html/united-kingdom.html,markdown/united-kingdom.md,United Kingdom,Europe,Northern Europe,country,334,served,4,medium,2026-11-29,yes
+/repatriation/germany/,html/germany.html,markdown/germany.md,Germany,Europe,Western Europe,country,261,served,6,medium,2026-11-29,yes
+/repatriation/italy/,html/italy.html,markdown/italy.md,Italy,Europe,Southern Europe,country,129,served,7,medium,2026-11-29,yes
+/repatriation/greece/,html/greece.html,markdown/greece.md,Greece,Europe,Southern Europe,country,120,served,4,medium,2026-11-29,yes
+/repatriation/ireland/,html/ireland.html,markdown/ireland.md,Ireland,Europe,Northern Europe,country,114,served,2,low,2026-11-29,yes
+/repatriation/albania/,html/albania.html,markdown/albania.md,Albania,Europe,Southern Europe,country,102,served,1,low,2026-11-29,yes
+/repatriation/france/,html/france.html,markdown/france.md,France,Europe,Western Europe,country,94,served,4,low,2026-11-29,yes
+/repatriation/romania/,html/romania.html,markdown/romania.md,Romania,Europe,Eastern Europe,country,85,served,1,low,2026-11-29,yes
+/repatriation/portugal/,html/portugal.html,markdown/portugal.md,Portugal,Europe,Southern Europe,country,82,served,0,low,2026-11-29,yes
+/repatriation/spain/,html/spain.html,markdown/spain.md,Spain,Europe,Southern Europe,country,73,served,5,medium,2026-11-29,yes
+/repatriation/bosnia-and-herzegovina/,html/bosnia-and-herzegovina.html,markdown/bosnia-and-herzegovina.md,Bosnia and Herzegovina,Europe,Southern Europe,country,54,served,7,medium,2026-11-29,yes
+/repatriation/poland/,html/poland.html,markdown/poland.md,Poland,Europe,Eastern Europe,country,43,served,6,high,2026-11-29,yes
+/repatriation/croatia/,html/croatia.html,markdown/croatia.md,Croatia,Europe,Southern Europe,country,39,served,7,medium,2026-11-29,yes
+/repatriation/netherlands/,html/netherlands.html,markdown/netherlands.md,Netherlands,Europe,Western Europe,country,36,served,2,medium,2026-11-29,yes
+/repatriation/russia/,html/russia.html,markdown/russia.md,Russia,Europe,Eastern Europe,country,30,served,0,low,2026-11-29,yes
+/repatriation/sweden/,html/sweden.html,markdown/sweden.md,Sweden,Europe,Northern Europe,country,30,served,0,low,2026-11-29,yes
+/repatriation/norway/,html/norway.html,markdown/norway.md,Norway,Europe,Northern Europe,country,25,served,0,low,2026-11-29,yes
+/repatriation/austria/,html/austria.html,markdown/austria.md,Austria,Europe,Western Europe,country,16,served,3,medium,2026-11-29,yes
+/repatriation/kosovo/,html/kosovo.html,markdown/kosovo.md,Kosovo,Europe,Southern Europe,country,14,served,0,low,2026-11-29,yes
+/repatriation/switzerland/,html/switzerland.html,markdown/switzerland.md,Switzerland,Europe,Western Europe,country,14,served,2,medium,2026-11-29,yes
+/repatriation/bulgaria/,html/bulgaria.html,markdown/bulgaria.md,Bulgaria,Europe,Eastern Europe,country,12,served,4,medium,2026-11-29,yes
+/repatriation/hungary/,html/hungary.html,markdown/hungary.md,Hungary,Europe,Eastern Europe,country,12,served,7,high,2026-11-29,yes
+/repatriation/moldova/,html/moldova.html,markdown/moldova.md,Moldova,Europe,Eastern Europe,country,11,served,1,medium,2026-11-29,yes
+/repatriation/denmark/,html/denmark.html,markdown/denmark.md,Denmark,Europe,Northern Europe,country,10,served,0,low,2026-11-29,yes
+/repatriation/belgium/,html/belgium.html,markdown/belgium.md,Belgium,Europe,Western Europe,country,8,thin,0,low,2026-11-29,yes
+/repatriation/lithuania/,html/lithuania.html,markdown/lithuania.md,Lithuania,Europe,Northern Europe,country,5,thin,1,medium,2026-11-29,yes
+/repatriation/latvia/,html/latvia.html,markdown/latvia.md,Latvia,Europe,Northern Europe,country,4,thin,5,medium,2026-11-29,yes
+/repatriation/north-macedonia/,html/north-macedonia.html,markdown/north-macedonia.md,North Macedonia,Europe,Southern Europe,country,4,thin,0,low,2026-11-29,yes
+/repatriation/finland/,html/finland.html,markdown/finland.md,Finland,Europe,Northern Europe,country,3,thin,0,,,yes
+/repatriation/belarus/,html/belarus.html,markdown/belarus.md,Belarus,Europe,Eastern Europe,country,2,thin,0,,,yes
+/repatriation/iceland/,html/iceland.html,markdown/iceland.md,Iceland,Europe,Northern Europe,country,2,thin,0,,,yes
+/repatriation/slovenia/,html/slovenia.html,markdown/slovenia.md,Slovenia,Europe,Southern Europe,country,2,thin,0,,,yes
+/repatriation/andorra/,html/andorra.html,markdown/andorra.md,Andorra,Europe,Southern Europe,country,0,capability,0,,,no
+/repatriation/czechia/,html/czechia.html,markdown/czechia.md,Czechia,Europe,Eastern Europe,country,0,capability,0,,,no
+/repatriation/estonia/,html/estonia.html,markdown/estonia.md,Estonia,Europe,Northern Europe,country,0,capability,0,,,no
+/repatriation/liechtenstein/,html/liechtenstein.html,markdown/liechtenstein.md,Liechtenstein,Europe,Western Europe,country,0,capability,0,,,no
+/repatriation/luxembourg/,html/luxembourg.html,markdown/luxembourg.md,Luxembourg,Europe,Western Europe,country,0,capability,0,,,no
+/repatriation/malta/,html/malta.html,markdown/malta.md,Malta,Europe,Southern Europe,country,0,capability,0,,,no
+/repatriation/monaco/,html/monaco.html,markdown/monaco.md,Monaco,Europe,Western Europe,country,0,capability,0,,,no
+/repatriation/montenegro/,html/montenegro.html,markdown/montenegro.md,Montenegro,Europe,Southern Europe,country,0,capability,0,,,no
+/repatriation/san-marino/,html/san-marino.html,markdown/san-marino.md,San Marino,Europe,Southern Europe,country,0,capability,0,,,no
+/repatriation/serbia/,html/serbia.html,markdown/serbia.md,Serbia,Europe,Southern Europe,country,0,capability,0,,,no
+/repatriation/slovakia/,html/slovakia.html,markdown/slovakia.md,Slovakia,Europe,Eastern Europe,country,0,capability,0,,,no
+/repatriation/ukraine/,html/ukraine.html,markdown/ukraine.md,Ukraine,Europe,Eastern Europe,country,0,capability,0,,,no
+/repatriation/vatican-city/,html/vatican-city.html,markdown/vatican-city.md,Vatican City,Europe,Southern Europe,country,0,capability,0,,,no
+/repatriation/nigeria/,html/nigeria.html,markdown/nigeria.md,Nigeria,Africa,West Africa,country,459,served,9,medium,2026-11-29,yes
+/repatriation/cameroon/,html/cameroon.html,markdown/cameroon.md,Cameroon,Africa,Central Africa,country,206,served,2,medium,2026-11-29,yes
+/repatriation/kenya/,html/kenya.html,markdown/kenya.md,Kenya,Africa,East Africa,country,81,served,6,medium,2026-11-29,yes
+/repatriation/ghana/,html/ghana.html,markdown/ghana.md,Ghana,Africa,West Africa,country,78,served,4,medium,2026-11-29,yes
+/repatriation/ethiopia/,html/ethiopia.html,markdown/ethiopia.md,Ethiopia,Africa,East Africa,country,41,served,4,medium,2026-11-29,yes
+/repatriation/liberia/,html/liberia.html,markdown/liberia.md,Liberia,Africa,West Africa,country,39,served,0,low,2026-11-29,yes
+/repatriation/uganda/,html/uganda.html,markdown/uganda.md,Uganda,Africa,East Africa,country,36,served,7,medium,2026-11-29,yes
+/repatriation/togo/,html/togo.html,markdown/togo.md,Togo,Africa,West Africa,country,24,served,0,low,2026-11-29,yes
+/repatriation/zimbabwe/,html/zimbabwe.html,markdown/zimbabwe.md,Zimbabwe,Africa,East Africa,country,24,served,9,high,2026-11-29,yes
+/repatriation/egypt/,html/egypt.html,markdown/egypt.md,Egypt,Africa,North Africa,country,21,served,5,medium,2026-11-29,yes
+/repatriation/democratic-republic-of-the-congo/,html/democratic-republic-of-the-congo.html,markdown/democratic-republic-of-the-congo.md,Democratic Republic of the Congo,Africa,Central Africa,country,18,served,0,low,2026-11-29,yes
+/repatriation/cote-divoire/,html/cote-divoire.html,markdown/cote-divoire.md,Cote d'Ivoire,Africa,West Africa,country,16,served,0,low,2026-11-29,yes
+/repatriation/south-africa/,html/south-africa.html,markdown/south-africa.md,South Africa,Africa,Southern Africa,country,15,served,10,medium,2026-11-29,yes
+/repatriation/morocco/,html/morocco.html,markdown/morocco.md,Morocco,Africa,North Africa,country,14,served,8,medium,2026-11-29,yes
+/repatriation/sierra-leone/,html/sierra-leone.html,markdown/sierra-leone.md,Sierra Leone,Africa,West Africa,country,14,served,6,medium,2026-11-29,yes
+/repatriation/sudan/,html/sudan.html,markdown/sudan.md,Sudan,Africa,North Africa,country,14,served,0,low,2026-11-29,yes
+/repatriation/cabo-verde/,html/cabo-verde.html,markdown/cabo-verde.md,Cabo Verde,Africa,West Africa,country,11,served,0,low,2026-11-29,yes
+/repatriation/tanzania/,html/tanzania.html,markdown/tanzania.md,Tanzania,Africa,East Africa,country,10,served,0,low,2026-11-29,yes
+/repatriation/congo/,html/congo.html,markdown/congo.md,Congo,Africa,Central Africa,country,6,thin,0,low,2026-11-29,yes
+/repatriation/zambia/,html/zambia.html,markdown/zambia.md,Zambia,Africa,East Africa,country,5,thin,0,low,2026-11-29,yes
+/repatriation/senegal/,html/senegal.html,markdown/senegal.md,Senegal,Africa,West Africa,country,4,thin,0,low,2026-11-29,yes
+/repatriation/chad/,html/chad.html,markdown/chad.md,Chad,Africa,Central Africa,country,3,thin,0,low,2026-11-29,yes
+/repatriation/algeria/,html/algeria.html,markdown/algeria.md,Algeria,Africa,North Africa,country,2,thin,0,,,yes
+/repatriation/benin/,html/benin.html,markdown/benin.md,Benin,Africa,West Africa,country,2,thin,0,,,yes
+/repatriation/botswana/,html/botswana.html,markdown/botswana.md,Botswana,Africa,Southern Africa,country,2,thin,0,,,yes
+/repatriation/burkina-faso/,html/burkina-faso.html,markdown/burkina-faso.md,Burkina Faso,Africa,West Africa,country,2,thin,0,,,yes
+/repatriation/guinea/,html/guinea.html,markdown/guinea.md,Guinea,Africa,West Africa,country,2,thin,0,,,yes
+/repatriation/namibia/,html/namibia.html,markdown/namibia.md,Namibia,Africa,Southern Africa,country,2,thin,0,,,yes
+/repatriation/rwanda/,html/rwanda.html,markdown/rwanda.md,Rwanda,Africa,East Africa,country,2,thin,0,,,yes
+/repatriation/angola/,html/angola.html,markdown/angola.md,Angola,Africa,Southern Africa,country,0,capability,0,,,no
+/repatriation/burundi/,html/burundi.html,markdown/burundi.md,Burundi,Africa,East Africa,country,0,capability,0,,,no
+/repatriation/central-african-republic/,html/central-african-republic.html,markdown/central-african-republic.md,Central African Republic,Africa,Central Africa,country,0,capability,0,,,no
+/repatriation/comoros/,html/comoros.html,markdown/comoros.md,Comoros,Africa,East Africa,country,0,capability,0,,,no
+/repatriation/djibouti/,html/djibouti.html,markdown/djibouti.md,Djibouti,Africa,East Africa,country,0,capability,0,,,no
+/repatriation/equatorial-guinea/,html/equatorial-guinea.html,markdown/equatorial-guinea.md,Equatorial Guinea,Africa,Central Africa,country,0,capability,0,,,no
+/repatriation/eritrea/,html/eritrea.html,markdown/eritrea.md,Eritrea,Africa,East Africa,country,0,capability,0,,,no
+/repatriation/eswatini/,html/eswatini.html,markdown/eswatini.md,Eswatini,Africa,Southern Africa,country,0,capability,0,,,no
+/repatriation/gabon/,html/gabon.html,markdown/gabon.md,Gabon,Africa,Central Africa,country,0,capability,0,,,no
+/repatriation/gambia/,html/gambia.html,markdown/gambia.md,Gambia,Africa,West Africa,country,0,capability,0,,,no
+/repatriation/guinea-bissau/,html/guinea-bissau.html,markdown/guinea-bissau.md,Guinea-Bissau,Africa,West Africa,country,0,capability,0,,,no
+/repatriation/lesotho/,html/lesotho.html,markdown/lesotho.md,Lesotho,Africa,Southern Africa,country,0,capability,0,,,no
+/repatriation/libya/,html/libya.html,markdown/libya.md,Libya,Africa,North Africa,country,0,capability,0,,,no
+/repatriation/madagascar/,html/madagascar.html,markdown/madagascar.md,Madagascar,Africa,East Africa,country,0,capability,0,,,no
+/repatriation/malawi/,html/malawi.html,markdown/malawi.md,Malawi,Africa,East Africa,country,0,capability,0,,,no
+/repatriation/mali/,html/mali.html,markdown/mali.md,Mali,Africa,West Africa,country,0,capability,0,,,no
+/repatriation/mauritania/,html/mauritania.html,markdown/mauritania.md,Mauritania,Africa,West Africa,country,0,capability,0,,,no
+/repatriation/mauritius/,html/mauritius.html,markdown/mauritius.md,Mauritius,Africa,East Africa,country,0,capability,0,,,no
+/repatriation/mozambique/,html/mozambique.html,markdown/mozambique.md,Mozambique,Africa,East Africa,country,0,capability,0,,,no
+/repatriation/niger/,html/niger.html,markdown/niger.md,Niger,Africa,West Africa,country,0,capability,0,,,no
+/repatriation/sao-tome-and-principe/,html/sao-tome-and-principe.html,markdown/sao-tome-and-principe.md,Sao Tome and Principe,Africa,Central Africa,country,0,capability,0,,,no
+/repatriation/seychelles/,html/seychelles.html,markdown/seychelles.md,Seychelles,Africa,East Africa,country,0,capability,0,,,no
+/repatriation/somalia/,html/somalia.html,markdown/somalia.md,Somalia,Africa,East Africa,country,0,capability,0,,,no
+/repatriation/south-sudan/,html/south-sudan.html,markdown/south-sudan.md,South Sudan,Africa,East Africa,country,0,capability,0,,,no
+/repatriation/tunisia/,html/tunisia.html,markdown/tunisia.md,Tunisia,Africa,North Africa,country,0,capability,0,,,no
+/repatriation/philippines/,html/philippines.html,markdown/philippines.md,Philippines,Asia,Southeast Asia,country,396,served,9,high,2026-11-29,yes
+/repatriation/india/,html/india.html,markdown/india.md,India,Asia,South Asia,country,211,served,8,medium,2026-11-29,yes
+/repatriation/israel/,html/israel.html,markdown/israel.md,Israel,Asia,Middle East,country,194,served,3,low,2026-11-29,yes
+/repatriation/georgia/,html/georgia.html,markdown/georgia.md,Georgia,Asia,Middle East,country,96,served,0,low,2026-11-29,yes
+/repatriation/vietnam/,html/vietnam.html,markdown/vietnam.md,Vietnam,Asia,Southeast Asia,country,74,served,5,medium,2026-11-29,yes
+/repatriation/iran/,html/iran.html,markdown/iran.md,Iran,Asia,Middle East,country,50,served,0,low,2026-11-29,yes
+/repatriation/lebanon/,html/lebanon.html,markdown/lebanon.md,Lebanon,Asia,Middle East,country,41,served,3,medium,2026-11-29,yes
+/repatriation/turkey/,html/turkey.html,markdown/turkey.md,Turkey,Asia,Middle East,country,35,served,7,medium,2026-11-29,yes
+/repatriation/japan/,html/japan.html,markdown/japan.md,Japan,Asia,East Asia,country,32,served,3,low,2026-11-29,yes
+/repatriation/china/,html/china.html,markdown/china.md,China,Asia,East Asia,country,21,served,1,medium,2026-11-29,yes
+/repatriation/pakistan/,html/pakistan.html,markdown/pakistan.md,Pakistan,Asia,South Asia,country,18,served,6,high,2026-11-29,yes
+/repatriation/afghanistan/,html/afghanistan.html,markdown/afghanistan.md,Afghanistan,Asia,South Asia,country,14,served,0,low,2026-11-29,yes
+/repatriation/iraq/,html/iraq.html,markdown/iraq.md,Iraq,Asia,Middle East,country,14,served,4,medium,2026-11-29,yes
+/repatriation/bangladesh/,html/bangladesh.html,markdown/bangladesh.md,Bangladesh,Asia,South Asia,country,13,served,6,medium,2026-11-29,yes
+/repatriation/cambodia/,html/cambodia.html,markdown/cambodia.md,Cambodia,Asia,Southeast Asia,country,9,thin,1,medium,2026-11-29,yes
+/repatriation/kazakhstan/,html/kazakhstan.html,markdown/kazakhstan.md,Kazakhstan,Asia,Central Asia,country,9,thin,0,low,2026-11-29,yes
+/repatriation/nepal/,html/nepal.html,markdown/nepal.md,Nepal,Asia,South Asia,country,9,thin,7,high,2026-11-29,yes
+/repatriation/armenia/,html/armenia.html,markdown/armenia.md,Armenia,Asia,Middle East,country,8,thin,0,low,2026-11-29,yes
+/repatriation/thailand/,html/thailand.html,markdown/thailand.md,Thailand,Asia,Southeast Asia,country,7,thin,0,low,2026-11-29,yes
+/repatriation/malaysia/,html/malaysia.html,markdown/malaysia.md,Malaysia,Asia,Southeast Asia,country,6,thin,0,low,2026-11-29,yes
+/repatriation/sri-lanka/,html/sri-lanka.html,markdown/sri-lanka.md,Sri Lanka,Asia,South Asia,country,5,thin,5,low,2026-11-29,yes
+/repatriation/indonesia/,html/indonesia.html,markdown/indonesia.md,Indonesia,Asia,Southeast Asia,country,4,thin,0,low,2026-11-29,yes
+/repatriation/singapore/,html/singapore.html,markdown/singapore.md,Singapore,Asia,Southeast Asia,country,4,thin,0,low,2026-11-29,yes
+/repatriation/south-korea/,html/south-korea.html,markdown/south-korea.md,South Korea,Asia,East Asia,country,4,thin,0,low,2026-11-29,yes
+/repatriation/cyprus/,html/cyprus.html,markdown/cyprus.md,Cyprus,Asia,Middle East,country,3,thin,0,low,2026-11-29,yes
+/repatriation/hong-kong/,html/hong-kong.html,markdown/hong-kong.md,Hong Kong,Asia,East Asia,dependency,3,thin,0,low,2026-11-29,yes
+/repatriation/azerbaijan/,html/azerbaijan.html,markdown/azerbaijan.md,Azerbaijan,Asia,Middle East,country,0,capability,0,,,no
+/repatriation/bahrain/,html/bahrain.html,markdown/bahrain.md,Bahrain,Asia,Middle East,country,0,capability,0,,,no
+/repatriation/bhutan/,html/bhutan.html,markdown/bhutan.md,Bhutan,Asia,South Asia,country,0,capability,0,,,no
+/repatriation/brunei/,html/brunei.html,markdown/brunei.md,Brunei,Asia,Southeast Asia,country,0,capability,0,,,no
+/repatriation/jordan/,html/jordan.html,markdown/jordan.md,Jordan,Asia,Middle East,country,0,capability,0,,,no
+/repatriation/kuwait/,html/kuwait.html,markdown/kuwait.md,Kuwait,Asia,Middle East,country,0,capability,0,,,no
+/repatriation/kyrgyzstan/,html/kyrgyzstan.html,markdown/kyrgyzstan.md,Kyrgyzstan,Asia,Central Asia,country,0,capability,0,,,no
+/repatriation/laos/,html/laos.html,markdown/laos.md,Laos,Asia,Southeast Asia,country,0,capability,0,,,no
+/repatriation/macao/,html/macao.html,markdown/macao.md,Macao,Asia,East Asia,dependency,0,capability,0,,,no
+/repatriation/maldives/,html/maldives.html,markdown/maldives.md,Maldives,Asia,South Asia,country,0,capability,0,,,no
+/repatriation/mongolia/,html/mongolia.html,markdown/mongolia.md,Mongolia,Asia,East Asia,country,0,capability,0,,,no
+/repatriation/myanmar/,html/myanmar.html,markdown/myanmar.md,Myanmar,Asia,Southeast Asia,country,0,capability,0,,,no
+/repatriation/north-korea/,html/north-korea.html,markdown/north-korea.md,North Korea,Asia,East Asia,country,0,capability,0,,,no
+/repatriation/oman/,html/oman.html,markdown/oman.md,Oman,Asia,Middle East,country,0,capability,0,,,no
+/repatriation/palestine/,html/palestine.html,markdown/palestine.md,Palestine,Asia,Middle East,country,0,capability,0,,,no
+/repatriation/qatar/,html/qatar.html,markdown/qatar.md,Qatar,Asia,Middle East,country,0,capability,0,,,no
+/repatriation/saudi-arabia/,html/saudi-arabia.html,markdown/saudi-arabia.md,Saudi Arabia,Asia,Middle East,country,0,capability,0,,,no
+/repatriation/syria/,html/syria.html,markdown/syria.md,Syria,Asia,Middle East,country,0,capability,0,,,no
+/repatriation/taiwan/,html/taiwan.html,markdown/taiwan.md,Taiwan,Asia,East Asia,country,0,capability,0,,,no
+/repatriation/tajikistan/,html/tajikistan.html,markdown/tajikistan.md,Tajikistan,Asia,Central Asia,country,0,capability,0,,,no
+/repatriation/timor-leste/,html/timor-leste.html,markdown/timor-leste.md,Timor-Leste,Asia,Southeast Asia,country,0,capability,0,,,no
+/repatriation/turkmenistan/,html/turkmenistan.html,markdown/turkmenistan.md,Turkmenistan,Asia,Central Asia,country,0,capability,0,,,no
+/repatriation/united-arab-emirates/,html/united-arab-emirates.html,markdown/united-arab-emirates.md,United Arab Emirates,Asia,Middle East,country,0,capability,0,,,no
+/repatriation/uzbekistan/,html/uzbekistan.html,markdown/uzbekistan.md,Uzbekistan,Asia,Central Asia,country,0,capability,0,,,no
+/repatriation/yemen/,html/yemen.html,markdown/yemen.md,Yemen,Asia,Middle East,country,0,capability,0,,,no
+/repatriation/micronesia/,html/micronesia.html,markdown/micronesia.md,Micronesia,Oceania,Micronesia,country,39,served,0,low,2026-11-29,yes
+/repatriation/american-samoa/,html/american-samoa.html,markdown/american-samoa.md,American Samoa,Oceania,Polynesia,us_territory,35,served,1,low,2026-11-29,yes
+/repatriation/australia/,html/australia.html,markdown/australia.md,Australia,Oceania,Australia and New Zealand,country,34,served,4,medium,2026-11-29,yes
+/repatriation/new-zealand/,html/new-zealand.html,markdown/new-zealand.md,New Zealand,Oceania,Australia and New Zealand,country,12,served,1,low,2026-11-29,yes
+/repatriation/marshall-islands/,html/marshall-islands.html,markdown/marshall-islands.md,Marshall Islands,Oceania,Micronesia,country,9,thin,0,low,2026-11-29,yes
+/repatriation/french-polynesia/,html/french-polynesia.html,markdown/french-polynesia.md,French Polynesia,Oceania,Polynesia,dependency,8,thin,0,low,2026-11-29,yes
+/repatriation/fiji/,html/fiji.html,markdown/fiji.md,Fiji,Oceania,Melanesia,country,4,thin,0,low,2026-11-29,yes
+/repatriation/northern-mariana-islands/,html/northern-mariana-islands.html,markdown/northern-mariana-islands.md,Northern Mariana Islands,Oceania,Micronesia,us_territory,4,thin,0,low,2026-11-29,yes
+/repatriation/palau/,html/palau.html,markdown/palau.md,Palau,Oceania,Micronesia,country,3,thin,0,,,yes
+/repatriation/samoa/,html/samoa.html,markdown/samoa.md,Samoa,Oceania,Polynesia,country,3,thin,0,,,yes
+/repatriation/papua-new-guinea/,html/papua-new-guinea.html,markdown/papua-new-guinea.md,Papua New Guinea,Oceania,Melanesia,country,2,thin,0,,,yes
+/repatriation/tonga/,html/tonga.html,markdown/tonga.md,Tonga,Oceania,Polynesia,country,2,thin,0,,,yes
+/repatriation/cook-islands/,html/cook-islands.html,markdown/cook-islands.md,Cook Islands,Oceania,Polynesia,dependency,0,capability,0,,,no
+/repatriation/guam/,html/guam.html,markdown/guam.md,Guam,Oceania,Micronesia,us_territory,0,capability,0,,,no
+/repatriation/kiribati/,html/kiribati.html,markdown/kiribati.md,Kiribati,Oceania,Micronesia,country,0,capability,0,,,no
+/repatriation/nauru/,html/nauru.html,markdown/nauru.md,Nauru,Oceania,Micronesia,country,0,capability,0,,,no
+/repatriation/new-caledonia/,html/new-caledonia.html,markdown/new-caledonia.md,New Caledonia,Oceania,Melanesia,dependency,0,capability,0,,,no
+/repatriation/niue/,html/niue.html,markdown/niue.md,Niue,Oceania,Polynesia,dependency,0,capability,0,,,no
+/repatriation/solomon-islands/,html/solomon-islands.html,markdown/solomon-islands.md,Solomon Islands,Oceania,Melanesia,country,0,capability,0,,,no
+/repatriation/tokelau/,html/tokelau.html,markdown/tokelau.md,Tokelau,Oceania,Polynesia,dependency,0,capability,0,,,no
+/repatriation/tuvalu/,html/tuvalu.html,markdown/tuvalu.md,Tuvalu,Oceania,Polynesia,country,0,capability,0,,,no
+/repatriation/vanuatu/,html/vanuatu.html,markdown/vanuatu.md,Vanuatu,Oceania,Melanesia,country,0,capability,0,,,no
+/repatriation/wallis-and-futuna/,html/wallis-and-futuna.html,markdown/wallis-and-futuna.md,Wallis and Futuna,Oceania,Polynesia,dependency,0,capability,0,,,no

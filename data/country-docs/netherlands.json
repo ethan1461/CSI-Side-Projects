@@ -1,0 +1,54 @@
+{
+  "slug": "netherlands",
+  "country": "Netherlands",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "medium",
+  "summary": "Dutch guidance says transport of a deceased person to or from abroad needs a laissez-passer (lijkenpas), issued by the competent authorities of the country where the death occurred, together with the death certificate. Dutch pages are written for Dutch families repatriating from abroad and do not publish a United States specific checklist, so confirm the current list with the Dutch consular post covering the place of death.",
+  "checklist": [
+    {
+      "item": "Death certificate (overlijdensakte)",
+      "detail": "Dutch guidance says the local authorities where the death occurred issue the death record and the laissez-passer. Which US office issues the certified copy follows the state of death.",
+      "who_provides": "issuing US state",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Laissez-passer (lijkenpas, mortal remains certificate)",
+      "detail": "Required for transport to and from abroad. Dutch guidance says the authorities of the country of death issue it; where they do not, the Dutch embassy or consulate general can issue one. Which of the two applies in the United States was not found.",
+      "who_provides": "unknown",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "consulate_note": "The Dutch pages found do not name which Dutch consular post covers which US state, and do not say whether a US issued laissez-passer exists. Contact the Dutch consular post covering the place of death before assembling the file.",
+  "conflicts": [
+    "Source 2 describes the laissez-passer for transport out of the Netherlands, issued by the municipality; it is the opposite direction and is not used for any requirement here."
+  ],
+  "unknowns": [
+    "Whether the United States issues anything equivalent to a laissez-passer, or whether the Dutch consular post always issues it.",
+    "Whether embalming, a sealed metal liner or a particular container is required on arrival; no Dutch source found states it.",
+    "Whether the US documents need an apostille or a Dutch translation.",
+    "Whether a Dutch municipality or the Dutch health inspectorate must approve entry before the shipment leaves.",
+    "The Dutch government's 'transport mortal remains' business page (business.gov.nl) appeared in results but its content was not read; it may state the inbound rules.",
+    "Rule for cremated remains was not found."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Repatriation - Netherlands Worldwide (Dutch Ministry of Foreign Affairs)",
+      "url": "https://www.netherlandsworldwide.nl/death-abroad/repatriation",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 2,
+      "title": "Transport of the deceased (laissez-passer) - Municipality of Hilversum",
+      "url": "https://hilversum.nl/en/overlijden/vervoer-overledene-laissez-passer",
+      "kind": "reverse_direction",
+      "dated": "unknown"
+    }
+  ]
+}

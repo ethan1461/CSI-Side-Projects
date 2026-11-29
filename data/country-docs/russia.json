@@ -1,0 +1,44 @@
+{
+  "slug": "russia",
+  "country": "Russia",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "low",
+  "summary": "We found no published Russian requirements for receiving a deceased person from the United States, and current routing is itself a constraint: there are no direct US to Russia passenger flights, and reports say their resumption is tied to a Ukraine ceasefire. This lane needs human review before any quote.",
+  "checklist": [],
+  "translation": {
+    "required": true,
+    "language": "Russian",
+    "detail": "The Russian Embassy's general notary guidance says a document meant for use in Russia should be in English and Russian, and a translation becomes valid once notarised at the embassy's consular section or by a Russian notary. This is general notary guidance, not specific to remains.",
+    "sources": [
+      1
+    ]
+  },
+  "consulate_note": "No consular guidance on remains was found. The Russian Embassy in Washington has a consular section; any difference between posts is unknown. Factual routing constraint, reported by the Moscow Times (search results show both 2025 and 2026 dates for the article): no direct US to Russia flights, and their resumption is reported as depending on a Ukraine ceasefire. Sanctions affect which carriers and routings can be used; this has not been analysed here.",
+  "conflicts": [
+    "The Moscow Times article appears under two dates in search results, 2025 and 2026, so its date is not certain."
+  ],
+  "unknowns": [
+    "Russian requirements for inbound remains: document list, embalming, container, certificate of non-communicable disease.",
+    "Which carriers can currently route a shipment, and through which third country.",
+    "Whether sanctions on aviation, banking or carriers restrict booking, payment or carriage for this lane. This needs legal-risk, not compliance, to assess.",
+    "Whether the Russian consular post must issue anything, and which post covers which state.",
+    "Cremated remains rule."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Notary services - Embassy of the Russian Federation in the USA",
+      "url": "https://washington.mid.ru/en/consular-services/citizens-usa/notary/",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 2,
+      "title": "Resumption of direct flights depends on Ukraine ceasefire, US tells Russia - The Moscow Times",
+      "url": "https://www.themoscowtimes.com/2026/08/03/resumption-of-direct-flights-depends-on-ukraine-ceasefire-us-tells-russia",
+      "kind": "secondary",
+      "dated": "unknown"
+    }
+  ]
+}

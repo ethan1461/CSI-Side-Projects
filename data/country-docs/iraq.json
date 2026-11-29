@@ -1,0 +1,88 @@
+{
+  "slug": "iraq",
+  "country": "Iraq",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "medium",
+  "summary": "Iraq's Foreign Ministry and its Washington embassy publish a process for bringing a loved one to Iraq for burial, which involves Ministry of Health approval and the mission certifying the death certificate. The published pages are partial and undated, so the embassy must be asked for the current list before any file is assembled.",
+  "checklist": [
+    {
+      "item": "Deceased's Iraqi civil status ID and nationality certificate, or the Unified National Card",
+      "detail": "Listed on the embassy's death certificate page; a Kurdistan Region government page lists copies of the same IDs.",
+      "who_provides": "family / next of kin",
+      "sources": [
+        1,
+        4
+      ]
+    },
+    {
+      "item": "US death certificate, authenticated",
+      "detail": "The Los Angeles consulate page says the US death certificate must be legalised by the State Department; whether Washington applies the same rule is not confirmed.",
+      "who_provides": "issuing US state",
+      "sources": [
+        3,
+        4
+      ]
+    },
+    {
+      "item": "Iraqi Ministry of Health approval for burial in Iraq of a non-Iraqi",
+      "detail": "The Foreign Ministry says relatives need this approval; the mission then certifies the foreign death certificate.",
+      "who_provides": "family / next of kin",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "item": "Letter for border or airport health authorities",
+      "detail": "The Foreign Ministry says the mission prepares it.",
+      "who_provides": "destination consulate",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "consulate_note": "Iraq has an embassy in Washington and a consulate general in Los Angeles; the Los Angeles page carries a legalisation requirement that was not seen on the Washington page. District lists were not found. The Washington consular section uses an online reservation system. Transfers to the Kurdistan Region have their own representation page (source 4) and may follow a different route.",
+  "conflicts": [
+    "The embassy and ministry pages describe a charge for transporting remains for burial in Iraq; the amount is not repeated here because CSI does not publish consular fees.",
+    "The embassy's contact address and phone number differ between pages; confirm before sending anyone.",
+    "Los Angeles requires State Department legalisation of the US death certificate; the Washington pages seen do not say either way."
+  ],
+  "unknowns": [
+    "Whether the Ministry of Health approval is obtained before or after the consular step.",
+    "Embalming and container requirements: none found.",
+    "Whether commercial air service and a receiving funeral director are available for the intended Iraqi destination; needs operations and, given the security situation, legal-risk review before any quote.",
+    "Whether the one-year limit on transfer after burial that one extract mentioned is a rule; not confirmed.",
+    "Cremated remains.",
+    "Source text was read through search-result extracts; the page itself could not be opened from this environment, so wording should be re-checked against the live page."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Iraqi Death Certificate - Embassy of the Republic of Iraq, Washington",
+      "url": "https://mail.iraqiembassy.us/node/9031",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 2,
+      "title": "Approving Corpse Entry To Iraq - Iraqi Ministry of Foreign Affairs",
+      "url": "https://mofa.gov.iq/?p=508",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 3,
+      "title": "Requirements for the issuance of death certificates - Iraqi Consulate General, Los Angeles",
+      "url": "https://mofa.gov.iq/losangeles/?p=2387",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 4,
+      "title": "Transferring janazah (deceased) to Kurdistan - Kurdistan Regional Government, US representation",
+      "url": "https://us.gov.krd/en/services/transferring-janazah-deceased-to-kurdistan",
+      "kind": "government",
+      "dated": "unknown"
+    }
+  ]
+}

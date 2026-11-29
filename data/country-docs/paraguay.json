@@ -1,0 +1,50 @@
+{
+  "slug": "paraguay",
+  "country": "Paraguay",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "low",
+  "summary": "No document list for sending a loved one to Paraguay could be sourced. Paraguay's consulates in the US publish repatriation programmes aimed mainly at living citizens, with state support for some transfers of remains.",
+  "checklist": [],
+  "consulate_note": "Paraguay has consulates general in New York and Los Angeles, and both pages cover a repatriation programme with an application form and conditions on Paraguayan nationality and residence. Per the Los Angeles page it includes support for repatriating remains. The manual says a relative can open a repatriation file with the state's repatriation secretariat (SEDERREC) through the consulate. None of these pages gives a document list for a funeral director.",
+  "conflicts": [
+    "The US Embassy page (source 4) lists what Paraguay needs for remains leaving Paraguay for the US. It is the reverse direction and is not used here."
+  ],
+  "unknowns": [
+    "Which Paraguayan authority issues documents for a transfer of remains from the US.",
+    "Whether a consular visa, apostille, translation or Paraguayan health ministry permit is needed.",
+    "Embalming and container requirements.",
+    "Whether the state repatriation support affects what a funeral home must supply.",
+    "Cremated remains."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Repatriaciones - Consulado General de Paraguay en Nueva York",
+      "url": "https://www2.mre.gov.py/ny/index.php/tramites-y-servicios/repatriaciones",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 2,
+      "title": "Repatriaciones - Consulado General de Paraguay en Los Angeles",
+      "url": "https://www2.mre.gov.py/la/index.php/tramites-y-servicios/repatriaciones",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 3,
+      "title": "Manual Consular, Ministerio de Relaciones Exteriores (April 2025)",
+      "url": "https://www.mre.gov.py/wp-content/uploads/normativa-institucional/9_MANUALCONSULAR_Ultima_Version_abril_2025.pdf",
+      "kind": "official",
+      "dated": "2025"
+    },
+    {
+      "n": 4,
+      "title": "Death of a U.S. Citizen - U.S. Embassy in Paraguay",
+      "url": "https://py.usembassy.gov/death-of-a-u-s-citizen/",
+      "kind": "reverse_direction",
+      "dated": "unknown"
+    }
+  ]
+}

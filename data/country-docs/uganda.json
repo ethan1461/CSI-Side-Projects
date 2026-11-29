@@ -1,0 +1,111 @@
+{
+  "slug": "uganda",
+  "country": "Uganda",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "medium",
+  "summary": "The Uganda Embassy in Washington certifies the original passport of the deceased, the death certificate and, where applicable, a cremation certificate; Ugandan aviation health guidance also asks for an embalming certificate and a medical report, with clearance from the Ministries of Health and Foreign Affairs. The Ugandan sources are thin and partly written during the pandemic, so confirm the current list with the embassy.",
+  "checklist": [
+    {
+      "item": "Original passport of the deceased",
+      "detail": "Sent to the embassy for certification with the other originals.",
+      "who_provides": "family / next of kin",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Death certificate (original)",
+      "detail": "Original certificate, sent to the embassy for authentication.",
+      "who_provides": "issuing US state",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Certificate of cremation (where applicable)",
+      "detail": "Listed by the embassy for the certification of documents.",
+      "who_provides": "US funeral home",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Embassy certification of the documents",
+      "detail": "The embassy asks for the originals by express mail with a prepaid return envelope. The embassy page states certification is free of charge.",
+      "who_provides": "destination consulate",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Embalming certificate",
+      "detail": "Listed in a Ugandan aviation authority notice on air transport of human remains into Uganda.",
+      "who_provides": "US embalmer",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "item": "Medical certificate of cause of death, and post-mortem or comprehensive medical report",
+      "detail": "Listed in the same notice.",
+      "who_provides": "US funeral home",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "item": "Clearance from the Ministries of Health and Foreign Affairs",
+      "detail": "The notice says clearance must be obtained to bring remains into the country. How a US shipper obtains it was not stated.",
+      "who_provides": "unknown",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "container": {
+    "detail": "Ugandan port health guidance describes the deceased wrapped in a waterproof bag, placed in a zinc-lined coffin and then an outer metal or wooden box. Port health verifies the documents and decontaminates the casket on arrival.",
+    "sources": [
+      2
+    ]
+  },
+  "legalisation": {
+    "detail": "Certification of the original documents by the Uganda Embassy in Washington. No apostille requirement was found in the sources.",
+    "sources": [
+      1
+    ]
+  },
+  "cremated_remains": {
+    "detail": "The embassy lists a certificate of cremation among the originals to be certified where applicable.",
+    "sources": [
+      1
+    ]
+  },
+  "consulate_note": "The Uganda Embassy in Washington publishes the certification procedure; the Ugandan mission in New York also has a page on certification for transporting the deceased, which was not read. Whether the two posts ask for the same documents is unconfirmed.",
+  "conflicts": [
+    "Source 1 lists only the passport, death certificate and cremation certificate; source 2 also asks for an embalming certificate, a medical certificate of cause of death and a medical report. The sources were written for different purposes (embassy certification versus airport entry), and source 2 dates from the pandemic period."
+  ],
+  "unknowns": [
+    "Whether the pandemic-era entry notice (source 2) is still in force.",
+    "Whether the embassy page's passport requirement applies to a non-citizen who died in the United States.",
+    "Whether a translation is needed; English is not confirmed from a source here.",
+    "How the Ministry of Health and Foreign Affairs clearance is requested and by whom.",
+    "Whether the New York mission asks for anything different from Washington."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Official Documents - Embassy of the Republic of Uganda, Washington DC",
+      "url": "https://washington.mofa.go.ug/node/48",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 2,
+      "title": "Frequently asked questions and procedures at Entebbe International Airport - Uganda Civil Aviation Authority",
+      "url": "https://caa.go.ug/frequently-asked-questions-and-procedures-in-relation-to-covid-19-requirements-at-entebbe-international-airport-as-per-april-27-2022/",
+      "kind": "official",
+      "dated": "2022"
+    }
+  ]
+}

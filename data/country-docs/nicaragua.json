@@ -1,0 +1,64 @@
+{
+  "slug": "nicaragua",
+  "country": "Nicaragua",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "low",
+  "summary": "We could not find a current Nicaraguan government checklist for sending a loved one from the United States to Nicaragua. The only official text found is a 1968 regional rule, and Nicaragua has closed most of its US consulates, so confirm the whole file with the Nicaraguan Embassy in Washington or the Miami consulate before the family commits.",
+  "checklist": [
+    {
+      "item": "Official certificate of the cause of death",
+      "detail": "The 1968 regional rule on international transport of the deceased, approved by Nicaragua, asks for an official certificate of cause of death issued by the local death registry. Whether Nicaragua still applies this text today is not confirmed.",
+      "who_provides": "issuing US state",
+      "sources": [1]
+    },
+    {
+      "item": "Transit permit naming the deceased",
+      "detail": "The same 1968 rule describes a transit permit issued by the authority of the place of death, stating the name, surname and age of the deceased. Who issues the equivalent document for a shipment leaving the US, and whether Nicaragua requires it now, is not confirmed.",
+      "who_provides": "unknown",
+      "sources": [1]
+    },
+    {
+      "item": "Contact with the Nicaraguan Embassy in Washington or the Miami consulate before the file is assembled",
+      "detail": "Reporting indicates Nicaragua closed most of its consulates in the United States, so cases run through the embassy in Washington and the consulate in Miami.",
+      "who_provides": "US funeral home",
+      "sources": [2]
+    }
+  ],
+  "embalming": {
+    "required": true,
+    "detail": "The 1968 regional rule calls for proper embalming, with the deceased placed in a sealed receptacle before going into the casket. This is an old text and is not confirmed as current Nicaraguan practice.",
+    "sources": [1]
+  },
+  "container": {
+    "detail": "The 1968 rule describes a sealed receptacle inside the casket, and a plate on the casket giving name, age, sex and final destination. Confirm the current specification with the embassy or consulate.",
+    "sources": [1]
+  },
+  "consulate_note": "Per press reporting, Nicaragua has closed most of its consulates in the US and Mexico, leaving the embassy in Washington and the consulate in Miami. We found no published state-by-state jurisdiction list, so ask which post handles the state of death.",
+  "conflicts": [
+    "The only official text found (1968) is far older than the reporting that describes today's process; no source confirms the 1968 document list is still enforced."
+  ],
+  "unknowns": [
+    "The current Nicaraguan list of documents for a shipment leaving the United States.",
+    "Whether Nicaragua requires legalisation or an apostille of the US death certificate, and whether a Spanish translation is required.",
+    "Whether the Nicaraguan Ministry of Health issues a separate entry authorisation.",
+    "Requirements for cremated remains.",
+    "Which Nicaraguan post covers which US state."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Apruebase Resolucion XXIX sobre Transporte Internacional de Cadaveres (1968) - Nicaragua decree text",
+      "url": "https://nicaragua.justia.com/nacionales/decretos-ejecutivos/apruebase-resolucion-xxix-sobre-transporte-internacional-de-cadaveres-may-7-1968/gdoc",
+      "kind": "government",
+      "dated": "1968"
+    },
+    {
+      "n": 2,
+      "title": "Morir en EEUU: una odisea para los nicaraguenses que quieren repatriar a familiares - Voz de America",
+      "url": "https://www.vozdeamerica.com/a/morir-en-eeuu-una-odisea-para-los-nicaraguenses-que-quieren-repatriar-a-familiares/7757658.html",
+      "kind": "secondary",
+      "dated": "unknown"
+    }
+  ]
+}

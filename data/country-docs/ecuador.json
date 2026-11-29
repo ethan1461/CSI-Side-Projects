@@ -1,0 +1,112 @@
+{
+  "slug": "ecuador",
+  "country": "Ecuador",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "high",
+  "summary": "Ecuador's Ministry of Public Health issues a sanitary authorisation for remains entering the country, based on an apostilled or legalised death certificate with a Spanish translation, an apostilled embalming or cremation certificate, and the transfer permit from the US authority. The applicant must be a relative within the degrees the Ministry sets.",
+  "checklist": [
+    {
+      "item": "Sanitary authorisation form for entry into Ecuador (Ministry of Public Health)",
+      "detail": "The Ministry issues the form for the entry of remains and human ashes. The applicant is a relative within the fourth degree of blood or second degree of marriage, or someone who certifies that there are no relatives.",
+      "who_provides": "family / next of kin",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Death certificate, apostilled or legalised, in the original language with a Spanish translation",
+      "detail": "From the country where the death occurred.",
+      "who_provides": "issuing US state",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Embalming certificate or cremation certificate, apostilled or legalised",
+      "detail": "Listed as a requirement alongside the death certificate.",
+      "who_provides": "US embalmer",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Transfer permit from the competent US authority",
+      "detail": "Must show the deceased's name, surname and age, the place of death and the cause of death.",
+      "who_provides": "issuing US state",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Certified autopsy protocol, apostilled or legalised, if the death was violent",
+      "detail": "A certified copy of the medico-legal autopsy report.",
+      "who_provides": "issuing US state",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "embalming": {
+    "required": true,
+    "detail": "An apostilled embalming certificate or cremation certificate is part of the file.",
+    "sources": [
+      1
+    ]
+  },
+  "translation": {
+    "required": true,
+    "language": "Spanish",
+    "detail": "The death certificate is presented in the original language with a Spanish translation. The page does not say who must certify the translation.",
+    "sources": [
+      1
+    ]
+  },
+  "legalisation": {
+    "method": "apostille or legalisation",
+    "detail": "The death certificate, the embalming or cremation certificate and any autopsy protocol must be apostilled or legalised.",
+    "sources": [
+      1
+    ]
+  },
+  "cremated_remains": {
+    "detail": "The same Ministry form covers human ashes. The cremation certificate is apostilled or legalised and accompanies the death certificate.",
+    "sources": [
+      1
+    ]
+  },
+  "consulate_note": "The Ministry of Public Health form is the entry authorisation, and the Foreign Ministry's repatriation procedure (source 2) is a support service for Ecuadorian families that need state help. A consular death registration may also be needed; see unknowns. Which Ecuadorian consulate covers which US states was not mapped.",
+  "conflicts": [
+    "The Foreign Ministry's repatriation procedure asks only for the applicant's identity and a document certifying the death, because it assesses family support; the Ministry of Public Health's list is the entry authorisation for the remains. They answer different questions and should not be read as alternatives."
+  ],
+  "unknowns": [
+    "Whether Ecuador's consulates in the US require a consular death registration before shipment; the Foreign Ministry has a page on registering a death for transfer of ashes or remains that was not read.",
+    "Container and sealing standard; Ecuador's regulation for handling the deceased and funeral services (2022) exists but its casket specification was not read.",
+    "Who certifies the Spanish translation.",
+    "Whether the form is filed by the family directly or may be filed by a funeral home on its behalf.",
+    "Page text for this record was read through web-search excerpts; direct page reads were blocked in the research session, so check every requirement against the live page before it is published."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Emisión del formulario con la autorización sanitaria para el ingreso a territorio ecuatoriano de cadáveres, mortinatos, piezas anatómicas, osamentas y cenizas humanas - Ministerio de Salud Pública, gob.ec",
+      "url": "https://www.gob.ec/msp/tramites/emision-formulario-autorizacion-sanitaria-ingreso-territorio-ecuatoriano-cadaveres-mortinatos-piezas-anatomicas-osamentas-cenizas-humanas",
+      "kind": "official",
+      "dated": "2026"
+    },
+    {
+      "n": 2,
+      "title": "Gestión de protección a ecuatorianos en el exterior: repatriación de cadáveres y traslado de restos mortales (MREMH-023) - gob.ec",
+      "url": "https://www.gob.ec/mremh/tramites/gestion-proteccion-ecuatorianos-exterior-repatriacion-cadaveres-traslado-restos-mortales",
+      "kind": "official",
+      "dated": "2026"
+    },
+    {
+      "n": 3,
+      "title": "Registro de defunción para el traslado de cenizas o cadáver al Ecuador - Cancillería del Ecuador",
+      "url": "https://www.cancilleria.gob.ec/caracas/2021/11/16/registro-de-defuncion-para-el-traslado-de-cenizas-o-cadaver-al-ecuador/",
+      "kind": "official",
+      "dated": "2021"
+    }
+  ]
+}

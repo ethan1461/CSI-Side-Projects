@@ -1,0 +1,44 @@
+{
+  "slug": "venezuela",
+  "country": "Venezuela",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "low",
+  "summary": "No current requirements for sending a loved one from the United States to Venezuela could be sourced, and which Venezuelan office handles consular work for US cases was not established.",
+  "checklist": [],
+  "consulate_note": "The Venezuelan Foreign Ministry announced in 2019 an arrangement for civil and consular procedures for Venezuelans in the United States, including repatriation of remains, after diplomatic relations broke. Whether that arrangement is current, and which office staffs it, was not established. A Venezuelan consulate in Colombia publishes a process for Venezuelans who die abroad, but that is a different country's post.",
+  "conflicts": [
+    "The US Embassy Caracas page (source 1) covers a US citizen dying in Venezuela and is not used for our direction."
+  ],
+  "unknowns": [
+    "Which Venezuelan office, if any, currently handles consular work in the US.",
+    "Document list, apostille and translation requirements.",
+    "Embalming and container requirements.",
+    "Whether commercial air service and a receiving funeral director are available; operations to confirm.",
+    "Whether sanctions or restrictions on US-Venezuela dealings affect a shipment or its payment; needs legal-risk review.",
+    "Cremated remains."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Death of a U.S. Citizen - U.S. Embassy in Caracas",
+      "url": "https://ve.usembassy.gov/death-of-a-u-s-citizen/",
+      "kind": "reverse_direction",
+      "dated": "unknown"
+    },
+    {
+      "n": 2,
+      "title": "Venezuela facilita gestion de tramites civiles y consulares a venezolanos en EEUU - MPPRE",
+      "url": "https://mppre.gob.ve/comunicado/venezuela-facilitara-gestion-eeuu-venezolanos/",
+      "kind": "official",
+      "dated": "2019"
+    },
+    {
+      "n": 3,
+      "title": "Ciudadanos(as) venezolanos(as) fallecidos en el extranjero - Consulado de Venezuela en Riohacha",
+      "url": "https://riohacha.consulado.gob.ve/asistencias/ciudadanos-as-venezolanos-as-fallecidos-en-el-extranjero/",
+      "kind": "official",
+      "dated": "unknown"
+    }
+  ]
+}

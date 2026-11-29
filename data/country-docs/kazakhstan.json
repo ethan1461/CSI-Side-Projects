@@ -1,0 +1,36 @@
+{
+  "slug": "kazakhstan",
+  "country": "Kazakhstan",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "low",
+  "summary": "We found no published requirements from Kazakhstan for sending a loved one from the United States. Confirm with the consular section of the Embassy of Kazakhstan in Washington.",
+  "checklist": [],
+  "consulate_note": "The Embassy of Kazakhstan in Washington has a consular section that handles document intake. Whether a Kazakh consulate elsewhere in the United States covers any states was not found.",
+  "conflicts": [
+    "Search results for Kazakhstan returned the UK guidance on moving someone out of Kazakhstan (reverse direction). It lists embalming as mandatory in that direction; we have not used it as a requirement for ours."
+  ],
+  "unknowns": [
+    "Whether the Kazakh embassy issues a permit or certificate for entry of the deceased, and what it requires.",
+    "Embalming, container, translation (Kazakh or Russian) and apostille requirements, and how Kazakhstan's apostille status applies.",
+    "Kazakh health or sanitary authority entry requirements.",
+    "Airline routing and acceptance for Kazakhstan.",
+    "Russian-language searches on the embassy's gov.kz pages were planned but could not be run because the search budget was used up."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Embassy of the Republic of Kazakhstan in the United States of America",
+      "url": "https://www.gov.kz/memleket/entities/mfa-washington",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 2,
+      "title": "When someone dies in Kazakhstan - UK government",
+      "url": "https://www.gov.uk/guidance/when-someone-dies-in-kazakhstan",
+      "kind": "reverse_direction",
+      "dated": "unknown"
+    }
+  ]
+}

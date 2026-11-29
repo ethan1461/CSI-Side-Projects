@@ -1,0 +1,26 @@
+{
+  "slug": "armenia",
+  "country": "Armenia",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "low",
+  "summary": "We found no published requirements from Armenia for sending a loved one from the United States. Confirm with the Embassy of Armenia in Washington.",
+  "checklist": [],
+  "consulate_note": "The Embassy of Armenia in Washington has an official site (usa.mfa.am). We did not find whether it or a consulate such as Los Angeles handles remains, or how states are divided.",
+  "conflicts": [],
+  "unknowns": [
+    "What the embassy or consulate issues for entry of the deceased and what it requires. Only commercial guides for other origin countries (Russia, Canada) appeared in search; they are not relied on and are not cited.",
+    "Embalming, container, translation (Armenian) and apostille requirements; Armenia is understood to be in the Hague Apostille system but this was not checked.",
+    "Airline routing and acceptance for Yerevan.",
+    "The embassy site's news pages were returned in search but did not show a repatriation page."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Embassy of Armenia in the USA",
+      "url": "https://usa.mfa.am/en/news/",
+      "kind": "official",
+      "dated": "unknown"
+    }
+  ]
+}

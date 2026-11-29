@@ -1,0 +1,34 @@
+{
+  "slug": "belize",
+  "country": "Belize",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "low",
+  "summary": "We found no published Belizean requirements for receiving a deceased person from the United States. The only Belize-specific sourcing is secondary and covers cremated remains, which a local page says are handled by the Ministry of Health.",
+  "checklist": [],
+  "cremated_remains": {
+    "detail": "A community help page says imported human ashes are handled by Belize's Ministry of Health rather than the Belize Agricultural Health Authority or Customs. It does not list documents.",
+    "sources": [
+      1
+    ]
+  },
+  "consulate_note": "No Belizean embassy or consular guidance was found. The Embassy of Belize in Washington is the first call.",
+  "conflicts": [
+    "The UK bereavement pack for Belize (not used as a source) describes deaths in Belize and a local funeral director arranging local documents; it does not describe inbound shipments."
+  ],
+  "unknowns": [
+    "Which permit, if any, the Belize Ministry of Health issues for an inbound shipment.",
+    "Whether embalming, a sealed liner or a death certificate is required, and whether Spanish or any translation is needed.",
+    "Whether the Embassy of Belize in Washington or a consulate has a role.",
+    "Which carrier and routing is used; Belize City is the likely arrival point but this was not sourced."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Requirements for International Transfer of Human Ashes - Ambergris Caye help pages",
+      "url": "https://ambergriscaye.com/help/article/requirements-for-international-transfer-of-human-ashes-470.html",
+      "kind": "secondary",
+      "dated": "unknown"
+    }
+  ]
+}

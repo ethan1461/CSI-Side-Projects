@@ -1,0 +1,43 @@
+{
+  "slug": "democratic-republic-of-the-congo",
+  "country": "Democratic Republic of the Congo",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "low",
+  "summary": "We found no Congolese embassy page that lists what is required to bring the deceased from the United States to the DRC. The embassy in Washington handles legalisation of documents including death certificates, but no mortuary-passport procedure was found.",
+  "checklist": [],
+  "legalisation": {
+    "method": "embassy legalisation of documents, scope for remains unconfirmed",
+    "detail": "The embassy's legalisation page refers to legalisation of inheritance documents and death certificates. It does not say this is the procedure for shipping the deceased.",
+    "sources": [
+      1
+    ]
+  },
+  "consulate_note": "Only the Embassy in Washington was found; whether it alone serves the United States is not stated. The embassy accepts payment by money order only, per its pages.",
+  "conflicts": [
+    "The embassy page lists a travel document used for deportation under the heading for laissez-passer; it is a different document and is not a mortuary passport."
+  ],
+  "unknowns": [
+    "Whether a laissez-passer mortuaire or other transport permit is issued by the embassy.",
+    "Death certificate legalisation chain and French translation.",
+    "Embalming, container and health certificate requirements.",
+    "Carrier acceptance into Kinshasa or Lubumbashi.",
+    "Source text was read through search extracts; WebFetch could not open official hosts."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Legalization of Documents — Embassy of the Democratic Republic of the Congo, Washington",
+      "url": "https://www.ambadrcusa.org/consular-affairs/legalization-of-documents/",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 2,
+      "title": "Requirements: Repatriation of Human Remains — Embassy of Cameroon (different country)",
+      "url": "https://www.cameroonembassyusa.org/main23/Images/documents_folder/RequirementsRepatriationofHumanRemains.pdf",
+      "kind": "secondary",
+      "dated": "unknown"
+    }
+  ]
+}

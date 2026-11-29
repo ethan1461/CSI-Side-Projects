@@ -1,0 +1,112 @@
+{
+  "slug": "saint-kitts-and-nevis",
+  "country": "Saint Kitts and Nevis",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "medium",
+  "summary": "The St Kitts and Nevis High Commission in London lists the documents it needs to bring the deceased home. We did not find the Washington embassy's own list, so treat the London list as indicative.",
+  "checklist": [
+    {
+      "item": "Original death certificate",
+      "detail": "Listed by the London High Commission.",
+      "who_provides": "issuing US state",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Embalming certificate",
+      "detail": "Listed by the London High Commission.",
+      "who_provides": "US embalmer",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Burial transit permit",
+      "detail": "Listed by the London High Commission.",
+      "who_provides": "issuing US state",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Shipping details with arrival date and time and the airline",
+      "detail": "The High Commission asks for the flight details.",
+      "who_provides": "CSI",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Government-issued photo ID of the deceased",
+      "detail": "Listed by the London High Commission.",
+      "who_provides": "family / next of kin",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Free-from-infection certificate",
+      "detail": "Listed by the London High Commission.",
+      "who_provides": "US funeral home",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Coffin sealing certificate",
+      "detail": "Listed by the London High Commission.",
+      "who_provides": "US funeral home",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "embalming": {
+    "required": true,
+    "detail": "An embalming certificate is on the London list.",
+    "sources": [
+      1
+    ]
+  },
+  "container": {
+    "detail": "A coffin sealing certificate is required.",
+    "sources": [
+      1
+    ]
+  },
+  "cremated_remains": {
+    "detail": "The Ottawa mission has a document on cremated remains, with certified copies sent to the Toronto consulate before departure and originals carried by the escort. Not a US requirement.",
+    "sources": [
+      2
+    ]
+  },
+  "consulate_note": "Requirements were found for the London and Ottawa/Toronto posts only. Whether the Washington embassy or the Miami and New York consulates ask for the same set was not found.",
+  "conflicts": [
+    "The London list is a different mission from the Washington embassy; the Ottawa document describes a consulate in Toronto with its own advance-notice rule. Posts may differ."
+  ],
+  "unknowns": [
+    "The Washington embassy's own list and any advance-notice rule.",
+    "Whether a St Kitts Ministry of Health permit is needed.",
+    "Whether the death certificate needs an apostille.",
+    "Cremated remains requirements for US shipments.",
+    "Source text was read through search extracts; WebFetch could not open official hosts."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Repatriation — St Kitts and Nevis High Commission, UK",
+      "url": "https://stkittsnevishcuk.gov.kn/repatriation",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 2,
+      "title": "Cremated Human Remains — St Kitts and Nevis High Commission, Ottawa",
+      "url": "https://sknhcottawa.gov.kn/wp-content/uploads/2018/07/Cremated-Human-Remains.pdf",
+      "kind": "official",
+      "dated": "2018"
+    }
+  ]
+}

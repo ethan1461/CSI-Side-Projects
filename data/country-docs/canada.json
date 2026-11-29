@@ -1,0 +1,77 @@
+{
+  "slug": "canada",
+  "country": "Canada",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "medium",
+  "summary": "Canada does not use a consular process. The Canada Border Services Agency memorandum on human remains asks for a death certificate, in English or French or with a translation, and a leak-proof container; cremated remains do not need a death certificate.",
+  "checklist": [
+    {
+      "item": "Death certificate",
+      "detail": "Remains entering Canada must be accompanied by a death certificate. If it is not in English or French, a translation into one of those languages is required, supplied by the importer or exporter.",
+      "who_provides": "issuing US state",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Alternative proof of identity where no certificate exists",
+      "detail": "A letter from a coroner can serve as other evidence. Where there is no certificate at all, the border officer contacts a quarantine officer, which can hold up the shipment.",
+      "who_provides": "US funeral home",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Any further documents the Canadian receiving party or carrier asks for",
+      "detail": "The CBSA memorandum notes that, depending on the country of origin, other documents may be requested, such as an embalming certificate or a non-infectious-disease certificate. A specific Canadian import permit for human remains was not found.",
+      "who_provides": "unknown",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "container": {
+    "detail": "As a minimum, human remains must travel in a leak-proof container.",
+    "sources": [
+      1
+    ]
+  },
+  "translation": {
+    "required": false,
+    "language": "English or French",
+    "detail": "Required only if the death certificate is in a language other than English or French, supplied by the importer or exporter. A US certificate in English needs none.",
+    "sources": [
+      1
+    ]
+  },
+  "legalisation": {
+    "method": "none identified",
+    "detail": "The CBSA memorandum does not ask for an apostille or consular legalisation.",
+    "sources": [
+      1
+    ]
+  },
+  "cremated_remains": {
+    "detail": "Cremated remains pose no quarantine risk and do not need a death certificate.",
+    "sources": [
+      1
+    ]
+  },
+  "consulate_note": "No Canadian consular step applies to a shipment entering Canada. Entry is handled at the Canadian border through CBSA and the Public Health Agency of Canada's quarantine officers.",
+  "conflicts": [],
+  "unknowns": [
+    "Whether a Canadian province or the receiving funeral home asks for a burial permit before the remains arrive.",
+    "Whether airlines flying into Canada add their own embalming requirement.",
+    "The memorandum's last revision date; the version found is in the 2023 federal publications collection."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Memorandum D19-9-3: Importation and exportation of human remains and other human tissues - Canada Border Services Agency",
+      "url": "https://cbsa-asfc.gc.ca/publications/dm-md/d19/d19-9-3-eng.html",
+      "kind": "official",
+      "dated": "2023"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "slug": "barbados",
+  "country": "Barbados",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "low",
+  "summary": "We found no published checklist for sending a loved one from the United States to Barbados. The documented Barbadian health process describes remains leaving Barbados, so the arrival requirements need to be confirmed with the Barbados Embassy in Washington or the Barbados Ministry of Health.",
+  "checklist": [],
+  "consulate_note": "Barbados has an embassy in Washington, and we found no consulate pages on this topic. Jurisdiction by state was not found.",
+  "conflicts": [
+    "UK government guidance (source 1) describes a Ministry of Health inspector examining the deceased for communicable disease and checking the embalming paperwork before issuing a transit permit and a letter that there was no communicable disease. That is the process for a death in Barbados and is the reverse direction; it is not recorded as a requirement for entry.",
+    "A Trinidad and Tobago handbook (source 2) lists US documents for US-origin remains going to Trinidad. It is a different country and is used only as a pointer to the kind of US documents a Caribbean destination may ask for."
+  ],
+  "unknowns": [
+    "Every document Barbados requires on arrival, who issues it and whether the Ministry of Health issues an import permit.",
+    "Embalming, container, translation and apostille requirements. We did not confirm whether Barbados is party to the Hague Apostille Convention.",
+    "Cremated remains requirements.",
+    "Airline conditions. Source text was read through search-result extracts; the page itself could not be opened from this environment, so wording should be re-checked against the live page."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Barbados: bereavement pack - UK government",
+      "url": "https://www.gov.uk/government/publications/barbados-bereavement-pack/barbados-bereavement-pack",
+      "kind": "reverse_direction",
+      "dated": "unknown"
+    },
+    {
+      "n": 2,
+      "title": "Handbook on the Repatriation of Human Remains 2025 - Ministry of Foreign and CARICOM Affairs, Trinidad and Tobago",
+      "url": "https://foreign.gov.tt/documents/1823/Handbook_on_the_Repatriation_of_Human_Remains_2025.pdf",
+      "kind": "reverse_direction",
+      "dated": "2025"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "slug": "honduras",
+  "country": "Honduras",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "medium",
+  "summary": "Honduras's consulate in the US asks for an apostilled death certificate, a transit permit from the health authority of the state where the death occurred, and an embalming or cremation certificate. The consulate with jurisdiction over the place of death handles the file, and any state assistance has to be requested before the family signs with a funeral home.",
+  "checklist": [
+    {
+      "item": "Death certificate, apostilled",
+      "detail": "The consulate's repatriation page lists the apostilled death certificate first.",
+      "who_provides": "issuing US state",
+      "sources": [
+        1,
+        5
+      ]
+    },
+    {
+      "item": "Transit permit for the deceased or the ashes",
+      "detail": "The consulate says it is issued by the health authority of the state where the death occurred. One apostille service says the destination consulate issues it instead; see conflicts.",
+      "who_provides": "issuing US state",
+      "sources": [
+        1,
+        5
+      ]
+    },
+    {
+      "item": "Embalming certificate or cremation certificate",
+      "detail": "Prepared by licensed professionals, and per the consulate page it should state there was no contagious disease.",
+      "who_provides": "US embalmer",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Itemised funeral home quotation in Spanish, with the deceased's full name and the cost of each service",
+      "detail": "Only for the family applying for state repatriation assistance. The applicant must be a first or second degree blood relative and apply in person; assistance is not available once the family has signed with a funeral home.",
+      "who_provides": "US funeral home",
+      "sources": [
+        3,
+        2
+      ]
+    }
+  ],
+  "embalming": {
+    "required": true,
+    "detail": "The consulate's list requires an embalming certificate or a cremation certificate, so the person is embalmed or cremated before shipment.",
+    "sources": [
+      1
+    ]
+  },
+  "legalisation": {
+    "method": "apostille",
+    "detail": "The consulate lists the death certificate as apostilled. The sources reviewed do not mention separate consular legalisation.",
+    "sources": [
+      1
+    ]
+  },
+  "cremated_remains": {
+    "detail": "For ashes the consulate lists the apostilled death certificate, a transit permit for the ashes issued by the state health authority and a cremation certificate.",
+    "sources": [
+      1
+    ]
+  },
+  "consulate_note": "Which Honduran consulate handles a case depends on the place of death. No jurisdiction-by-state list or post-by-post checklist was found; confirm the current list with the consulate covering the place of death.",
+  "conflicts": [
+    "The consulate says the transit permit is issued by the state health authority; an apostille-service page (source 5) says the Honduran consulate issues it free as an extra step rather than an apostille. We treat the consulate's own page as the better source.",
+    "The US embassy in Honduras (source 4, reverse direction) describes a Honduran Ministry of Health export permit given to the funeral home. That is for remains leaving Honduras and is not on the consulate's list for shipments from the US.",
+    "Dated press guides in 2022 to 2026 list a 'certificate of expenses' (certificado de gastos) as well as the death and embalming certificates (source 2); the consulate's page does not."
+  ],
+  "unknowns": [
+    "Whether a Spanish translation of the US documents is required.",
+    "Container and sealing standard for the casket, and the Honduran health or customs conditions on arrival.",
+    "Whether the consulate adds a consular visa or fee-bearing step beyond the apostille.",
+    "Jurisdiction of each Honduran consulate by US state.",
+    "Page text for this record was read through web-search excerpts; direct page reads were blocked in the research session, so check every requirement against the live page before it is published."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "¿Cómo puedo hacer la repatriación de restos funerarios? - Consulado de Honduras en Estados Unidos",
+      "url": "https://www.consuladohondurasusa.com/repatriacion-restos-funerarios/",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 2,
+      "title": "Pasos y requisitos para repatriar hondureños del extranjero - El Heraldo",
+      "url": "https://www.elheraldo.hn/hondurenosenelmundo/pasos-requisitos-repatriacion-hondurenos-extranjero-eeuu-espana-KM8385840",
+      "kind": "secondary",
+      "dated": "unknown"
+    },
+    {
+      "n": 3,
+      "title": "Cuáles son los pasos y requisitos para repatriar cuerpos de hondureños fallecidos en el extranjero - TuNota",
+      "url": "https://www.tunota.com/cuales-son-los-pasos-y-requisitos-para-repatriar-cuerpos-de-hondurenos-fallecidos-en-el-extranjero",
+      "kind": "secondary",
+      "dated": "unknown"
+    },
+    {
+      "n": 4,
+      "title": "Fallecimiento de un ciudadano de Estados Unidos - U.S. Embassy in Honduras",
+      "url": "https://hn.usembassy.gov/death-of-a-u-s-citizen/",
+      "kind": "reverse_direction",
+      "dated": "unknown"
+    },
+    {
+      "n": 5,
+      "title": "Traslado Internacional de Cadáveres, documentos - Miami Apostilla",
+      "url": "https://miamiapostilla.com/traslado-internacional-de-cadaveres-documentos/",
+      "kind": "secondary",
+      "dated": "unknown"
+    }
+  ]
+}

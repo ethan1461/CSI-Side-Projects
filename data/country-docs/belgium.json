@@ -1,0 +1,35 @@
+{
+  "slug": "belgium",
+  "country": "Belgium",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "low",
+  "summary": "We found no Belgian requirement written for a shipment from the United States. The Belgian pages we found describe sending the deceased out of Belgium, which is a different regime.",
+  "checklist": [],
+  "consulate_note": "Belgian representation in the United States is the Embassy in Washington and consulates; which post covers which states, and what any of them asks for, was not found.",
+  "conflicts": [
+    "The Brussels regional pages on coffining and transport and the Belgian federal health page describe leaving Belgium, including the Strasbourg Agreement. The United States is not a party to that agreement and no US authority issues the laissez-passer mortuaire, so they are not used here and no Strasbourg checklist is applied to a US shipment."
+  ],
+  "unknowns": [
+    "What a Belgian consulate or the Belgian authorities require for entry of the deceased from a country that is not party to the Strasbourg Agreement. Not found. Any answer here would be reasoning by analogy and is not recorded.",
+    "Embalming, container, translation (Dutch, French or German) and apostille requirements for a US origin.",
+    "Whether a local Belgian burial permit from the commune is needed and who obtains it.",
+    "Airline routing and acceptance for Brussels."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Coffining and transport abroad - be.brussels",
+      "url": "https://be.brussels/en/identity-nationality/death-and-funerals/coffining-and-transport-abroad",
+      "kind": "reverse_direction",
+      "dated": "unknown"
+    },
+    {
+      "n": 2,
+      "title": "Belgian federal public health - transport of the deceased abroad",
+      "url": "https://www.health.belgium.be/nl/node/40822",
+      "kind": "reverse_direction",
+      "dated": "unknown"
+    }
+  ]
+}

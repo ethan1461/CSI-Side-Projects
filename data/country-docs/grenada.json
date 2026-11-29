@@ -1,0 +1,53 @@
+{
+  "slug": "grenada",
+  "country": "Grenada",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "medium",
+  "summary": "A Grenada embassy document titled Importation to Grenada of Human Remains lists a cause-of-death certificate and a transit permit as accompanying the shipment. We could not read the full document, so the list is partial.",
+  "checklist": [
+    {
+      "item": "Cause-of-death certificate",
+      "detail": "The embassy document asks for an official certificate from the registrar. For a US death this is the state death certificate.",
+      "who_provides": "issuing US state",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Transit permit stating name, sex and age of the deceased",
+      "detail": "Listed in the embassy document.",
+      "who_provides": "issuing US state",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "consulate_note": "The document was hosted by Grenada's embassy in the People's Republic of China and described as the Grenadian import rule. The Grenada embassy in Washington and the consulate in New York were not found with a remains page.",
+  "conflicts": [
+    "Source 1 lists only two documents in the extract we read; the UK pack, which describes leaving Grenada, lists a registry death certificate, embalming certificate and permission to transfer. The full list may be longer."
+  ],
+  "unknowns": [
+    "Whether embalming is required on arrival; the only source found (UK guidance, reverse direction) says embalming is optional when leaving Grenada.",
+    "The full document list, including any embalming, container and health-ministry permit requirements.",
+    "Whether the US death certificate needs an apostille.",
+    "Who issues the transit permit when the deceased comes from the US.",
+    "Source 1 was seen only as a search extract; WebFetch could not open official hosts."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Importation to Grenada of Human Remains — Embassy of Grenada (PRC)",
+      "url": "https://gndembassyprc.mofa.gov.gd/wp-content/uploads/2024/08/Importation-to-Grenada-of-Human-Remains.pdf",
+      "kind": "official",
+      "dated": "2024"
+    },
+    {
+      "n": 2,
+      "title": "When someone dies in Grenada — UK FCDO",
+      "url": "https://www.gov.uk/guidance/when-someone-dies-in-grenada",
+      "kind": "reverse_direction",
+      "dated": "unknown"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "slug": "latvia",
+  "country": "Latvia",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "medium",
+  "summary": "The Embassy of Latvia in Washington publishes a page on transporting human remains to Latvia. For a coffin it asks for an apostilled embalming certificate and a declaration on infectious disease, and for ashes an apostilled cremation certificate and a sealed urn. It also asks for the name of the receiving funeral home in Latvia, and says each airline may add its own conditions.",
+  "checklist": [
+    {
+      "item": "Embalming certificate with apostille",
+      "detail": "For a coffin shipment. The apostille is from the Secretary of State of the state that issued the certificate.",
+      "who_provides": "US embalmer",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Declaration that the deceased was not known to have an infectious condition",
+      "detail": "The page also lists a certificate for removing the body from the state; the extract read did not make clear whether the two are alternatives or both required.",
+      "who_provides": "US funeral home",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Statement that the coffin contains only the remains of the deceased",
+      "detail": "Listed alongside the other coffin documents.",
+      "who_provides": "US funeral home",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Name and contact details of the receiving funeral home in Latvia",
+      "detail": "Asked for where the coffin travels by air.",
+      "who_provides": "US funeral home",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Cremation certificate with apostille",
+      "detail": "For ashes. The apostille is from the Secretary of State of the issuing state.",
+      "who_provides": "US funeral home",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "embalming": {
+    "required": true,
+    "detail": "The coffin document list starts with an embalming certificate. No separate technical standard was read.",
+    "sources": [
+      1
+    ]
+  },
+  "container": {
+    "detail": "For ashes, a durable urn that is securely fastened and sealed. No coffin specification beyond the sole-contents statement was read.",
+    "sources": [
+      1
+    ]
+  },
+  "legalisation": {
+    "method": "apostille from the Secretary of State of the issuing state",
+    "detail": "The embalming certificate or cremation certificate carries the apostille. Whether the death certificate itself needs one, and whether a Latvian translation is expected, was not stated in the extract.",
+    "sources": [
+      1
+    ]
+  },
+  "cremated_remains": {
+    "detail": "A cremation certificate with the same state apostille, and a durable, sealed urn.",
+    "sources": [
+      1
+    ]
+  },
+  "consulate_note": "The page belongs to the Embassy of Latvia in Washington. Whether Latvian honorary consulates in other US cities handle any of this, and any difference between posts, was not found.",
+  "conflicts": [
+    "The extract lists a declaration on infectious status and a certificate for removing the body from the state in a way that does not make clear whether both are required."
+  ],
+  "unknowns": [
+    "The page text was read only through a web-search extract; the host could not be opened directly from this environment, so wording must be re-checked against the live page before publication.",
+    "The page's date was not visible.",
+    "Whether a Latvian translation of any document is expected.",
+    "Whether the death certificate itself, and the burial transit permit, are asked for and in what form.",
+    "Whether a Latvian health or customs step applies on arrival.",
+    "Latvia is in the European Union, but the 1973 Strasbourg Agreement standard does not govern a shipment from the United States, which is not a party; no Strasbourg checklist has been applied, and the embassy page is the only basis for this record."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Requirements for transporting human remains to Latvia - Embassy of Latvia to the United States",
+      "url": "https://www2.mfa.gov.lv/en/usa/consular-information/requirements-for-transporting-human-remains-to-latvia",
+      "kind": "official",
+      "dated": "unknown"
+    }
+  ]
+}

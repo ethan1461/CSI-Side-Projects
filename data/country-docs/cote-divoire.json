@@ -1,0 +1,35 @@
+{
+  "slug": "cote-divoire",
+  "country": "Cote d'Ivoire",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "low",
+  "summary": "The Ivorian Embassy in Washington lists a 'Rapatriement de Corps' section on its website, but its contents could not be read, so no requirements are recorded.",
+  "checklist": [],
+  "consulate_note": "The Embassy of Cote d'Ivoire in Washington has a consular service. Its site has a body repatriation heading; no other Ivorian post in the US was identified. A 2023 report says the embassy's laissez-passer is now charged for; whether it is part of a repatriation file was not established.",
+  "conflicts": [],
+  "unknowns": [
+    "The document list under the embassy's repatriation section.",
+    "Whether a laissez-passer is required for a transfer of remains.",
+    "Apostille, translation (French) and embalming requirements.",
+    "Container requirements.",
+    "Airline routing to Abidjan.",
+    "Cremated remains."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Documents - Ambassade de Cote d'Ivoire aux Etats-Unis",
+      "url": "https://www.ambaciusa.org/document.html",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 2,
+      "title": "Ambassade ivoirienne aux Etats-Unis, le laissez-passer ne sera plus delivre gratuitement - KOACI",
+      "url": "https://www.koaci.com/article/2023/10/16/cote-divoire/societe/cote-divoire-ambassade-ivoirienne-aux-etats-unis-le-laissez-passer-ne-sera-plus-delivre-gratuitement_173019.html",
+      "kind": "secondary",
+      "dated": "2023"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "guyana",
+  "country": "Guyana",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "low",
+  "summary": "We could not find any published Guyanese requirements for receiving a loved one from the United States. The Consulate General of Guyana in New York publishes consular forms but no remains checklist that we could find, so the consulate and Guyana's Ministry of Health must be asked directly.",
+  "checklist": [],
+  "consulate_note": "The Consulate General of Guyana in New York publishes consular documents and forms; we found no remains procedure on it and no information about other Guyanese posts in the US.",
+  "conflicts": [
+    "UK government guidance and a 2008 newspaper report describe certificates needed to take remains or ashes out of Guyana. They are the opposite direction and are not used as authority.",
+    "A Guyanese parliamentary regulation (Regulation 3 of 2021) appeared in search results but its content was not visible, and nothing connects it to the import of remains."
+  ],
+  "unknowns": [
+    "Every required document, and whether the Guyanese consulate issues a permit.",
+    "Whether the Ministry of Health or Port Health authorises entry of a body.",
+    "Embalming and coffin requirements for a US origin.",
+    "Whether documents need an apostille.",
+    "Whether a receiving funeral home in Guyana must be named before shipment.",
+    "The full text of the cited pages could not be opened in this research session (the fetch tool could not reach foreign government hosts); entries reflect search excerpts. Re-read each source in full before publication."
+  ],
+  "sources": [
+    {"n": 1, "title": "Documents - Consulate General of Guyana, New York", "url": "https://guyanaconsulatenewyork.org/documents/", "kind": "official", "dated": "unknown"},
+    {"n": 2, "title": "When someone dies in Guyana - UK government", "url": "https://www.gov.uk/guidance/when-someone-dies-in-guyana", "kind": "reverse_direction", "dated": "unknown"}
+  ]
+}

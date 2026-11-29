@@ -1,0 +1,123 @@
+{
+  "slug": "morocco",
+  "country": "Morocco",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "medium",
+  "summary": "The Moroccan consular section in Washington publishes a list for sending a loved one to Morocco for burial. It asks for the US death certificate, a burial-transit permit, and funeral home certificates of hermetic sealing and embalming, plus details of the burial place and port of entry.",
+  "checklist": [
+    {
+      "item": "US death certificate",
+      "detail": "Listed first among the documents for transfer of remains for burial in Morocco.",
+      "who_provides": "issuing US state",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Deceased's Moroccan national ID card (CNIE) or Moroccan passport",
+      "detail": "Listed by the consular section.",
+      "who_provides": "family / next of kin",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Certificate of hermetic sealing from the funeral home",
+      "detail": "The English page wording is garbled (it reads as a 'hermetic ... certificate'); the intended document needs confirming with the consulate.",
+      "who_provides": "US funeral home",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Burial-transit permit",
+      "detail": "Listed by the consular section.",
+      "who_provides": "issuing US state",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Affidavit of embalming and shipping certificate",
+      "detail": "Listed by the consular section.",
+      "who_provides": "US embalmer",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Medical certificate that the deceased had no contagious disease",
+      "detail": "Appears in the Arabic version of the page, which adds that death was not caused by COVID-19. It is not in the English list.",
+      "who_provides": "unknown",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "item": "Family's address and phone number in Morocco, the cemetery and city of burial, and the Moroccan port of entry",
+      "detail": "Details the consular section asks to be supplied with the request.",
+      "who_provides": "family / next of kin",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Proof that the cost of repatriation is covered",
+      "detail": "Through insurance or a commitment from the family.",
+      "who_provides": "family / next of kin",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "embalming": {
+    "required": true,
+    "detail": "The consular list asks for an affidavit of embalming and shipping certificate.",
+    "sources": [
+      1
+    ]
+  },
+  "container": {
+    "detail": "The list asks for a funeral home certificate of hermetic sealing; the exact wording on the English page is garbled.",
+    "sources": [
+      1
+    ]
+  },
+  "consulate_note": "The Washington consular section (the Moroccan Embassy's consulate section) is the only Moroccan post in the United States we found publishing this list. Which Moroccan posts cover which US states was not established; confirm which post applies before assembling the file. The page says appointments are needed for consular services but not to collect documents such as repatriation requests.",
+  "conflicts": [
+    "The English list reads as a hermetic-sealing certificate with garbled wording; the Arabic version instead describes a medical certificate of no contagious disease. Both are recorded above; confirm which the consulate wants.",
+    "The page is a list for Moroccan citizens. Whether the same list applies to a non-Moroccan, or to a Moroccan resident with another nationality, is not stated."
+  ],
+  "unknowns": [
+    "Whether the death certificate must be apostilled or translated into Arabic or French.",
+    "Whether embalming is mandatory or only the affidavit is asked for.",
+    "Other Moroccan consular posts in the US and their districts.",
+    "Moroccan health or customs requirements on arrival beyond the consular list.",
+    "Cremated remains: not covered by the page.",
+    "Source text was read through search-result extracts; the page itself could not be opened from this environment, so wording should be re-checked against the live page."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Services for Moroccan Citizens - Embassy of the Kingdom of Morocco in the United States",
+      "url": "https://us.diplomatie.ma/en/services-moroccan-citizens",
+      "kind": "official",
+      "dated": "page marked about 2.5 years old in search extract"
+    },
+    {
+      "n": 2,
+      "title": "Services for Moroccan Citizens (Arabic version) - Embassy of Morocco, Washington",
+      "url": "https://us.diplomatie.ma/index.php/en/%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D9%82%D9%86%D8%B5%D9%84%D9%8A%D8%A9-%D9%84%D9%84%D9%85%D9%88%D8%A7%D8%B7%D9%86%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D8%BA%D8%A7%D8%B1%D8%A8%D8%A9",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 3,
+      "title": "Consulate Section of the Kingdom of Morocco in Washington DC",
+      "url": "https://us.diplomatie.ma/en/consulate-section-kingdom-morocco-washington-dc",
+      "kind": "official",
+      "dated": "unknown"
+    }
+  ]
+}

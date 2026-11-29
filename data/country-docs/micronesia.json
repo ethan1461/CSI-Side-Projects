@@ -1,0 +1,27 @@
+{
+  "slug": "micronesia",
+  "country": "Micronesia",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "low",
+  "summary": "We found no published requirements for sending a loved one from the United States to the Federated States of Micronesia. The Government of the FSM tells its citizens that the family bears the cost of funeral home preparation and shipment, but the document requirements need to be confirmed with the FSM Embassy in Washington.",
+  "checklist": [],
+  "consulate_note": "The Federated States of Micronesia is an independent country in a Compact of Free Association with the United States. It is not US territory and is treated as a foreign destination here. Its representation in the United States is the FSM Embassy in Washington; whether FSM consulates in other US locations handle this was not found. This file is not about Guam or the Northern Mariana Islands, which are US territory.",
+  "conflicts": [],
+  "unknowns": [
+    "What the Compact changes, if anything, for the health, customs and documentation requirements on remains entering the FSM. We found no source that says.",
+    "Which FSM office issues an entry or health authorisation (national or state Department of Health) and what it asks for.",
+    "Embalming, container, translation and apostille requirements, and whether the FSM is party to the Hague Apostille Convention.",
+    "Airline and routing conditions, including which carriers accept the deceased on the Pacific routes.",
+    "The FSM government's information booklet (source 1) has a section on repatriating deceased FSM citizens; the extract we read was garbled and did not show the steps. Source text was read through search-result extracts; the page itself could not be opened from this environment, so wording should be re-checked against the live page."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Essential information for citizens of the Federated States of Micronesia in the United States - FSM Government",
+      "url": "https://www.fsmgov.org/us_info.pdf",
+      "kind": "official",
+      "dated": "unknown"
+    }
+  ]
+}

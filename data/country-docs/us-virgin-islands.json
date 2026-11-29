@@ -1,0 +1,47 @@
+{
+  "slug": "us-virgin-islands",
+  "country": "US Virgin Islands",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "low",
+  "summary": "The US Virgin Islands is United States territory, so this is a domestic shipment with no foreign entry steps. The only territory-specific document we could source is a Department of Health burial permit, which the territory's burial plot application asks for by number. Everything else needs confirming with the Virgin Islands Department of Health and the receiving funeral home.",
+  "checklist": [
+    {
+      "item": "Department of Health burial permit number",
+      "detail": "The territory's Department of Public Works burial plot application has a field for the Department of Health burial permit number, which indicates a permit is part of burial there. How it is obtained for a person arriving from the mainland was not found.",
+      "who_provides": "unknown",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "legalisation": {
+    "method": "none — domestic shipment",
+    "detail": "A US territory is not a foreign destination, so no foreign-entry documents apply.",
+    "sources": [
+      1
+    ]
+  },
+  "consulate_note": "Not applicable: this is a domestic shipment.",
+  "conflicts": [
+    "Results for the British Virgin Islands appeared alongside USVI results. The BVI is a separate jurisdiction and its requirements are not used here."
+  ],
+  "unknowns": [
+    "Whether the state of death requires a burial transit permit before the shipment leaves, and whether the Virgin Islands asks to see it; state rules vary and were not researched for this file.",
+    "Whether the Virgin Islands Department of Health issues a permit for remains arriving from the mainland, and who applies.",
+    "Whether the Virgin Islands requires embalming for air shipment, and the container specification.",
+    "Which death certificate copy accompanies the shipment.",
+    "What the receiving funeral home on St. Thomas, St. Croix or St. John needs before the shipment leaves.",
+    "Carrier documentation and any station-specific acceptance rules for the territory.",
+    "Requirements for cremated remains."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Burial Plot Application 2024 - USVI Department of Public Works",
+      "url": "https://dpw.vi.gov/wp-content/uploads/2024/02/Burial-Plot-Application-2024.pdf",
+      "kind": "government",
+      "dated": "2024"
+    }
+  ]
+}

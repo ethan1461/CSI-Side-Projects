@@ -1,0 +1,71 @@
+{
+  "slug": "greece",
+  "country": "Greece",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "medium",
+  "summary": "The Greek consular authority for the district of death issues the transport certificate, registers the death and seals the casket. The funeral home supplies a certificate that the deceased was embalmed and placed in a casket suitable for international transport, along with confirmation from the health authorities about the embalming.",
+  "checklist": [
+    {
+      "item": "Funeral home certificate of embalming and of placement in a casket suitable for international transport",
+      "detail": "Greek text: certificate from the funeral home on embalming and placing the deceased in a larnax suitable for international transport.",
+      "who_provides": "US funeral home",
+      "sources": [1, 2]
+    },
+    {
+      "item": "Confirmation from the competent health authorities that embalming was carried out",
+      "detail": "Which US health authority issues this is not stated on the pages found.",
+      "who_provides": "unknown",
+      "sources": [1]
+    },
+    {
+      "item": "Death certificate and health documents as required by US law",
+      "detail": "The Greek guidance says these are set by the law of the country where the deceased is, so the US state's own requirements apply to them.",
+      "who_provides": "issuing US state",
+      "sources": [1]
+    },
+    {
+      "item": "Transport certificate issued by the Greek consular authority for the district of death",
+      "detail": "Relatives or a funeral home representative can carry out the process. The authority also drafts the documents for transport to Greece, registers the death, and seals the casket.",
+      "who_provides": "destination consulate",
+      "sources": [1, 2]
+    }
+  ],
+  "embalming": {
+    "required": true,
+    "detail": "A certificate of embalming is on the document list.",
+    "sources": [1]
+  },
+  "container": {
+    "detail": "A casket suitable for international transport, certified by the funeral home and sealed by the consular authority.",
+    "sources": [1]
+  },
+  "cremated_remains": {
+    "detail": "A cremation certificate is required separately for ashes.",
+    "sources": [1]
+  },
+  "consulate_note": "The transport certificate comes from the Greek consular authority for the district where the death occurred, so the right post depends on the state. Greek guidance warns that requirements can differ by post and that the funeral home should confirm the full list first. We did not retrieve the state-by-state list.",
+  "conflicts": [],
+  "unknowns": [
+    "Whether the US death certificate needs an apostille and a Greek translation.",
+    "The full document list the Greek posts in the US publish; the pages found did not itemise US-specific steps beyond the above.",
+    "Which Greek post covers which US state.",
+    "Casket material and sealing specification."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Metafora Soroy, Oston kai Tefras - Greek Ministry of Foreign Affairs (USA)",
+      "url": "https://www.mfa.gr/usa/services/loipes-ypiresies/metafora-soroy-oston-kai-tefras/",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 2,
+      "title": "Metafora Soroy, Oston kai Tefras - Greek Ministry of Foreign Affairs",
+      "url": "https://www.mfa.gr/services/dioikitikes-upotheseis/metafora-soroy-oston-kai-tefras/",
+      "kind": "official",
+      "dated": "unknown"
+    }
+  ]
+}

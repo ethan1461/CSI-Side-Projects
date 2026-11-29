@@ -1,0 +1,57 @@
+{
+  "slug": "saint-lucia",
+  "country": "Saint Lucia",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "low",
+  "summary": "Saint Lucia regulates human remains through its Public Health Act: a transit permit is a required document, and remains cannot leave the port of entry without a clearance from an environmental health officer. We did not find a Ministry of Health or embassy checklist for shipments from the United States.",
+  "checklist": [
+    {
+      "item": "Transit permit",
+      "detail": "The Transportation of Human Remains Regulations list a transit permit as a required document, issued by the competent authority where the death occurred. It states the deceased's surname, other names and age.",
+      "who_provides": "issuing US state",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Clearance from an environmental health officer at the port of entry",
+      "detail": "The Public Health Act bars removal of human remains from a port of entry without this clearance.",
+      "who_provides": "unknown",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "cremated_remains": {
+    "detail": "Ashes may be imported under the Transportation of Human Remains Regulations. Imported ashes must be double packaged, labelled and placed in a scannable container.",
+    "sources": [
+      1
+    ]
+  },
+  "consulate_note": "No consular role was found; Saint Lucia's regime sits with its Ministry of Health and port health officers.",
+  "conflicts": [],
+  "unknowns": [
+    "The statute pages carry a note that the laws were not yet authenticated through a Commencement Order, so the current text should be checked.",
+    "The full list of documents the regulations require beyond the transit permit was not retrieved.",
+    "Whether embalming, a sealed liner or a death certificate is required.",
+    "Whether the Ministry of Health issues a separate permit before departure.",
+    "Whether the Saint Lucia embassy in Washington has a role."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Public Health (Transportation of Human Remains) Regulations - Revised Laws of Saint Lucia",
+      "url": "https://www.attorneygeneralchambers.com/laws-of-saint-lucia/public-health-act/public-health-(transportation-of-human-remains)-regulations-section-9-(statutory-instruments-19-1978-and-31-2020)",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 2,
+      "title": "Public Health Act section 8A - Revised Laws of Saint Lucia",
+      "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/public-health-act/section-8a",
+      "kind": "official",
+      "dated": "unknown"
+    }
+  ]
+}

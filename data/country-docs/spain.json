@@ -1,0 +1,75 @@
+{
+  "slug": "spain",
+  "country": "Spain",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "medium",
+  "summary": "Because the United States is not a party to the 1973 Strasbourg Agreement, a shipment to Spain follows Spain's separate route for non-parties: the family or funeral home applies to the Spanish consulate for authorisation of entry, the consulate issues a Documento Unico, and Sanidad Exterior authorises entry on arrival. Spanish sources disagree on the exact documents, so the consulate's current list must be confirmed.",
+  "checklist": [
+    {
+      "item": "Request to the Spanish consulate for authorisation of the entry of the deceased into Spain",
+      "detail": "Made by a relative or other interested person to the Spanish consulate in the country of origin; the funeral home makes a similar request.",
+      "who_provides": "family / next of kin",
+      "sources": [1, 2]
+    },
+    {
+      "item": "Death certificate from the local civil registry, with the cause of death",
+      "detail": "One Ministry document asks for the local certificate; another says no additional document is required. Supply it unless the consulate says otherwise.",
+      "who_provides": "issuing US state",
+      "sources": [1, 2]
+    },
+    {
+      "item": "Copy of the request for transfer authorisation made to the local health authority",
+      "detail": "Listed in one of the Ministry of Health's documents.",
+      "who_provides": "US funeral home",
+      "sources": [2]
+    },
+    {
+      "item": "Documento Unico issued by the Spanish consulate",
+      "detail": "The consulate reviews the documents and, if they are in order, issues the Documento Unico certifying that the legal requirements for the transfer have been met. A regional Spanish health guide says the entry authorities require it from non-signatory countries.",
+      "who_provides": "destination consulate",
+      "sources": [3, 4]
+    },
+    {
+      "item": "Entry authorisation from Sanidad Exterior at the point of entry in Spain",
+      "detail": "Sanidad Exterior checks the documents when the shipment arrives and issues the entry authorisation. The receiving party in Spain deals with it.",
+      "who_provides": "unknown",
+      "sources": [1]
+    }
+  ],
+  "embalming": {
+    "required": true,
+    "detail": "Ministry of Health text says the deceased must be embalmed or temporarily preserved. A regional guide tells funeral directors to ask the consulate whether embalming is demanded for a non-signatory country, so confirm for a US shipment.",
+    "sources": [1, 4]
+  },
+  "container": {
+    "detail": "A coffin suitable for international transfer. Secondary sources describe a special double-box coffin with a zinc inner box and a solid wood outer box; whether Spain requires it for a non-Strasbourg origin is not stated in the official text we read.",
+    "sources": [1, 6]
+  },
+  "legalisation": {
+    "method": "consular — Documento Unico issued by the Spanish consulate; apostille requirement not confirmed",
+    "detail": "The Spanish consulate in the country of origin is the gate: it reviews the file and issues the Documento Unico. Whether US documents are first apostilled is not stated.",
+    "sources": [3, 4]
+  },
+  "consulate_note": "Spain has several consulates in the US and the file goes to the one with jurisdiction over the place of death. We found no consulate-specific page for Miami, New York, Houston or elsewhere, so we cannot say whether they differ. Neither the consulate nor Spain's foreign ministry pays for the transfer.",
+  "conflicts": [
+    "Strasbourg question: the 1973 Strasbourg Agreement (in force for Spain since the 1992 ratification) lets a mortuary pass issued by a party state be the only document a destination may require. The United States is not a party, so that protection does not apply to a US shipment and Spain uses its separate non-party route above. Nothing here is the Strasbourg regime applied by analogy.",
+    "One Ministry of Health document says no additional document is required beyond the consular authorisation; another asks for the local death certificate and a copy of the health-authority request.",
+    "Secondary guides describe a zinc-lined double-box coffin; the official text found does not specify the coffin for non-party origins."
+  ],
+  "unknowns": [
+    "Whether embalming is mandatory for a US origin or only for some destinations in Spain.",
+    "Whether a Spanish translation or apostille of the US death certificate is required.",
+    "Whether the consulate requires the original document or a certified copy.",
+    "Whether individual Spanish consulates in the US publish their own checklists.",
+    "The full text of the cited pages could not be opened in this research session (the fetch tool could not reach foreign government hosts); entries reflect search excerpts. Re-read each source in full before publication."
+  ],
+  "sources": [
+    {"n": 1, "title": "Traslado internacional de cadaveres y restos cadavericos - Ministerio de Sanidad, Espana", "url": "https://www.sanidad.gob.es/areas/sanidadExterior/controlHS/trasladoIntCad.htm", "kind": "official", "dated": "unknown"},
+    {"n": 2, "title": "Procedimiento de traslado internacional de cadaveres y restos cadavericos - Ministerio de Sanidad, Espana", "url": "https://www.sanidad.gob.es/areas/sanidadExterior/controlHS/docs/proced_traslado_internacional_cadaveres_y_restos_cadavericos.pdf", "kind": "official", "dated": "unknown"},
+    {"n": 3, "title": "Asistencia consular en caso de fallecimiento en el extranjero - administracion.gob.es", "url": "https://administracion.gob.es/tu-espacio-europeo/derechos-obligaciones/ciudadanos/residencia/fallecimiento-repatriacion", "kind": "official", "dated": "unknown"},
+    {"n": 4, "title": "Procedimiento de manejo de cadaveres, casos COVID-19 - Xunta de Galicia (Sergas)", "url": "https://xxicoruna.sergas.gal/DServizos/752/Procedimiento%20de%20manejo%20de%20cad%C3%A1veres%20casos%20COVID-19.pdf", "kind": "government", "dated": "2020"},
+    {"n": 5, "title": "Acuerdo de Estrasburgo sobre traslado de cadaveres, instrumento de ratificacion - BOE 13 mayo 1992", "url": "https://www.boe.es/boe/dias/1992/05/13/pdfs/A16157-16160.pdf", "kind": "official", "dated": "1992"},
+    {"n": 6, "title": "Tipos de feretros para el traslado de cadaveres - Consumoteca", "url": "https://www.consumoteca.com/familia-y-consumo/tipos-de-feretros-para-el-traslado-de-cadaveres/", "kind": "secondary", "dated": "unknown"}
+  ]
+}

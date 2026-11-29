@@ -1,0 +1,143 @@
+{
+  "slug": "zimbabwe",
+  "country": "Zimbabwe",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "high",
+  "summary": "The Embassy of Zimbabwe in Washington processes repatriation files and forwards them to its head office in Harare, which issues a health certificate. The family sends the embassy the death certificate, post-mortem report, embalming certificate, non-infectious diseases certificate, repatriation permit and the deceased's passport.",
+  "checklist": [
+    {
+      "item": "Original death certificate, plus a copy",
+      "detail": "Listed on the embassy's Repatriation of Remains page.",
+      "who_provides": "issuing US state",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Original post-mortem report, plus a copy",
+      "detail": "Listed on the embassy page. The Harare ministry page says a post-mortem report is needed where applicable.",
+      "who_provides": "unknown",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "item": "Original embalming certificate, plus a copy",
+      "detail": "Listed on the embassy page.",
+      "who_provides": "US embalmer",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "item": "Original non-infectious diseases certificate, plus a copy",
+      "detail": "Listed on the embassy page.",
+      "who_provides": "US funeral home",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Original permit to repatriate, plus a copy",
+      "detail": "Listed on the embassy page. The Zimbabwe government page says authority is sought from the Registrar General on Form B/4.",
+      "who_provides": "unknown",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "item": "The deceased's original Zimbabwean passport",
+      "detail": "The page asks for specified passport pages to be copied; the page order is partly garbled in the extract we read.",
+      "who_provides": "family / next of kin",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Affidavit or letter from a family representative asking for burial in Zimbabwe",
+      "detail": "Required by the embassy.",
+      "who_provides": "family / next of kin",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Funeral home affidavit that the contents are non-hazardous and non-flammable",
+      "detail": "Listed on the embassy page.",
+      "who_provides": "US funeral home",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Payment and a self-addressed stamped return envelope",
+      "detail": "The embassy takes payment by cashier's check or money order. Amount not recorded here.",
+      "who_provides": "family / next of kin",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "embalming": {
+    "required": true,
+    "detail": "The embassy lists an embalming certificate among the originals that travel stamped with the deceased.",
+    "sources": [
+      1,
+      2
+    ]
+  },
+  "legalisation": {
+    "method": "embassy stamp and health certificate from head office",
+    "detail": "The embassy forwards the file to head office for a health certificate and returns the stamped originals, which accompany the deceased. It does not mention an apostille of the US documents. Authentication of documents issued by the Zimbabwe government is done in Harare, not at the embassy.",
+    "sources": [
+      1,
+      3
+    ]
+  },
+  "consulate_note": "The Zimbabwe embassy in Washington is the only post in the United States that we found with a published repatriation page. The Ankara embassy publishes a different list, which shows that Zimbabwean posts do not all ask for the same set; it is not used here.",
+  "conflicts": [
+    "The Washington page lists a non-infectious diseases certificate and a funeral home affidavit; the Harare ministry page lists a post-mortem report, death certificate, embalming certificate and permit but not those two.",
+    "The Ankara embassy list (source 4, a different mission) asks for an infectious disease certificate and a passport; it is not applied to US cases."
+  ],
+  "unknowns": [
+    "Whether the US death certificate needs an apostille.",
+    "Whether the permit to repatriate is issued by the embassy, head office, or the Registrar General, and who applies for it.",
+    "Whether a Zimbabwean consulate other than Washington serves any US state.",
+    "Source text was read through search-result extracts and the page order was garbled; WebFetch could not open official hosts, so re-check against the live page.",
+    "Cremated remains: no requirements found."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Repatriation of Remains — Embassy of Zimbabwe, Washington",
+      "url": "https://zimembassydc.org/repatriation-of-remains/",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 2,
+      "title": "Consular Services — Ministry of Foreign Affairs, Zimbabwe",
+      "url": "https://zimfa.gov.zw/index.php/about-us/consular-services/consular-sservices",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 3,
+      "title": "Authentication of Documents — Embassy of Zimbabwe, Washington",
+      "url": "https://zimembassydc.org/authentication-of-documents/",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 4,
+      "title": "Repatriation of Human Remains for Burial in Zimbabwe — Embassy of Zimbabwe, Ankara",
+      "url": "https://zimankara.org.tr/embassy/repatriation-of-human-remains/15d9e4a7",
+      "kind": "official",
+      "dated": "unknown"
+    }
+  ]
+}

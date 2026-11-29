@@ -1,0 +1,36 @@
+{
+  "slug": "afghanistan",
+  "country": "Afghanistan",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "low",
+  "summary": "No consular route for repatriation to Afghanistan could be sourced. Reports say the Afghan embassy and consulates in the United States ceased operations in March 2022, and no requirements for sending a loved one to Afghanistan were found.",
+  "checklist": [],
+  "consulate_note": "Reports state the Afghan embassy in Washington and the consulates in New York and Los Angeles ceased operations, with their properties passed to the US State Department. One report suggests the Afghan embassy in Canada took over services; the extract was cut off and this is unconfirmed.",
+  "conflicts": [
+    "None found. The only sources are news reports of the 2022 closure, not an official statement of current practice."
+  ],
+  "unknowns": [
+    "Whether any Afghan authority in or outside the US currently issues documents for a transfer of remains.",
+    "Whether any airline serves Afghanistan for this purpose and what it requires.",
+    "Whether sanctions or US export rules affect a shipment or its payment; this needs legal-risk and outside counsel before CSI quotes any Afghanistan case.",
+    "Whether the mission closure reports from 2022 are still accurate.",
+    "The US State Department travel advisory and any carrier restrictions were not read."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Afghan embassy, consulates in US shut their doors - Dawn",
+      "url": "https://www.dawn.com/news/1682024",
+      "kind": "secondary",
+      "dated": "2022"
+    },
+    {
+      "n": 2,
+      "title": "Afghan Diplomatic Missions in US Close, Remain Open Elsewhere - Voice of America via GlobalSecurity",
+      "url": "https://www.globalsecurity.org/military/library/news/2022/03/mil-220314-voa01.htm",
+      "kind": "secondary",
+      "dated": "2022"
+    }
+  ]
+}

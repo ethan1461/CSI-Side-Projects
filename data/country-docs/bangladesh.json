@@ -1,0 +1,114 @@
+{
+  "slug": "bangladesh",
+  "country": "Bangladesh",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "medium",
+  "summary": "Bangladesh's missions in the United States attest the documents for sending a deceased Bangladeshi national home and cancel the passport. Washington's list includes the death certificate, embalming certificate, transit permit and a letter that death was not from a communicable disease. Los Angeles publishes a shorter list.",
+  "checklist": [
+    {
+      "item": "Death certificate",
+      "detail": "Issued by the US state or local health department.",
+      "who_provides": "issuing US state",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "item": "Certificate that death was not from a communicable disease",
+      "detail": "Listed by Washington and by Los Angeles.",
+      "who_provides": "US funeral home",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "item": "Permit to dispose of or transport remains (transit permit)",
+      "detail": "Issued by the health authority. Los Angeles describes it as a permit to dispose of or transport remains.",
+      "who_provides": "issuing US state",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "item": "Embalming certificate",
+      "detail": "Listed in Washington's own list; the Los Angeles page does not mention it.",
+      "who_provides": "US embalmer",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Passport of the deceased, for cancellation",
+      "detail": "The Bangladeshi passport is sent to the mission for cancellation.",
+      "who_provides": "family / next of kin",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "item": "Request to the mission",
+      "detail": "Washington asks that dead body repatriation requests go by email to the consular address on its site; mail requests need a prepaid tracked return envelope.",
+      "who_provides": "family / next of kin",
+      "sources": [
+        1,
+        3
+      ]
+    }
+  ],
+  "embalming": {
+    "required": null,
+    "detail": "Washington lists an embalming certificate; Los Angeles does not mention one. Other Bangladeshi missions (Toronto, Canberra) ask for it. Confirm with the post covering the place of death.",
+    "sources": [
+      1,
+      2
+    ]
+  },
+  "legalisation": {
+    "method": "attestation by the Bangladeshi mission",
+    "detail": "The missions attest the US documents and cancel the passport. No apostille or Bengali translation requirement is stated in the extracts reviewed.",
+    "sources": [
+      1,
+      2
+    ]
+  },
+  "consulate_note": "Consular function runs through both the embassy in Washington and consulates general: Washington's site lists the New York consulate general as covering Connecticut, Maine, Massachusetts, New Hampshire, New Jersey, New York, Rhode Island and Vermont, and a Los Angeles consulate general publishes its own repatriation page. The Los Angeles list differs from Washington's (no embalming certificate). We found no New York repatriation page; its site carries a death registration service, which is a separate procedure.",
+  "conflicts": [
+    "Washington lists an embalming certificate; Los Angeles does not.",
+    "The pages are written for deceased Bangladeshi nationals (passport cancellation). We found nothing on a non-national being sent to Bangladesh."
+  ],
+  "unknowns": [
+    "Jurisdiction of the Los Angeles consulate general and any other posts, by state; only the New York list was seen.",
+    "Whether New York publishes its own repatriation requirements.",
+    "Whether the US death certificate needs an apostille or translation.",
+    "Requirements at Dhaka airport and from Bangladeshi health or civil aviation authorities; the commercial guides found are not usable authority.",
+    "UK FCDO pack notes that Bangladesh needs special caskets for international carriage; that is a reverse-direction pack and we have not used it as authority.",
+    "Extract-only reading; WebFetch could not reach any official host."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Embassy of Bangladesh, Washington D.C. consular services document (3510 International Drive NW)",
+      "url": "https://file.mofa.gov.bd/uploads/fc62c7e3-a682-44ed-bb28-99e741c6cd53//682/517/be6/682517be66ead229924896.pdf",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 2,
+      "title": "Repatriation of Dead Body - Consulate General of Bangladesh, Los Angeles",
+      "url": "https://losangeles.mofa.gov.bd/pages/static-pages/6952667435ce18e1c05a93ce",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 3,
+      "title": "Jurisdiction of the Consulates General - Embassy of Bangladesh, Washington",
+      "url": "https://washington.mofa.gov.bd/pages/static-pages/6952668935ce18e1c05a9df3",
+      "kind": "official",
+      "dated": "unknown"
+    }
+  ]
+}

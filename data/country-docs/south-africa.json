@@ -1,0 +1,150 @@
+{
+  "slug": "south-africa",
+  "country": "South Africa",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "medium",
+  "summary": "South Africa requires an import permit for human remains from its National Department of Health, and the permit must be in hand before the loved one arrives. The Consulate General in New York forwards the request and issues a letter once the permit is approved.",
+  "checklist": [
+    {
+      "item": "Import permit for human remains",
+      "detail": "Issued by the South African National Department of Health. Requests are made by email, there are no walk-in submissions, and permits are not issued at the port of entry.",
+      "who_provides": "destination consulate",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "item": "Letter from the consulate",
+      "detail": "The New York consulate forwards the request to Pretoria and issues a letter once permission is granted.",
+      "who_provides": "destination consulate",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Cover letter from the embassy or the funeral undertaker",
+      "detail": "Listed in the Department of Health guidelines.",
+      "who_provides": "US funeral home",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "item": "Death certificate stating the cause of death",
+      "detail": "Listed in both sources.",
+      "who_provides": "issuing US state",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "item": "Identity document or passport of the deceased",
+      "detail": "Listed in the Department of Health guidelines.",
+      "who_provides": "family / next of kin",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "item": "Embalming certificate, certified",
+      "detail": "The New York list asks for a certified embalming certificate, or a statement where embalming is barred for religious reasons.",
+      "who_provides": "US embalmer",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "item": "Notarised undertaker's affidavit",
+      "detail": "Listed on the New York consulate page.",
+      "who_provides": "US funeral home",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Request letter from a family member, with their ID",
+      "detail": "Listed in the Department of Health guidelines.",
+      "who_provides": "family / next of kin",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "item": "Certificate stating the remains are non-infectious or infectious",
+      "detail": "Listed in the Department of Health guidelines.",
+      "who_provides": "US funeral home",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "item": "Certificate of competence for the funeral undertaker who receives the remains in South Africa",
+      "detail": "Listed in the Department of Health guidelines.",
+      "who_provides": "unknown",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "embalming": {
+    "required": true,
+    "detail": "Both lists ask for an embalming certificate, with a statement instead where embalming is barred on religious grounds (New York page).",
+    "sources": [
+      1,
+      2
+    ]
+  },
+  "translation": {
+    "required": true,
+    "language": "English",
+    "detail": "The New York page says documents not in English need a certified translation. Documents from US authorities are already in English.",
+    "sources": [
+      1
+    ]
+  },
+  "cremated_remains": {
+    "detail": "No import or export permit is required for cremated remains, but the death certificate, the cremation certificate and a copy of the ID must travel with them.",
+    "sources": [
+      2
+    ]
+  },
+  "consulate_note": "The Consulate General in New York has a page on importing mortal remains. Which South African post covers which US states was not established. The consulate does not fund the transfer.",
+  "conflicts": [
+    "The New York consulate list and the Department of Health list overlap but are not identical: only New York names the notarised undertaker's affidavit, and only the Department of Health names the cover letter, family request letter, disease certificate and certificate of competence. Both are shown; the Department of Health guidelines are the national rule.",
+    "Source 3 (the 2026 regulations) was seen only as a search result and its content was not compared against source 2."
+  ],
+  "unknowns": [
+    "Whether a US apostille is expected on the death certificate.",
+    "Which US documents the Department of Health accepts as the 'non-infectious / infectious' certificate.",
+    "Which South African post covers which US states.",
+    "Airline acceptance conditions for South Africa.",
+    "Source text was read through search-result extracts; the page itself could not be opened from this environment, so wording should be re-checked against the live page."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Importing Mortal Remains - South African Consulate General in New York",
+      "url": "https://dirco.gov.za/newyork/importing-mortal-remains/",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 2,
+      "title": "Requirements and Process for the Issuance of Permits to Import and Export Human Remains - National Department of Health",
+      "url": "https://www.health.gov.za/wp-content/uploads/2024/03/Approved-Guidelines-on-Issuance-of-Human-Remains-Permits-1.pdf",
+      "kind": "official",
+      "dated": "2024"
+    },
+    {
+      "n": 3,
+      "title": "National Health Act regulations relating to human remains - Department of Health",
+      "url": "https://www.health.gov.za/wp-content/uploads/2026/08/Human-Remains-Regulations.pdf",
+      "kind": "official",
+      "dated": "2026"
+    }
+  ]
+}

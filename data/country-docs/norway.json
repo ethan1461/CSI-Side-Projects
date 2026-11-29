@@ -1,0 +1,58 @@
+{
+  "slug": "norway",
+  "country": "Norway",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "low",
+  "summary": "We found no Norwegian embassy or police page that lists what is required to bring the deceased from the United States to Norway. Norwegian funeral firms and a UK pack describe practice, and Norwegian guidance expects a funeral home in each country to handle the paperwork.",
+  "checklist": [],
+  "embalming": {
+    "required": false,
+    "detail": "Norwegian embassy-linked guidance quoted in search results says embalming before sending the deceased home is not unusual as a requirement. It does not state a Norwegian rule.",
+    "sources": [
+      2
+    ]
+  },
+  "container": {
+    "detail": "A Norwegian funeral firm and embassy-linked guidance say a coffin arriving from abroad usually has to be replaced with one meeting Norwegian requirements on arrival.",
+    "sources": [
+      1,
+      2
+    ]
+  },
+  "consulate_note": "No Norwegian post in the US was found with a remains page. Norwegian missions elsewhere describe the embassy's role as information and registration of the death, with the funeral homes doing the transport.",
+  "conflicts": [
+    "Serbian and Polish pages found in the same search describe transfer permits from Norway's police; they concern other countries' rules or the reverse direction and are not applied."
+  ],
+  "unknowns": [
+    "Whether Norway requires a police or health-authority permit for the deceased arriving from the US, and who issues it.",
+    "Whether the death certificate needs an apostille or translation.",
+    "Whether embalming is mandatory.",
+    "Container standard and any requirement for a Norwegian funeral home to receive the shipment.",
+    "Cremated remains.",
+    "Source text was read through search extracts; WebFetch could not open official hosts."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Repatriation to Norway — Jolstad funeral services",
+      "url": "https://international.jolstad.no/?p=35",
+      "kind": "secondary",
+      "dated": "unknown"
+    },
+    {
+      "n": 2,
+      "title": "Death abroad — Norway.no (Norwegian foreign service)",
+      "url": "https://www.norway.no/en/belgium/norway/death/",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 3,
+      "title": "Norway bereavement information — UK FCDO",
+      "url": "https://www.gov.uk/government/publications/norway-bereavement-packinformation/norway-bereavement-information",
+      "kind": "reverse_direction",
+      "dated": "unknown"
+    }
+  ]
+}

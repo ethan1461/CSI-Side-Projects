@@ -1,0 +1,44 @@
+{
+  "slug": "sudan",
+  "country": "Sudan",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "low",
+  "summary": "The Sudanese Embassy in Washington lists a no-objection letter and a document authentication service among its consular offerings, but no page tying either to a transfer of remains was found. No requirements for Sudan could be sourced.",
+  "checklist": [],
+  "consulate_note": "The Embassy of Sudan in Washington is the only Sudanese post in the US we found. Whether it handles transfers of remains, and whether it requires a no-objection letter, was not established. A Sudanese embassy in another country publishes a list for transfer of a Sudanese citizen to Sudan; it was not read and may not apply to the US.",
+  "conflicts": [
+    "The UK FCDO pack (source 3) covers moving a person out of Sudan and is not used as an authority for what we need going out."
+  ],
+  "unknowns": [
+    "Whether the embassy issues a no-objection or other letter for remains and what it requires.",
+    "Whether the US death certificate must be authenticated and by whom.",
+    "Embalming, container and translation requirements.",
+    "Whether commercial air service to Sudan exists for this purpose, given the conflict there; needs operations and legal-risk review before any quote.",
+    "Whether consular function in the US is operating normally.",
+    "Cremated remains."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Document Authentication - Embassy of Sudan, Washington",
+      "url": "https://sudanembassy.org/?p=4561",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 2,
+      "title": "Letter of no objection - Embassy of Sudan, Washington",
+      "url": "https://sudanembassy.org/?p=5179",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 3,
+      "title": "Sudan: bereavement: death abroad - UK FCDO",
+      "url": "https://www.gov.uk/government/publications/sudan-bereavement-death-abroad/sudan-bereavement-death-abroad",
+      "kind": "reverse_direction",
+      "dated": "unknown"
+    }
+  ]
+}

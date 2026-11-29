@@ -1,0 +1,56 @@
+{
+  "slug": "ireland",
+  "country": "Ireland",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "low",
+  "summary": "We found no published Irish checklist for a loved one arriving from the United States. An Irish parliamentary answer says Irish authorities set no restrictions on remains coming into Ireland, while noting extra requirements may come from the Coroner's Office or Revenue, and that arrangements are made between funeral directors at both ends. Confirm with the receiving Irish funeral director.",
+  "checklist": [
+    {
+      "item": "Receiving funeral director in Ireland, in contact with the US funeral home",
+      "detail": "Irish government material says the main arrangements are made between the appointed funeral directors in Ireland and in the country the remains come from.",
+      "who_provides": "US funeral home",
+      "sources": [1, 2]
+    },
+    {
+      "item": "Any additional requirement from the Irish Coroner's Office or Revenue Commissioners",
+      "detail": "The Irish answer says there are no restrictions set down by the authorities on repatriation to Ireland but mentions possible extra requirements from these two bodies. What they ask for was not found.",
+      "who_provides": "unknown",
+      "sources": [1]
+    }
+  ],
+  "consulate_note": "The Embassy of Ireland in Washington and the Irish consulates in the US are the points of contact for families; Irish guidance says the embassy helps put the US funeral director in touch with one in Ireland and does not pay for the transfer. We found no sign that posts differ.",
+  "conflicts": [
+    "The Irish government list of documents (coroner's removal order, embalming certificate, passport, funeral director's declaration, embassy permit) is for remains leaving Ireland and is not our requirement."
+  ],
+  "unknowns": [
+    "Whether Ireland requires an embalming certificate, a US death certificate with apostille, or any permit for remains arriving from the US.",
+    "What the Irish Coroner's Office or Revenue asks for on arrival.",
+    "Container specification.",
+    "Requirements for cremated remains.",
+    "Whether airlines and Dublin or Shannon airports add their own conditions."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Parliamentary question 222 of 24 March 2022 - Oireachtas",
+      "url": "https://www.oireachtas.ie/en/debates/question/2022-03-24/222/",
+      "kind": "government",
+      "dated": "2022"
+    },
+    {
+      "n": 2,
+      "title": "Death abroad - Department of Foreign Affairs, Ireland",
+      "url": "https://dfa.ie/travel/assistance-abroad/death-abroad/",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 3,
+      "title": "Sending a body from Ireland for burial or cremation abroad - gov.ie",
+      "url": "https://www.gov.ie/en/service/99a82-sending-a-body-from-ireland-for-burial-or-cremation-abroad",
+      "kind": "reverse_direction",
+      "dated": "unknown"
+    }
+  ]
+}

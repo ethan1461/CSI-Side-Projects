@@ -1,0 +1,99 @@
+{
+  "slug": "panama",
+  "country": "Panama",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "medium",
+  "summary": "The Panamanian consulate in Washington publishes separate document lists for embalmed and cremated remains: the original death certificate plus notarised transit, embalming and cremation papers, sent with a prepaid return envelope. The Miami consulate's own list was not found.",
+  "checklist": [
+    {
+      "item": "Death certificate (original)",
+      "detail": "Required for both embalmed and cremated remains.",
+      "who_provides": "issuing US state",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Health certificate (original), embalmed remains",
+      "detail": "Listed for embalmed remains. Who issues it was not stated.",
+      "who_provides": "unknown",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Burial-transit permit (notarised)",
+      "detail": "Notarised transit permit, listed for both routes.",
+      "who_provides": "US funeral home",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Embalming certificate (notarised), embalmed remains",
+      "detail": "Notarised.",
+      "who_provides": "US embalmer",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Cremation certificate (notarised), cremated remains",
+      "detail": "Notarised.",
+      "who_provides": "US funeral home",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Consular fee per document and prepaid return envelope",
+      "detail": "The consulate charges a consular fee per document, paid by money order, and wants a prepaid return envelope. The amount is not recorded here.",
+      "who_provides": "family / next of kin",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "legalisation": {
+    "method": "notarisation, and an apostille per an older US Embassy page",
+    "detail": "The consulate lists notarised documents. An archived 2013 US Embassy page says Panamanian rules require notarised originals to carry an apostille from the US Department of State before being sent to Panama.",
+    "sources": [
+      1,
+      2
+    ]
+  },
+  "cremated_remains": {
+    "detail": "Original death certificate, notarised cremation certificate and notarised burial-transit permit.",
+    "sources": [
+      1
+    ]
+  },
+  "consulate_note": "The checklist found is the Panama consulate in Washington's. A Panamanian Consulate General in Miami exists, but no Miami checklist was found, so requirements there may differ. Confirm with the consulate covering the place of death.",
+  "conflicts": [
+    "The consulate page lists notarisation and a consular fee but does not mention an apostille; the archived 2013 US Embassy page says an apostille is needed. The archived page may be out of date."
+  ],
+  "unknowns": [
+    "Whether an apostille is currently required alongside notarisation.",
+    "Whether Spanish translation is needed for any US document.",
+    "Whether embalming is mandatory, and the container standard.",
+    "Whether the Miami consulate asks for different documents from Washington.",
+    "Who issues the health certificate for embalmed remains."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Transportation of human remains - Embassy of Panama in the USA",
+      "url": "https://embassyofpanama.org/transportation-of-human-remains-1",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 2,
+      "title": "Death of a U.S. Citizen - US Embassy Panama (archived)",
+      "url": "https://webarchive.library.unt.edu/web/20130214135805/http://panama.usembassy.gov/death_of_a_us_citizen.html",
+      "kind": "government",
+      "dated": "2013"
+    }
+  ]
+}

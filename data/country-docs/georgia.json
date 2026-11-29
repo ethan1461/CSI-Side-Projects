@@ -1,0 +1,35 @@
+{
+  "slug": "georgia",
+  "country": "Georgia",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "low",
+  "summary": "This record is for the Republic of Georgia (Sakartvelo), not the US state. We found no official Georgian requirements for receiving a loved one from the United States. Only third-party guides for other origin countries describe embalming and a zinc-lined sealed coffin, so the Georgian embassy in Washington must confirm everything.",
+  "checklist": [],
+  "embalming": {
+    "required": true,
+    "detail": "A Russia-to-Georgia guide says the deceased must be embalmed. It is a secondary source for a different origin country, so treat it as an indicator only.",
+    "sources": [1]
+  },
+  "container": {
+    "detail": "Secondary guides for Russia and Canada origins describe a zinc container or zinc-lined coffin and a hermetically sealed coffin meeting international transport standards. Not confirmed by any Georgian authority.",
+    "sources": [1, 2]
+  },
+  "consulate_note": "Georgia's embassy is in Washington, D.C. We found no consular page on this subject and cannot say which post would handle a case, or whether Georgia has consulates in the US that do.",
+  "conflicts": [
+    "The Russia guide itself says there is no official information on the rules for transport of the deceased from Russia to Georgia, so its embalming and zinc statements are practice reports, not rules.",
+    "Searches for Georgia are easily swamped by results about the US state; every source in this file was checked to be about the country."
+  ],
+  "unknowns": [
+    "Every required document and who issues it, including any Georgian consular or health-authority permit.",
+    "Whether documents need an apostille and a Georgian translation.",
+    "The Georgian embassy's or health authority's embalming and coffin requirements for a US origin.",
+    "Whether Georgia accepts remains through all airports or only Tbilisi.",
+    "A 2013 Georgian government decree on reimbursing repatriation costs for Georgian citizens who die abroad appeared in search results; it concerns cost, not documents, and is not used.",
+    "The full text of the cited pages could not be opened in this research session (the fetch tool could not reach foreign government hosts); entries reflect search excerpts. Re-read each source in full before publication."
+  ],
+  "sources": [
+    {"n": 1, "title": "Repatriation of deceased from Russia to Georgia - Ritual.ru", "url": "https://en.ritual.ru/articles/repatriation-of-deceased-from-russia-to-georgia", "kind": "secondary", "dated": "unknown"},
+    {"n": 2, "title": "Guide to repatriating remains from Canada to Georgia - Eirene", "url": "https://eirene.ca/blog/guide-to-repatriating-remains-from-canada-to-georgia", "kind": "secondary", "dated": "unknown"}
+  ]
+}

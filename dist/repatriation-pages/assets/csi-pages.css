@@ -1,0 +1,142 @@
+/* Cargo Sales International - repatriation pages
+   Brand & Marketing Kit v1, direction "Deep Field".
+   One stylesheet for every generated page. If these pages are lifted into the
+   website template, treat this file as the reference for type and colour, not as
+   the layout - drop it and let the template's own styles take over. */
+
+:root {
+  --navy: #071a2e;
+  --bone: #f5f2ec;
+  --ink: #0a0f14;
+  --cyan: #0088b3;
+  --slate: #3a444e;
+  --mute: #6a7480;
+  --rule: #d9d3c8;
+  --surface: #fffdf9;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bone: #0b1420;
+    --ink: #eef2f6;
+    --slate: #b8c2cc;
+    --mute: #8b95a1;
+    --rule: #1e2b3a;
+    --surface: #0f1b2a;
+    --cyan: #4fb9dd;
+  }
+}
+
+:root[data-theme="dark"] {
+  --bone: #0b1420;
+  --ink: #eef2f6;
+  --slate: #b8c2cc;
+  --mute: #8b95a1;
+  --rule: #1e2b3a;
+  --surface: #0f1b2a;
+  --cyan: #4fb9dd;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bone);
+  color: var(--ink);
+  font: 400 17px/1.65 Archivo, "Helvetica Neue", Arial, sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+
+main { max-width: 46rem; margin: 0 auto; padding: 2.5rem 1rem 5rem; }
+
+nav[aria-label="Breadcrumb"] {
+  font: 500 11px/1.6 "IBM Plex Mono", ui-monospace, monospace;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--mute);
+  margin-bottom: 1.75rem;
+}
+
+h1 {
+  font-weight: 700;
+  font-size: clamp(1.9rem, 5vw, 2.7rem);
+  line-height: 1.12;
+  letter-spacing: -0.035em;
+  margin: 0 0 1rem;
+}
+
+h2 {
+  font-weight: 600;
+  font-size: 1.3rem;
+  letter-spacing: -0.02em;
+  margin: 2.75rem 0 0.75rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--rule);
+}
+
+.lede { font-size: 1.16rem; color: var(--slate); margin: 0 0 1.5rem; }
+
+a { color: var(--cyan); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+
+.record {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-left: 3px solid var(--cyan);
+  padding: 1.25rem 1.4rem;
+  margin: 1.75rem 0;
+}
+.record p { margin: 0; font-size: 1.1rem; }
+
+.accent {
+  background: var(--navy);
+  color: #f5f2ec;
+  padding: 1.5rem 1.6rem;
+  margin: 2.5rem 0;
+}
+.accent h2 { border: 0; padding: 0; margin: 0 0 0.5rem; color: #fff; }
+.accent p { margin: 0; color: #cdd6e0; }
+
+dl.handles { margin: 0; }
+dl.handles dt { font-weight: 600; margin-top: 1.1rem; }
+dl.handles dd { margin: 0.15rem 0 0; color: var(--slate); }
+
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: 0.95rem; }
+th, td { text-align: left; padding: 0.5rem 0.6rem; border-bottom: 1px solid var(--rule); }
+th {
+  font: 500 11px/1.6 "IBM Plex Mono", ui-monospace, monospace;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--mute);
+}
+/* The year table reads better with the count right-aligned. The checklist does not:
+   its last column is a role, not a number. */
+table:not(.checklist) td:last-child,
+table:not(.checklist) th:last-child { text-align: right; }
+
+table.checklist td:first-child { width: 68%; }
+table.checklist td { vertical-align: top; }
+table.checklist td:last-child { white-space: nowrap; }
+@media (max-width: 34rem) {
+  table.checklist td:first-child { width: auto; }
+  table.checklist td:last-child { white-space: normal; }
+}
+
+details { border-bottom: 1px solid var(--rule); padding: 0.85rem 0; }
+summary { cursor: pointer; font-weight: 600; }
+details p { margin: 0.6rem 0 0; color: var(--slate); }
+
+.cta {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  padding: 1.5rem 1.6rem;
+  margin: 2.5rem 0 0;
+}
+.cta h2 { border: 0; padding: 0; margin: 0 0 0.5rem; }
+.cta .lines { font-size: 1.15rem; font-weight: 600; }
+
+.src, .quiet { color: var(--mute); font-size: 0.88rem; }
+
+ul.places { columns: 2; column-gap: 2rem; padding-left: 1.1rem; }
+@media (max-width: 34rem) { ul.places { columns: 1; } }
+
+footer { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--rule); }

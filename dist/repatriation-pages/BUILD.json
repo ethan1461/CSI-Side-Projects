@@ -1,0 +1,26 @@
+{
+  "script": "build_country_pages.py v2.0.0",
+  "built_at": "2026-11-29T01:24:34+00:00",
+  "source": "data/raw/geo_4_intl_dest_by_year.tsv",
+  "destination_pages": 227,
+  "continent_pages": 6,
+  "tiers": {
+    "served": 95,
+    "capability": 91,
+    "thin": 41
+  },
+  "urls_in_sitemap": 143,
+  "bookings_reconciliation": {
+    "mapped": 26564,
+    "excluded": 118
+  },
+  "checklists": {
+    "destinations_with_a_checklist": 71,
+    "destinations_without_one": 156,
+    "by_confidence": {
+      "medium": 47,
+      "high": 9,
+      "low": 15
+    }
+  }
+}

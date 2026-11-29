@@ -1,0 +1,92 @@
+{
+  "slug": "trinidad-and-tobago",
+  "country": "Trinidad and Tobago",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "medium",
+  "summary": "Trinidad and Tobago publishes its own repatriation guidance through its consulates and embassy. It asks for the death certificate and medical certificate of death, a burial or transport permit, the deceased's passport, a letter from the funeral director describing the embalming and confirming the coffin is sealed, and approvals from its Ministry of Health and Ministry of Homeland Security before any flight is booked.",
+  "checklist": [
+    {
+      "item": "Death certificate (two original copies) and Medical Certificate of Death (two original copies), with the cause of death stated",
+      "detail": "Listed in the Ministry's 2025 requirements for repatriation of human remains. That list comes from another Trinidad and Tobago mission, so confirm the copy count with the consulate that has jurisdiction.",
+      "who_provides": "issuing US state",
+      "sources": [5]
+    },
+    {
+      "item": "Burial permit, or permit to dispose of or transport the remains from the district Department of Health",
+      "detail": "A health-department permit for disposal or transport is on both the embassy checklist and the Ministry's 2025 requirements.",
+      "who_provides": "issuing US state",
+      "sources": [3, 5]
+    },
+    {
+      "item": "Letter describing the embalming and stating that the coffin has been sealed",
+      "detail": "The 2025 guidelines require a letter from the funeral director describing the embalming. The April 2025 version says the coffin must be hermetically sealed; the August 2025 version says sealed. Treat hermetically sealed as the working standard and confirm.",
+      "who_provides": "US funeral home",
+      "sources": [4]
+    },
+    {
+      "item": "Non-contagious disease letter from a medical practitioner",
+      "detail": "Listed on the embassy's repatriation checklist.",
+      "who_provides": "unknown",
+      "sources": [3]
+    },
+    {
+      "item": "Original passport of the deceased (Trinidad and Tobago or US passport, valid or expired)",
+      "detail": "The name on the passport and on the death certificate must be identical; a discrepancy has to be explained. Where there is no passport, the New York consulate's instructions accept the birth certificate plus an affidavit.",
+      "who_provides": "family / next of kin",
+      "sources": [2, 3]
+    },
+    {
+      "item": "Tentative flight details and contact details of the receiving funeral agency in Trinidad and Tobago",
+      "detail": "The funeral director's statement carries the flight details; the embassy checklist asks for the funeral agency's contact details. The New York consulate instructions say the funeral agency should not book flights until the Ministry of National Security exemption is granted.",
+      "who_provides": "CSI",
+      "sources": [2, 3, 4]
+    },
+    {
+      "item": "Approval of the Ministry of Homeland Security and the Ministry of Health",
+      "detail": "The Ministry's handbook says both approvals are required for repatriation of human remains into Trinidad and Tobago. Who files the application, the consulate or the receiving agency, is not clear from the excerpts we could read.",
+      "who_provides": "unknown",
+      "sources": [1]
+    }
+  ],
+  "embalming": {
+    "required": true,
+    "detail": "The guidelines ask for a letter describing the embalming, so plan on embalming. A 2022 US Embassy report (opposite direction) describes arterial and hypodermic embalming; that is not Trinidad and Tobago's own wording.",
+    "sources": [4]
+  },
+  "container": {
+    "detail": "A sealed coffin, stated in the funeral director's letter. The April 2025 guidelines say hermetically sealed; the August 2025 guidelines say sealed.",
+    "sources": [4]
+  },
+  "legalisation": {
+    "method": "consular review by the Trinidad and Tobago mission with jurisdiction; apostille requirement not confirmed",
+    "detail": "The consulate reviews the documents and the Ministry approvals follow. Whether US documents must carry an apostille is not stated in the excerpts we read.",
+    "sources": [2, 3]
+  },
+  "cremated_remains": {
+    "detail": "Trinidad and Tobago publishes separate cremated-remains guidelines. The Ministry of Health, the Ministry of National Security and the Customs and Excise Division are named as approvers. The excerpt of the New York instructions says cremation is not allowed for remains repatriated to Trinidad and Tobago, which sits oddly with the separate cremated-remains guidance (see conflicts).",
+    "sources": [6]
+  },
+  "consulate_note": "The Consulate General in New York handles deaths in nine northeastern states (Connecticut, Maine, Massachusetts, New Hampshire, New Jersey, New York, Pennsylvania, Rhode Island and Vermont), or cases where the family or funeral agency arranging it is based there. The Embassy in Washington and the Consulate General in Miami publish their own pages; we have not confirmed their jurisdiction or whether their lists differ from New York's. Importing the remains of a non-national needs prior approval and a demonstrated connection to Trinidad and Tobago.",
+  "conflicts": [
+    "The April 2025 guidelines require the coffin to be hermetically sealed; the August 2025 version drops the word hermetically.",
+    "The New York consulate instructions say cremation is not allowed for remains repatriated to Trinidad and Tobago, while the Ministry publishes cremated-remains guidelines. The instructions are older and undated; the 2025 guidelines are likely to be current, but confirm.",
+    "The 2025 list of two original copies of the death certificate and medical certificate comes from a different mission's page, not New York's.",
+    "A 2022 US Embassy report on remains leaving Trinidad and Tobago describes embalming standards; it covers the opposite direction and is not used as authority here."
+  ],
+  "unknowns": [
+    "Whether US documents must be apostilled, and whether any translation is needed (English is the working language, but no source states it).",
+    "Who applies for the Ministry of Health and Ministry of Homeland Security approvals, and what the Ministry of National Security exemption mentioned in the New York instructions is.",
+    "Which Trinidad and Tobago post covers deaths outside the nine New York states, and whether Miami and Washington differ.",
+    "The full text of the cited PDFs could not be opened in this research session (the fetch tool could not reach foreign government hosts); entries reflect search excerpts. Re-read each source in full before publication."
+  ],
+  "sources": [
+    {"n": 1, "title": "Handbook on the Repatriation of Human Remains 2025 - Ministry of Foreign and CARICOM Affairs, Trinidad and Tobago", "url": "https://foreign.gov.tt/documents/1823/Handbook_on_the_Repatriation_of_Human_Remains_2025.pdf", "kind": "official", "dated": "2025"},
+    {"n": 2, "title": "Human Remains Instructions - Consulate General of Trinidad and Tobago, New York", "url": "https://foreign.gov.tt/documents/914/22._HUMAN_REMAINS_Instructions_lej8pTP.pdf", "kind": "official", "dated": "unknown"},
+    {"n": 3, "title": "Repatriation of Human and Cremated Remains Checklist - Embassy of Trinidad and Tobago", "url": "https://foreign.gov.tt/documents/1813/Repatriation_of_Human_and_Cremated_Remains_Checklist.pdf", "kind": "official", "dated": "unknown"},
+    {"n": 4, "title": "Human Remains Guidelines (versions of 7 April 2025 and 11 August 2025) - Trinidad and Tobago Ministry of Foreign and CARICOM Affairs", "url": "https://foreign.gov.tt/documents/1725/Human_Remains_Guidelines_110825.pdf", "kind": "official", "dated": "2025"},
+    {"n": 5, "title": "Document 16 - Requirements for repatriation of human remains 2025 - Trinidad and Tobago", "url": "https://foreign.gov.tt/documents/1159/Document_16_-_Requirements_for_repatriation_of_human_remains_2025.pdf", "kind": "official", "dated": "2025"},
+    {"n": 6, "title": "Cremated Remains Guidelines 110825 - Trinidad and Tobago Ministry of Foreign and CARICOM Affairs", "url": "https://foreign.gov.tt/documents/1718/Cremated_Remains_Guidelines_110825.pdf", "kind": "official", "dated": "2025"},
+    {"n": 7, "title": "Disposition of Remains Report 2022 - U.S. Embassy in Trinidad and Tobago", "url": "https://common.usembassy.gov/wp-content/uploads/sites/52/2015/06/DISPOSITION-OF-REMAINS-REPORT-2022Trinidad-Tobago-Web-version-1.pdf", "kind": "reverse_direction", "dated": "2022"}
+  ]
+}

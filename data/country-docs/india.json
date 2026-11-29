@@ -1,0 +1,155 @@
+{
+  "slug": "india",
+  "country": "India",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "medium",
+  "summary": "India asks for a no-objection certificate (NOC) from the Indian consulate or embassy, supported by a death certificate stating the cause of death, an embalming certificate and a non-communicable disease certificate. Indian posts in the US do not all work the same way, so the post for the place of death should be asked for its own checklist.",
+  "checklist": [
+    {
+      "item": "Death certificate stating the cause of death",
+      "detail": "Original plus one photocopy at the Washington embassy.",
+      "who_provides": "issuing US state",
+      "sources": [
+        1,
+        4
+      ]
+    },
+    {
+      "item": "Embalming certificate",
+      "detail": "From the embalmer or the concerned local authority, original plus one photocopy at the Washington embassy.",
+      "who_provides": "US embalmer",
+      "sources": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "item": "Certificate that the death was not from a communicable disease",
+      "detail": "Original plus one copy, as set out by the San Francisco consulate. The Ministry of External Affairs list names it as well.",
+      "who_provides": "US funeral home",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "item": "Transit permit",
+      "detail": "Original plus one copy, listed by the San Francisco consulate.",
+      "who_provides": "unknown",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "item": "Deceased's passport (cancelled by the post)",
+      "detail": "The Ministry of External Affairs list names the cancelled passport. San Francisco asks for the passport for Indian passport holders.",
+      "who_provides": "family / next of kin",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "item": "Power of attorney or written consent from the legal heir",
+      "detail": "Listed in the Ministry of External Affairs guidance for transporting mortal remains.",
+      "who_provides": "family / next of kin",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Registration of the death with the consulate",
+      "detail": "San Francisco states that the death must be registered with the consulate before the application for transportation.",
+      "who_provides": "family / next of kin",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "item": "No-objection certificate (NOC) from the Indian mission",
+      "detail": "Issued by the Indian consulate or embassy. The Paris mission states airlines and Indian customs need it; the US posts' pages do not say so as clearly, so confirm with the airline.",
+      "who_provides": "destination consulate",
+      "sources": [
+        1,
+        2,
+        3,
+        5,
+        6
+      ]
+    }
+  ],
+  "embalming": {
+    "required": true,
+    "detail": "An embalming certificate is on every list found.",
+    "sources": [
+      1,
+      2,
+      4
+    ]
+  },
+  "cremated_remains": {
+    "detail": "San Francisco lists the deceased's passport, death certificate and cremation certificate for ashes. Chicago's NOC page covers ashes as well.",
+    "sources": [
+      2,
+      3
+    ]
+  },
+  "consulate_note": "Posts differ in what they handle. Chicago states it issues only the NOC and that applicants arrange the rest themselves. San Francisco takes applications through an online platform and lists the full document set. Atlanta publishes an NOC page with different handling for holders of non-Indian passports. The Washington embassy lists a shorter set (death certificate and embalming certificate). State jurisdiction lists were not retrieved.",
+  "conflicts": [
+    "The San Francisco consulate lists a transit permit and a non-communicable disease certificate; the Washington embassy page lists only the death certificate and embalming certificate. The sets differ by post.",
+    "The Indian Ministry of Health runs a human remains portal (listed in search results) that we did not read, so whether a separate health clearance applies is not established."
+  ],
+  "unknowns": [
+    "Whether the Indian health ministry portal requires a separate clearance for the Indian side.",
+    "Whether a translation is ever needed for a US death certificate.",
+    "Which US authority issues the transit permit San Francisco asks for.",
+    "Container specification for India.",
+    "Whether the consulates' NOC processes differ for a deceased who did not hold an Indian passport beyond what Atlanta says."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Transfer of mortal remains - Ministry of External Affairs, India",
+      "url": "https://www.mea.gov.in/transfer-of-mortal-remains.htm",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 2,
+      "title": "Death Documents Attestation - Transportation of Ashes/Mortal Remains to India - Consulate General of India, San Francisco",
+      "url": "https://www.cgisf.gov.in/page/attestation-of-death-documents",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 3,
+      "title": "NOC for Transportation of Mortal Remains and Ashes - Consulate General of India, Chicago",
+      "url": "https://www.cgichicago.gov.in/page/noc-for-transportation-of-mortal-remains-and-ashes",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 4,
+      "title": "Attestation of death documents / carrying mortal remains - Embassy of India, Washington",
+      "url": "https://indianembassyusa.gov.in/extra?id=19",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 5,
+      "title": "Attestation of Death Documents - Consulate General of India, Atlanta",
+      "url": "https://indiainatlanta.gov.in/eoial_pages/MjY,",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 6,
+      "title": "Transportation of Mortal Remains - Embassy of India, Paris",
+      "url": "https://www.eoiparis.gov.in/page/Transportation_of_mortal_remains/",
+      "kind": "official",
+      "dated": "unknown"
+    }
+  ]
+}

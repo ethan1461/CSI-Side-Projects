@@ -1,0 +1,90 @@
+{
+  "slug": "peru",
+  "country": "Peru",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "low",
+  "summary": "Peru handles this through the Peruvian consulate for the place of death, which records the death, and through a health-authority entry clearance on arrival. We could not read an official Peruvian consular checklist for the US, so the document list below is partial and should be confirmed with the consulate.",
+  "checklist": [
+    {
+      "item": "Consular record of the death at the Peruvian consulate",
+      "detail": "The death is recorded at the Peruvian consulate for the place of death. The process rests on the Consular Regulation (D.S. 076-2005-RE) and the Cemeteries Law (Ley 26298).",
+      "who_provides": "destination consulate",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "item": "Health certificates on cause of death, absence of contagion, and embalming or cremation",
+      "detail": "A secondary description lists certificates on the cause of death, that there was no contagious disease, and on the embalming or cremation.",
+      "who_provides": "US funeral home",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "item": "Health-authority entry authorisation in Peru",
+      "detail": "Peru's health authority, through port health (Sanidad Internacional), checks compliance before remains or ashes are allowed in. Forgetting this authorisation is listed as a common error.",
+      "who_provides": "unknown",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "item": "Written consent from the relatives entitled to decide",
+      "detail": "Listed for a transfer to a third country; whether it is also asked for a transfer to Peru was not confirmed.",
+      "who_provides": "family / next of kin",
+      "sources": [
+        3
+      ]
+    }
+  ],
+  "embalming": {
+    "required": true,
+    "detail": "A description of the process states that remains in a casket require embalming, while cremated remains go in an urn.",
+    "sources": [
+      2
+    ]
+  },
+  "cremated_remains": {
+    "detail": "Cremated remains follow a different procedure from a casket shipment and the two sets of requirements are not to be mixed. The consular request for ashes is a separate form.",
+    "sources": [
+      2
+    ]
+  },
+  "consulate_note": "Peru has several consulates in the US, and the one covering the place of death handles the record. We did not find a published jurisdiction list or any evidence of how posts differ.",
+  "conflicts": [
+    "One secondary list of common mistakes (source 2) says not to apostille the death certificate or health certificates, while a secondary guide for transfers to a third country (source 3) says the certificate must be apostilled or legalised and translated. Not resolved."
+  ],
+  "unknowns": [
+    "Whether the US death certificate must be apostilled, and whether any translation is needed.",
+    "Which Peruvian authority issues the entry authorisation and what it requires.",
+    "Container specification.",
+    "Which Peruvian post covers which US state.",
+    "Whether the consulate issues a transit or transfer authorisation in addition to the death record."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Registrar el fallecimiento de peruanos en el exterior - gob.pe (Ministerio de Relaciones Exteriores)",
+      "url": "https://www.gob.pe/institucion/rree/pages/78702-registrar-el-fallecimiento-de-peruanos-en-el-exterior?child=79063",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 2,
+      "title": "Solicitud de Repatriacion de Restos al Peru - modelo.pe",
+      "url": "https://modelo.pe/solicitud-de-repatriacion-de-restos-al-peru/",
+      "kind": "secondary",
+      "dated": "unknown"
+    },
+    {
+      "n": 3,
+      "title": "Solicitud de autorizacion consular para el traslado de restos de peruano a un tercer pais - modelo.pe",
+      "url": "https://modelo.pe/solicitud-de-autorizacion-consular-para-el-traslado-de-restos-de-peruano-a-un-tercer-pais/",
+      "kind": "secondary",
+      "dated": "unknown"
+    }
+  ]
+}

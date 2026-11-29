@@ -1,0 +1,76 @@
+{
+  "slug": "kenya",
+  "country": "Kenya",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "medium",
+  "summary": "The Embassy of Kenya in Washington issues a letter of no objection once it has proof the deceased was Kenyan and the supporting documents. Other Kenyan missions list the death certificate, burial transit permit and embalming certificate, and recommend a metal, hermetically sealable casket.",
+  "checklist": [
+    {
+      "item": "Proof that the deceased was Kenyan: original passport, birth certificate or Kenyan ID",
+      "detail": "Listed first on the Embassy of Kenya's page on transporting the deceased.",
+      "who_provides": "family / next of kin",
+      "sources": [1]
+    },
+    {
+      "item": "Prepaid, self-addressed return envelope with delivery confirmation",
+      "detail": "For the embassy to return the documents when they are sent by post or courier.",
+      "who_provides": "US funeral home",
+      "sources": [1]
+    },
+    {
+      "item": "Embassy letter of no objection",
+      "detail": "Issued by the embassy once the required documents are received, for the remains or ashes to be transported to Kenya.",
+      "who_provides": "destination consulate",
+      "sources": [1]
+    },
+    {
+      "item": "Copy of the death certificate",
+      "detail": "Listed by the Kenya High Commission in Ottawa; not confirmed on the Washington page.",
+      "who_provides": "issuing US state",
+      "sources": [2]
+    },
+    {
+      "item": "Copy of the burial transit permit",
+      "detail": "Listed by the Kenya High Commission in Ottawa; not confirmed on the Washington page.",
+      "who_provides": "issuing US state",
+      "sources": [2]
+    },
+    {
+      "item": "Copy of the embalming certificate",
+      "detail": "Listed by the Kenya High Commission in Ottawa; the embassy in Jakarta asks for a letter from the funeral home director stating how the deceased was embalmed.",
+      "who_provides": "US funeral home",
+      "sources": [2, 3]
+    }
+  ],
+  "embalming": {
+    "required": true,
+    "detail": "Other Kenyan missions ask for an embalming certificate or a funeral director's letter stating how the deceased was embalmed, so plan on embalming. The Washington page excerpt we read does not state it.",
+    "sources": [2, 3]
+  },
+  "container": {
+    "detail": "The embassy in Jakarta recommends a metal, hermetically sealable casket. This is not stated for the Washington post.",
+    "sources": [3]
+  },
+  "cremated_remains": {
+    "detail": "The Washington embassy's page has a separate heading on requirements for taking ashes to Kenya; we could not read its content.",
+    "sources": [1]
+  },
+  "consulate_note": "The Embassy of Kenya in Washington, D.C. is the post we found for the US. Its page is written for Kenyan nationals. We did not find a separate Kenyan consulate listing for a US city, and we cannot say whether the embassy's list matches those of other missions.",
+  "conflicts": [
+    "The death certificate, burial transit permit and embalming certificate come from the High Commission in Ottawa and the embassy in Jakarta, not from the Washington page, so they are indicative of what Kenya asks for rather than a confirmed US list.",
+    "Third-party guides describe a document pack for clearing customs and the Port Health office in Kenya; no official Kenyan Ministry of Health document was found to confirm it."
+  ],
+  "unknowns": [
+    "The complete Washington checklist, including whether the death certificate, permit and embalming certificate are all required.",
+    "Whether the embassy's list applies to a deceased who was not a Kenyan national.",
+    "Whether documents need an apostille or legalisation, and whether any translation is needed.",
+    "Arrival-side requirements at Nairobi and Mombasa; one secondary guide says only the two international airports at those cities accept human remains, which we could not verify officially.",
+    "The full text of the cited pages could not be opened in this research session (the fetch tool could not reach foreign government hosts); entries reflect search excerpts. Re-read each source in full before publication."
+  ],
+  "sources": [
+    {"n": 1, "title": "Transportation of remains of a Deceased Kenyan - Embassy of Kenya, Washington", "url": "https://kenyaembassydc.org/transdeceased", "kind": "official", "dated": "unknown"},
+    {"n": 2, "title": "Transportation of remains of a Deceased Kenyan - Kenya High Commission, Ottawa", "url": "https://kenyahighcommission.ca/?p=83", "kind": "official", "dated": "unknown"},
+    {"n": 3, "title": "Transportation of remains of a Deceased Kenyan - Embassy of Kenya, Jakarta", "url": "https://kenyaembassyjakarta.org/?p=1711", "kind": "official", "dated": "unknown"}
+  ]
+}

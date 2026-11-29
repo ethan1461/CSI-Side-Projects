@@ -1,0 +1,67 @@
+{
+  "slug": "ghana",
+  "country": "Ghana",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "medium",
+  "summary": "Ghana's embassy in Washington asks for an embalmer's affidavit and a non-contagious disease letter, and describes the standard method as US-standard embalming, a hermetically sealed casket and an all-wood outer shipping container. The embassy's list for embalmed remains is only partly visible to us, so the full checklist needs confirming with the embassy.",
+  "checklist": [
+    {
+      "item": "Embalmer's affidavit of non-contagious status",
+      "detail": "Listed on the Ghana Embassy's repatriation page for embalmed remains.",
+      "who_provides": "US embalmer",
+      "sources": [1]
+    },
+    {
+      "item": "Non-contagious disease letter from the local health authority",
+      "detail": "Listed on the same page.",
+      "who_provides": "unknown",
+      "sources": [1]
+    },
+    {
+      "item": "Photocopy of the deceased's passport",
+      "detail": "Listed on the same page.",
+      "who_provides": "family / next of kin",
+      "sources": [1]
+    },
+    {
+      "item": "Self-addressed, stamped, trackable return envelope",
+      "detail": "Needed when the documents are mailed to the embassy so they can be returned.",
+      "who_provides": "US funeral home",
+      "sources": [1]
+    }
+  ],
+  "embalming": {
+    "required": true,
+    "detail": "The embassy and the New York consulate describe the general method as embalming by the US standard method.",
+    "sources": [2, 3]
+  },
+  "container": {
+    "detail": "A hermetically sealed casket inside an all-wood outer shipping container.",
+    "sources": [2, 3]
+  },
+  "cremated_remains": {
+    "detail": "For cremated remains the embassy lists a certified copy of the death certificate, the cremation certificate and a hermetically sealed container.",
+    "sources": [1]
+  },
+  "consulate_note": "Both the Embassy in Washington and the Consulate General in New York publish a repatriation page, and the embassy invites applications by mail. We did not establish which post covers which states, or whether the two lists differ. The embassy's page is framed around Ghanaian nationals, and we could not confirm whether the same documents apply to a non-Ghanaian deceased.",
+  "conflicts": [
+    "The visible excerpt of the embassy's embalmed-remains list does not show a death certificate, although the cremated-remains list does. It is unlikely that none is needed; confirm.",
+    "The Ghana High Commission in London says that where the deceased held a valid Ghanaian passport, no further documentation is needed from the High Commission. That is a different mission and a different corridor, so it is not applied here.",
+    "Ghana's Ministry of Trade page on exporting dead bodies concerns remains leaving Ghana and is not used."
+  ],
+  "unknowns": [
+    "The complete document list for embalmed remains, including the death certificate and any burial or transit permit.",
+    "Whether Ghana requires a consular letter or permit before the shipment, as some other embassies issue.",
+    "Whether documents need an apostille or consular legalisation; translation is unlikely to be needed (English is Ghana's official language) but no source states it.",
+    "Ghanaian health and customs requirements on arrival at Accra.",
+    "The full text of the cited pages could not be opened in this research session (the fetch tool could not reach foreign government hosts); entries reflect search excerpts. Re-read each source in full before publication."
+  ],
+  "sources": [
+    {"n": 1, "title": "Repatriation of a body - Embassy of Ghana, Washington", "url": "https://washington.mfa.gov.gh/repatriation-of-a-body", "kind": "official", "dated": "unknown"},
+    {"n": 2, "title": "General methods of repatriation of a dead body to Ghana - Embassy of Ghana, Washington", "url": "https://ghanaembassydc.org/conveying-dead-body-to-ghana/", "kind": "official", "dated": "unknown"},
+    {"n": 3, "title": "Repatriation of a body - Consulate General of Ghana, New York", "url": "https://newyork.mfa.gov.gh/repatriation-of-a-body", "kind": "official", "dated": "unknown"},
+    {"n": 4, "title": "Repatriation of a body - Ghana High Commission, London", "url": "https://london.mfa.gov.gh/repatriation-of-a-body", "kind": "official", "dated": "unknown"},
+    {"n": 5, "title": "Exportation of dead bodies - Ministry of Trade and Industry, Ghana", "url": "https://www.mint.gov.gh/services/exportation-of-dead-bodies/", "kind": "reverse_direction", "dated": "unknown"}
+  ]
+}

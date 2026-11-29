@@ -1,0 +1,43 @@
+{
+  "slug": "american-samoa",
+  "country": "American Samoa",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "low",
+  "summary": "American Samoa is United States territory, so this is a domestic shipment with no customs entry. We did not find the territory's published burial transit permit rules, so the permit regime and receiving funeral home requirements are unconfirmed.",
+  "checklist": [
+    {
+      "item": "Carrier acceptance and air waybill documentation",
+      "detail": "Booking-site route pages list Hawaiian Airlines and Alaska Airlines as serving Honolulu to Pago Pago. Whether and on what conditions either accepts human remains on this route was not found; confirm with the carrier before quoting.",
+      "who_provides": "airline",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "legalisation": {
+    "method": "none — domestic shipment",
+    "detail": "US territory. No customs entry or foreign document processing applies.",
+    "sources": [
+      1
+    ]
+  },
+  "consulate_note": "American Samoa is reached by a very long routing with limited carrier options, normally through Honolulu. Passenger route listings show Hawaiian Airlines and Alaska Airlines; no cargo or human remains acceptance policy was found for either.",
+  "conflicts": [],
+  "unknowns": [
+    "The American Samoa Department of Health burial transit permit: who issues it, what it needs, and whether it must be in place before departure.",
+    "What the receiving funeral home must hold and whether the territory requires embalming or a particular container.",
+    "Whether Hawaiian Airlines, Alaska Airlines or any other carrier accepts human remains to Pago Pago, and under what conditions.",
+    "Rule for cremated remains.",
+    "No official territory source was found. Ask the American Samoa Department of Health and the carrier's cargo desk."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Honolulu (HNL) to Pago Pago (PPG) flights - Expedia",
+      "url": "https://www.expedia.com/cn/lp/flights/hnl/ppg/honolulu-to-pago-pago",
+      "kind": "secondary",
+      "dated": "unknown"
+    }
+  ]
+}

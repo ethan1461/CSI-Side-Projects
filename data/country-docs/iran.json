@@ -1,0 +1,81 @@
+{
+  "slug": "iran",
+  "country": "Iran",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "low",
+  "summary": "Iran has no embassy in Washington. Its consular affairs are handled by the Interests Section of the Islamic Republic of Iran at the Embassy of Pakistan. We found no published requirements for sending a loved one from the United States to Iran, and any shipment should be confirmed with that office and referred to CSI's legal review before it is quoted.",
+  "checklist": [],
+  "legalisation": {
+    "method": "Iranian consular legalisation, not an apostille (per another government's guidance)",
+    "detail": "The Russian foreign ministry's Iran consular page states that documents certified by apostille have no legal force in Iran and are not exempt from legalisation. Commercial legalisation firms describe a chain of US state and federal authentication followed by legalisation at an Iranian mission. Which Iranian office in the United States performs that step for a funeral file is not confirmed.",
+    "sources": [
+      2,
+      3
+    ]
+  },
+  "consulate_note": "The United States and Iran have no diplomatic relations. Iranian consular interests in the United States are handled by the Interests Section of the Islamic Republic of Iran, which sits inside the Embassy of Pakistan in Washington, and is reported to also handle Iranian citizens' consular affairs in Canada (source 1, a secondary reference). A March 2026 press report says the office kept operating during the current conflict (source 4). We found no published procedure from the Interests Section for the repatriation of the deceased to Iran, and no jurisdiction rules by state. The Swiss Foreign Interests Section in Tehran, which handles US interests in Iran, publishes guidance for US citizens who die in Iran; that covers the opposite direction and is not used here.",
+  "conflicts": [
+    "Several commercial legalisation sites describe legalisation at an 'Iranian Embassy in Washington'. Iran has no embassy there; the Interests Section is the relevant office. Those sites are unreliable on the current arrangement and are not cited.",
+    "The Swiss guidance (source 5) says only certain airlines currently carry the deceased from Iran to the United States. That is the reverse direction and tells us nothing about which carriers accept US-to-Iran shipments."
+  ],
+  "unknowns": [
+    "Every document Iran requires on arrival, who issues each, and whether the Interests Section issues a transit or entry authorisation for the deceased.",
+    "Which airlines will accept a US-to-Iran shipment and by what routing. Direct service is not assumed.",
+    "Embalming, container and translation requirements for Iran.",
+    "Whether any US sanctions rule applies to the shipment, the carrier, the payment route or the Iranian consular fee. The Iranian Transactions and Sanctions Regulations (31 CFR part 560), in a 2019 print, contain a provision authorising the direct or indirect export from the United States of human remains for burial, cremation or interment, and the coffin or container, to Iran (source 6). We have not confirmed that text is unchanged in the current regulation. A September 2026 Federal Register notice reports that OFAC suspended three Iran general licences and one licensing policy; that notice concerns other licences (source 7). Whether any of this reaches carriers, payments or consular fees is a legal question and has not been assessed here.",
+    "Whether cremated remains may be sent; Iran has no cremation facilities per UK guidance on deaths in Iran (reverse direction), which says nothing about receiving ashes.",
+    "Source text was read through search-result extracts; the page itself could not be opened from this environment, so wording should be re-checked against the live page."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Interests Section of Iran in the United States - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Interests_Section_of_Iran_in_the_United_States",
+      "kind": "secondary",
+      "dated": "2026"
+    },
+    {
+      "n": 2,
+      "title": "Notary and legalisation - Embassy of the Russian Federation in Iran",
+      "url": "https://iran.mid.ru/en/konsulskiy_otdel/notary",
+      "kind": "government",
+      "dated": "unknown"
+    },
+    {
+      "n": 3,
+      "title": "Iran Embassy Legalization - US Legalization",
+      "url": "https://www.uslegalization.com/iran",
+      "kind": "secondary",
+      "dated": "unknown"
+    },
+    {
+      "n": 4,
+      "title": "Iran consular office stays open during war - The Arabian Post",
+      "url": "https://thearabianpost.com/iran-consular-office-stays-open-during-war/",
+      "kind": "secondary",
+      "dated": "2026"
+    },
+    {
+      "n": 5,
+      "title": "Shipment of Remains - Embassy of Switzerland, Foreign Interests Section, Tehran",
+      "url": "https://www.eda.admin.ch/countries/iran/en/home/vertretungen/botschaft/embassy-of-switzerland-foreign-interests-section/deathregistration/shipmentofremains.html",
+      "kind": "reverse_direction",
+      "dated": "unknown"
+    },
+    {
+      "n": 6,
+      "title": "Iranian Transactions and Sanctions Regulations, 31 CFR part 560 (2019 print) - govinfo",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2019-title31-vol3/xml/CFR-2019-title31-vol3-part560.xml",
+      "kind": "government",
+      "dated": "2019"
+    },
+    {
+      "n": 7,
+      "title": "Iranian Transactions and Sanctions Regulations - Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/09/10/2026-18461/iranian-transactions-and-sanctions-regulations",
+      "kind": "government",
+      "dated": "2026-09-10"
+    }
+  ]
+}

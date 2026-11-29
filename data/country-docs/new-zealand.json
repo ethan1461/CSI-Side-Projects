@@ -1,0 +1,43 @@
+{
+  "slug": "new-zealand",
+  "country": "New Zealand",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "low",
+  "summary": "We found New Zealand's biosecurity guidance for human ashes but nothing official on sending a whole body from the United States. For a body, the documents, the consulate or health ministry role and any biosecurity conditions are unconfirmed.",
+  "checklist": [
+    {
+      "item": "Biosecurity clearance by New Zealand's Ministry for Primary Industries",
+      "detail": "The ministry's import tool lists human ashes as allowed provided they are free of pests, seeds, soil, disease and other plant or animal matter; items are inspected on arrival and clearance is not guaranteed. The tool is for private consignments and travellers; how it applies to ashes sent as cargo is not stated, and nothing was found for a whole body.",
+      "who_provides": "unknown",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "cremated_remains": {
+    "detail": "Human ashes may be brought in if free of contamination, declared on the New Zealand Traveller Declaration where carried by a traveller, and inspected by a biosecurity officer on arrival. There is no weight limit and no packaging requirement from the ministry, but airlines may set their own rules.",
+    "sources": [
+      1
+    ]
+  },
+  "consulate_note": "We found no New Zealand embassy or consulate guidance. New Zealand has an embassy in Washington and a consulate general in Los Angeles; the role, if any, of either in repatriation was not established.",
+  "conflicts": [],
+  "unknowns": [
+    "Whether New Zealand has a per-booking database like Australia's BICON for human remains; none was found and the MPI page we read is a traveller tool, not an import health standard for remains.",
+    "Import conditions for an embalmed body, from MPI or the Ministry of Health.",
+    "Documents required for a whole body: death certificate, embalming certificate, apostille, health permit.",
+    "Whether the Human Tissue Act or the Burial and Cremation Act 1964 affects inbound remains.",
+    "Who issues biosecurity clearance for cargo and how a funeral director applies.",
+    "Extract-only reading; WebFetch could not reach mpi.govt.nz."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Bringing animal parts and products, sea shells, and human products to NZ - Ministry for Primary Industries",
+      "url": "https://www.mpi.govt.nz/bring-send-to-nz/bringing-and-posting-items-to-nz/check-if-you-can-bring-or-send-an-item-to-nz/bringing-animal-parts-and-products-sea-shells-and-human-products-to-nz",
+      "kind": "official",
+      "dated": "unknown"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "slug": "ethiopia",
+  "country": "Ethiopia",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "medium",
+  "summary": "The Embassy of Ethiopia in Washington issues a letter for shipping the deceased to Ethiopia once it has the death certificate, a funeral home letter and a copy of the deceased's passport. Ethiopian Airlines requires that documentation to carry the deceased.",
+  "checklist": [
+    {
+      "item": "Death certificate",
+      "detail": "Original and one copy.",
+      "who_provides": "issuing US state",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Letter from the funeral home",
+      "detail": "Original and one copy. The embassy's older page is cut off at this entry in the extract we read, so the required contents are not confirmed.",
+      "who_provides": "US funeral home",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Copy of the deceased's passport",
+      "detail": "The embassy lists a missing passport as the most common reason an application is rejected.",
+      "who_provides": "family / next of kin",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "item": "Embassy shipment letter",
+      "detail": "The embassy reviews the application and emails the letter once the documents are complete. It recommends printing the letter in colour, and the printed copy is presented during transport.",
+      "who_provides": "destination consulate",
+      "sources": [
+        1,
+        2
+      ]
+    }
+  ],
+  "consulate_note": "The embassy in Washington handles the application through its consular section. The embassy runs two websites (source 1 and source 2) that list different contact details. We did not find evidence of a separate Ethiopian consulate in the United States handling this, and did not find regional jurisdiction rules.",
+  "conflicts": [
+    "The embassy's two websites list different telephone and email contacts for the same service; confirm which is current before sending documents.",
+    "Source 1 gives a document list but is an older page; source 2 describes the process (review, emailed letter) without a full document list."
+  ],
+  "unknowns": [
+    "Whether the death certificate needs an apostille or any authentication, and whether a translation into Amharic or English is needed. Neither source says.",
+    "Whether embalming or a particular container is required by Ethiopia; neither source says. Ethiopian Airlines' own acceptance conditions were not found.",
+    "What the funeral home letter must state.",
+    "What is done when the deceased had no passport.",
+    "The date of source 1. Source text was read through search-result extracts; the page itself could not be opened from this environment, so wording should be re-checked against the live page."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Requirements for Shipping Human Remains - Embassy of Ethiopia, Washington",
+      "url": "https://ethiopianembassy.org/?p=3486",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 2,
+      "title": "Shipment of Human Remains to Ethiopia, Service Details - Embassy of Ethiopia consular portal",
+      "url": "https://consular.ethiopianembassy.org/service-details_HR",
+      "kind": "official",
+      "dated": "unknown"
+    }
+  ]
+}

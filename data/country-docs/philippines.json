@@ -1,0 +1,178 @@
+{
+  "slug": "philippines",
+  "country": "Philippines",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "high",
+  "summary": "The Philippine Embassy in Washington and its consulates issue a Consular Mortuary Certificate on the strength of the foreign death certificate, a notarised mortuary certificate, a certificate of no contagious disease and the burial transit permit. For Filipino citizens a Report of Death is registered as well, and the consulate covering the place of death must be used.",
+  "checklist": [
+    {
+      "item": "Cover letter",
+      "detail": "Washington's checklist starts with a cover letter. Applications to Washington are made by mail.",
+      "who_provides": "US funeral home",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "item": "Foreign death certificate, original and two photocopies, with the cause of death",
+      "detail": "The cause of death must be indicated.",
+      "who_provides": "issuing US state",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "item": "Notarised mortuary certificate stating the person was properly embalmed and the casket contains only the deceased",
+      "detail": "For full-body shipments. Prepared by the embalmer or funeral home and notarised.",
+      "who_provides": "US embalmer",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "item": "Certificate of no contagious disease",
+      "detail": "Listed for full-body shipments.",
+      "who_provides": "US funeral home",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "item": "Burial transit permit from the Health Department",
+      "detail": "For full-body shipments.",
+      "who_provides": "issuing US state",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "item": "Consignee details of the receiving funeral company in the Philippines",
+      "detail": "Washington asks for the receiving Philippine funeral company's details.",
+      "who_provides": "US funeral home",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "item": "Passport data page or other government ID of the deceased",
+      "detail": "Two photocopies. For a Filipino citizen, proof of Philippine citizenship is also needed.",
+      "who_provides": "family / next of kin",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "item": "Flight itinerary",
+      "detail": "Los Angeles lists the itinerary for full-body shipments.",
+      "who_provides": "CSI",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "item": "Report of Death, if the deceased was a Filipino citizen",
+      "detail": "Registered with the consulate or embassy. Washington accepts these by mail.",
+      "who_provides": "family / next of kin",
+      "sources": [
+        2,
+        3
+      ]
+    }
+  ],
+  "embalming": {
+    "required": true,
+    "detail": "Full-body shipments need a notarised mortuary certificate stating the person was properly embalmed; Ottawa asks for an embalmer's certificate stating the person was embalmed under local law.",
+    "sources": [
+      2,
+      5
+    ]
+  },
+  "container": {
+    "detail": "The mortuary certificate must state that the casket contains only the deceased. London also lists a sealing-of-casket certificate; Washington's checklist does not mention one.",
+    "sources": [
+      2,
+      4
+    ]
+  },
+  "legalisation": {
+    "method": "varies by post: apostille asked by some Philippine posts",
+    "detail": "Washington's 2026 checklist does not list an apostille. Other Philippine posts ask for foreign documents to be authenticated or apostilled by the issuing country's foreign ministry; Tehran says so for family-relationship documents and Ankara for the health certificate. Whether a US apostille is needed at Washington, Los Angeles, New York or Chicago should be confirmed.",
+    "sources": [
+      2,
+      6
+    ]
+  },
+  "cremated_remains": {
+    "detail": "Washington lists a cremation certificate stating the ashes are sealed in an urn, signed by someone other than the notary, with the foreign death certificate. Los Angeles issues the same Consular Mortuary Certificate for cremated and full remains and lists a death certificate for ashes.",
+    "sources": [
+      1,
+      2,
+      3
+    ]
+  },
+  "consulate_note": "Los Angeles handles deaths in Southern California, Southern Nevada (Clark, Lincoln and Nye counties) and Arizona. Washington takes applications by mail only. Other Philippine consulates in the US (New York, Chicago, San Francisco, Honolulu) publish their own lists; use the one covering the place of death.",
+  "conflicts": [
+    "Washington's checklist for cremated remains reuses the embalming wording (the mortuary certificate wording about the embalming and the casket contents) in what appears to be a carry-over; the Embassy's full page says the cremation certificate attests that the ashes are sealed in an urn.",
+    "Los Angeles issued two requirements sheets in 2026 (January and May) and the write-up differs from the second in its mailing address; we could not confirm which is current.",
+    "A UK government bereavement guide for the Philippines lists a Bureau of Quarantine permit and a municipal transfer permit. That guide covers sending a British national's remains out of the Philippines, so it is a reverse-direction source and was not used for the checklist."
+  ],
+  "unknowns": [
+    "Whether the Bureau of Quarantine in the Philippines requires a permit or inspection for remains arriving from the US; the only mention found is in the reverse-direction guide.",
+    "Whether a US apostille is needed on the death certificate at each US post.",
+    "Whether Washington's full page lists more than the shortened 2026 checklist (it points to a longer page).",
+    "Whether the Report of Death must be registered before the Consular Mortuary Certificate is issued.",
+    "Page text for this record was read through web-search excerpts; direct page reads were blocked in the research session, so check every requirement against the live page before it is published."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Shipment of Remains - Philippine Embassy, Washington DC",
+      "url": "https://philippineembassy-dc.org/shipment-of-remains/",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 2,
+      "title": "2026 Checklist (Consular Mortuary Certificate) - Philippine Embassy, Washington DC",
+      "url": "https://philippineembassy-dc.org/wp-content/uploads/2026/02/20260226-CMC.pdf",
+      "kind": "official",
+      "dated": "2026"
+    },
+    {
+      "n": 3,
+      "title": "Shipment of Human Remains write-up - Philippine Consulate General, Los Angeles",
+      "url": "https://losangelespcg.org/wp-content/uploads/2026/08/Shipment-of-Human-Remains-write-up.pdf",
+      "kind": "official",
+      "dated": "2026"
+    },
+    {
+      "n": 4,
+      "title": "Shipping of human remains - Philippine Embassy, London",
+      "url": "https://londonpe.dfa.gov.ph/consular-matters/assistance-to-nationals/shipping-human-remains/88-shipping-of-human-remains",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 5,
+      "title": "Shipment of Human Remains - Philippine Embassy, Ottawa",
+      "url": "https://ottawape.dfa.gov.ph/index.php/2016-04-12-08-36-34/2016-04-13-03-10-46/shipment-of-human-remains",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 6,
+      "title": "Shipment of Human Remains - Philippine Embassy, Tehran",
+      "url": "https://tehranpe.dfa.gov.ph/consular-services/miscellaneous/shipment-of-human-remains",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 7,
+      "title": "Philippines: bereavement guide - UK Foreign, Commonwealth and Development Office",
+      "url": "https://www.gov.uk/government/publications/philippines-bereavement-pack/philippines-bereavement-guide",
+      "kind": "reverse_direction",
+      "dated": "unknown"
+    }
+  ]
+}

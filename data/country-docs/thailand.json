@@ -1,0 +1,41 @@
+{
+  "slug": "thailand",
+  "country": "Thailand",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "low",
+  "summary": "We found no confirmed requirements for sending a loved one from the United States to Thailand. Several official Thai pages on bringing remains into Thailand exist but could not be read here.",
+  "checklist": [],
+  "consulate_note": "The Royal Thai Embassy in Washington serves a set of states; its death-certificate page concerns registration for Thai nationals and was not shown to cover transport of remains. Thai consulates general in Los Angeles, Chicago and New York may each cover other states; this was not confirmed.",
+  "conflicts": [],
+  "unknowns": [
+    "Official Thai pages on entry of remains exist: the Thai government criteria for bringing human remains into Thailand, the Royal Thai Embassy Canberra page, and the airport operator's importing page for Bangkok. Only the titles appeared in search; the content was not read, so nothing from them is recorded. Read them when a host that resolves is available.",
+    "Whether the Royal Thai Embassy or a consulate issues a document for entry, and what it requires from a US origin.",
+    "Embalming, container, translation (Thai) and apostille requirements.",
+    "Thai customs and quarantine handling on arrival.",
+    "The Thai export-side customs list and the Thai-embassy death certificate concern a death in Thailand and are not used."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Criteria for bringing human remains into Thailand - thailand.go.th",
+      "url": "https://thailand.go.th/issue-focus-detail/001_01_183?hl=en",
+      "kind": "government",
+      "dated": "unknown"
+    },
+    {
+      "n": 2,
+      "title": "Bringing corpses/human ash into Thailand - Royal Thai Embassy Canberra",
+      "url": "https://canberra.thaiembassy.org/en/content/bringing-corpses-human-ash-into-thailand",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 3,
+      "title": "Importing Human Remains or Ashes - Suvarnabhumi Airport",
+      "url": "https://suvarnabhumi.airportthai.co.th/service/airport-guide/detail/Importing_Human_Remains_or_Ashes_BKK",
+      "kind": "government",
+      "dated": "unknown"
+    }
+  ]
+}

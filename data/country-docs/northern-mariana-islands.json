@@ -1,0 +1,20 @@
+{
+  "slug": "northern-mariana-islands",
+  "country": "Northern Mariana Islands",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "low",
+  "summary": "The Northern Mariana Islands are United States territory, so a shipment there is domestic with no foreign entry steps. We could not source the territory's own burial transit permit rules or what the receiving funeral home needs, so this page has no checklist yet.",
+  "checklist": [],
+  "consulate_note": "Not applicable: this is a domestic shipment and no foreign government is involved.",
+  "conflicts": [],
+  "unknowns": [
+    "The Commonwealth's burial or transit permit regime, and who issues it, was not found. No source was read.",
+    "What the receiving funeral home on Saipan, Tinian or Rota needs before the shipment leaves.",
+    "Whether embalming is required for air shipment into the Commonwealth and the container specification.",
+    "Which death certificate copy accompanies the shipment, and requirements for cremated remains.",
+    "Carrier documentation and station acceptance rules for the territory; TSA known-shipper requirements.",
+    "The research session's search allowance ran out before this record could be researched; every item above is an open question rather than a finding."
+  ],
+  "sources": []
+}

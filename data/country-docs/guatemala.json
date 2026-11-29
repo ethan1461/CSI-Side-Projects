@@ -1,0 +1,166 @@
+{
+  "slug": "guatemala",
+  "country": "Guatemala",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "medium",
+  "summary": "Guatemala asks for a certified death certificate, an embalmer's certificate, a certificate of no communicable disease and a consular transit permit, with the US documents apostilled or legalised and translated into Spanish. The consulate that covers the state of death handles the file, and the receiving funeral home in Guatemala is named before the shipment leaves.",
+  "checklist": [
+    {
+      "item": "Certified death certificate",
+      "detail": "The state-issued certificate, certified, with a Spanish translation and either an apostille or a Guatemalan consular seal.",
+      "who_provides": "issuing US state",
+      "sources": [
+        2,
+        4
+      ]
+    },
+    {
+      "item": "Embalmer's certificate or affidavit",
+      "detail": "Signed by the licensed embalmer, confirming the preparation performed.",
+      "who_provides": "US embalmer",
+      "sources": [
+        2,
+        3
+      ]
+    },
+    {
+      "item": "Certificate of non-communicable disease",
+      "detail": "Confirming the death was not from a communicable disease.",
+      "who_provides": "US funeral home",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "item": "Consular transit permit",
+      "detail": "Issued by the Guatemalan consulate with jurisdiction over the place of death.",
+      "who_provides": "destination consulate",
+      "sources": [
+        2,
+        3
+      ]
+    },
+    {
+      "item": "Letter on funeral home letterhead confirming the container holds only human remains",
+      "detail": "Required by the airline and by Guatemalan customs on arrival.",
+      "who_provides": "US funeral home",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "item": "Flight itinerary and the receiving party's details",
+      "detail": "The consulate and the receiving funeral home are both named before departure.",
+      "who_provides": "CSI",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "item": "Written request from the family, a copy of the requester's DPI, and a copy of the deceased's birth certificate",
+      "detail": "Required where the family applies to the consulate, including for repatriation-fund assistance. The DPI is the Guatemalan national identity document.",
+      "who_provides": "family / next of kin",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "embalming": {
+    "required": true,
+    "detail": "Embalming is required, and Guatemalan guidance asks for it within 24 hours of death where that is possible.",
+    "sources": [
+      2,
+      5
+    ]
+  },
+  "container": {
+    "detail": "A hermetically sealed metal inner liner inside an outer shipping container. Guatemalan guidance published for the opposite direction specifies a sealed metallic box inside a shipping container; treat the same standard as the working assumption for an outbound shipment and confirm with the consulate.",
+    "sources": [
+      2,
+      5
+    ]
+  },
+  "translation": {
+    "required": true,
+    "language": "Spanish",
+    "detail": "US-issued documents are translated into Spanish. Sources differ on whether the translation itself must be apostilled.",
+    "sources": [
+      2,
+      4
+    ]
+  },
+  "legalisation": {
+    "method": "apostille or Guatemalan consular legalisation",
+    "detail": "Guatemala is a party to the Hague Apostille Convention, so an apostille on the US documents is the usual route; some consulates legalise directly instead.",
+    "sources": [
+      2,
+      4
+    ]
+  },
+  "cremated_remains": {
+    "detail": "Guatemala's foreign ministry asks for two documents for cremated remains: the death certificate and the cremation certificate, legalised at a Guatemalan consulate or apostilled.",
+    "sources": [
+      3
+    ]
+  },
+  "consulate_note": "Jurisdiction follows the state where the death occurred, not the family's address or the nearest post; a 2026 secondary guide (source 6) makes the same point and singles out Illinois, Texas and California as states with their own jurisdictions. Guatemalan posts in the US are not uniform in what they ask for. Confirm with the specific consulate before assembling the file.",
+  "conflicts": [
+    "Source 4 states that the death certificate and embalming certificate need apostilled Spanish translations and names a consular mortuary certificate and a notarised next-of-kin letter; no official source we found confirms those, so they are unverified.",
+    "Sources 2 and 4 say the Spanish translation should itself carry an apostille. Guatemala's foreign ministry guidance reached for cremated remains (source 3) speaks only of the death and cremation certificates being apostilled or legalised, and says nothing about translations.",
+    "The sealed metal liner and outer container specification comes from Guatemalan guidance for remains leaving Guatemala, not entering it (source 5). A 2026 secondary summary also describes a sealed metal casket required by Guatemalan customs, but names no official source for it.",
+    "Source 5 (US embassy, reverse direction) treats embalming as required for exporting remains from Guatemala; the Guatemalan-side requirement for incoming remains is stated only by secondary sources 2 and 4."
+  ],
+  "unknowns": [
+    "Whether a separate consular mortuary certificate is still issued, and by which posts.",
+    "Whether each Guatemalan post in the US publishes its own checklist, and where those differ.",
+    "Whether a Spanish translation must itself be apostilled or only the underlying document.",
+    "Whether the consulate's transit permit carries a condition tied to the deceased holding a DPI or passport; one secondary summary says it does, no official page found says so.",
+    "No Guatemalan government page was found that states the requirements for a non-cremated shipment from the US; the checklist rests on a consular appointment site (source 2) and corroborating secondary guides. Guatemala's health ministry (MSPAS) license for transferring remains abroad is an outbound-from-Guatemala permit and was not used.",
+    "Page text for this record was read through web-search excerpts; direct page reads were blocked in the research session, so check every requirement against the live page before it is published."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Repatriacion de cadaveres (service 688) - tramites.gob.gt, Government of Guatemala",
+      "url": "https://tramites.gob.gt/",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 2,
+      "title": "Repatriation of bodies from the United States to Guatemala",
+      "url": "https://citasconsuladodeguatemala.us/en/tramites/repatriacion-de-cuerpos-de-estados-unidos-a-guatemala/",
+      "kind": "secondary",
+      "dated": "2026"
+    },
+    {
+      "n": 3,
+      "title": "Bringing a Loved One's Ashes to Guatemala: the MINEX documents",
+      "url": "https://livinginguatemala.com/guides/bringing-ashes-to-guatemala",
+      "kind": "secondary",
+      "dated": "2026"
+    },
+    {
+      "n": 4,
+      "title": "How To Ship Human Remains Internationally",
+      "url": "https://bronxfuneralhome.com/blog/international-remains-transport/",
+      "kind": "secondary",
+      "dated": "unknown"
+    },
+    {
+      "n": 5,
+      "title": "Disposition of Remains - U.S. Embassy in Guatemala",
+      "url": "https://gt.usembassy.gov/disposition-of-remains-2/",
+      "kind": "reverse_direction",
+      "dated": "2024"
+    },
+    {
+      "n": 6,
+      "title": "Repatriation of Remains: Sending a Guatemalan's Body Home from the USA (2026 Guide) - Living in Guatemala",
+      "url": "https://livinginguatemala.com/consulates/repatriation-of-remains-to-guatemala/",
+      "kind": "secondary",
+      "dated": "2026"
+    }
+  ]
+}

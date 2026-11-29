@@ -1,0 +1,119 @@
+{
+  "slug": "germany",
+  "country": "Germany",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "medium",
+  "summary": "Germany's missions in the US issue a Leichenpass (body transport pass) once the funeral home supplies a certified death certificate, a burial or transfer permit, confirmation of embalming and confirmation that the deceased is in a zinc-lined casket. A German funeral home is needed on the receiving end for a casket; cremated remains need an urn certificate but no German funeral home.",
+  "checklist": [
+    {
+      "item": "Certified copy of the death certificate",
+      "detail": "Listed first among the documents the funeral home submits to the German mission.",
+      "who_provides": "issuing US state",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Burial permit or transfer permit",
+      "detail": "German text: Bestattungserlaubnis or Ueberfuehrungsgenehmigung. Which US authority issues it for a shipment leaving the US is not stated on the pages found.",
+      "who_provides": "unknown",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Confirmation of proper embalming",
+      "detail": "A statement that embalming was properly carried out.",
+      "who_provides": "US funeral home",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Confirmation that the deceased is in a zinc-lined casket",
+      "detail": "German text: Zinksarg. A municipal German form refers to Article 3 of the 1937 Berlin Agreement for casket sealing.",
+      "who_provides": "US funeral home",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "item": "Leichenpass (body transport pass)",
+      "detail": "Issued by the German mission with jurisdiction over the place of death.",
+      "who_provides": "destination consulate",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Name of the receiving funeral home in Germany",
+      "detail": "The mission asks to be told the German funeral home as early as possible. A casket needs a German funeral home; an urn does not.",
+      "who_provides": "CSI",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "embalming": {
+    "required": true,
+    "detail": "Confirmation of proper embalming is on the document list.",
+    "sources": [
+      1
+    ]
+  },
+  "container": {
+    "detail": "A zinc-lined casket (Zinksarg). For air transport the 1937 Berlin Agreement on international transport of the deceased is cited as setting additional requirements.",
+    "sources": [
+      1,
+      2
+    ]
+  },
+  "legalisation": {
+    "method": "not confirmed; the mission issues the Leichenpass directly",
+    "detail": "The pages found do not say whether the US death certificate needs an apostille. The mission issues the transport pass itself.",
+    "sources": [
+      1
+    ]
+  },
+  "cremated_remains": {
+    "detail": "German missions issue an urn certificate (Urnenbescheinigung). A German funeral home is not required to receive an urn. Caskets and urns are exempt from import duty under the German customs exemption ordinance.",
+    "sources": [
+      1
+    ]
+  },
+  "consulate_note": "The Leichenpass comes from the German mission whose district covers the place of death. We did not retrieve the state-by-state jurisdiction list, and did not test whether posts differ in practice.",
+  "conflicts": [
+    "Italian foreign ministry material (source 3) indicates the United States is not on its list of Berlin Agreement parties, while German guidance (source 1) cites the Agreement for air transport; whether Germany applies it to a US-origin shipment was not resolved."
+  ],
+  "unknowns": [
+    "Whether the German mission requires the US death certificate to be apostilled or translated.",
+    "Which US authority issues the burial or transfer permit the mission asks for.",
+    "Whether any German state imposes extra conditions at the receiving end.",
+    "The page date: the German foreign office pages found appear to be from about 2020 to 2022 and should be re-checked."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Corpse and urn transport - German Missions in the United States",
+      "url": "https://germany.info/us-en/service/08-documents-certificationsandapostille/corpse-urn-transport-904246",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 2,
+      "title": "Einsargung (casket sealing) form - City of Dortmund",
+      "url": "https://www.dortmund.de/dortmund/projekte/rathaus/verwaltung/friedhoefe-dortmund/downloads/lp-einsargung-englisch_formular.pdf",
+      "kind": "government",
+      "dated": "unknown"
+    },
+    {
+      "n": 3,
+      "title": "Rimpatri di salme o ceneri - Consolato d'Italia a Filadelfia (lists Berlin Agreement parties)",
+      "url": "https://consfiladelfia.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-italiano/assistenza-ai-cittadini-allestero/rimpatri-di-salme-o-ceneri/",
+      "kind": "official",
+      "dated": "unknown"
+    }
+  ]
+}

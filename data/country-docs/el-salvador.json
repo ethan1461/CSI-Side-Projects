@@ -1,0 +1,117 @@
+{
+  "slug": "el-salvador",
+  "country": "El Salvador",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "low",
+  "summary": "We could not find a Salvadoran government page that lists the documents for sending a loved one from the US. Guides describe a death certificate, an embalming or cremation certificate, a consular transfer permit and a health ministry permit, but they are not official and do not agree, so confirm everything with the consulate before relying on this list.",
+  "checklist": [
+    {
+      "item": "Death certificate",
+      "detail": "Guides list the certificate from the treating hospital or physician together with the local civil registry certificate.",
+      "who_provides": "issuing US state",
+      "sources": [
+        2,
+        3
+      ]
+    },
+    {
+      "item": "Embalming certificate or cremation certificate",
+      "detail": "Listed in a funeral home guide as part of the file.",
+      "who_provides": "US embalmer",
+      "sources": [
+        4
+      ]
+    },
+    {
+      "item": "Transfer permit issued by the Salvadoran consulate",
+      "detail": "A funeral home guide says the consulate issues the transfer permit. The foreign ministry says it contacts the embassy or consulate that covers the place of death to carry out the procedures.",
+      "who_provides": "destination consulate",
+      "sources": [
+        1,
+        4
+      ]
+    },
+    {
+      "item": "Export permit from El Salvador's Ministry of Health",
+      "detail": "A 2026 news guide lists it. The name suggests a permit for remains leaving El Salvador, so it may not apply to an arrival; see conflicts.",
+      "who_provides": "unknown",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "item": "Receiving funeral home in El Salvador and flight details",
+      "detail": "The guide asks for the receiving funeral home's details and the airline, flight number and schedule.",
+      "who_provides": "CSI",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "embalming": {
+    "required": true,
+    "detail": "The file includes an embalming or cremation certificate, so the person is either embalmed or cremated. No Salvadoran source reviewed states a separate embalming standard.",
+    "sources": [
+      4
+    ]
+  },
+  "legalisation": {
+    "method": "unconfirmed",
+    "detail": "No source reviewed states whether the US documents need an apostille or consular legalisation. The foreign ministry's contact is with the consulate that covers the place of death.",
+    "sources": [
+      1
+    ]
+  },
+  "consulate_note": "The Salvadoran foreign ministry routes a request to the embassy or consulate that covers where the death occurred, and a news report says the same. Posts' individual checklists were not found. Confirm with the consulate covering the place of death.",
+  "conflicts": [
+    "A 2026 news guide (source 2) lists an export permit from El Salvador's Ministry of Health. 'Export' normally means leaving El Salvador, and the Ministry's own service sheet (source 5) covers transfers of remains within or out of the country. Whether any Salvadoran health permit applies to remains arriving from the US is unresolved.",
+    "Guides describe the same file differently: the news guide lists a death certificate, export permit, funeral home and flight details, while the funeral home guide lists a consular transfer permit and an embalming or cremation certificate. Neither is an official checklist."
+  ],
+  "unknowns": [
+    "Which documents the Salvadoran consulates actually require; no consulate checklist was found.",
+    "Whether the documents need an apostille, a Spanish translation or consular legalisation.",
+    "Container and sealing standard for the casket.",
+    "Whether the Ministry of Health issues an import authorisation, and its form.",
+    "Some guides also list a copy of the deceased's birth certificate and identity document; which source or post requires them was not confirmed.",
+    "Cremated remains documentation.",
+    "Page text for this record was read through web-search excerpts; direct page reads were blocked in the research session, so check every requirement against the live page before it is published."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Cancillería informa sobre el apoyo y las gestiones que realiza en atención a solicitudes de repatriación de salvadoreños fallecidos en el exterior - Ministerio de Relaciones Exteriores de El Salvador",
+      "url": "https://rree.gob.sv/cancilleria-informa-sobre-el-apoyo-y-las-gestiones-que-realiza-en-atencion-a-solicitudes-de-repatriacion-de-salvadorenos-fallecidos-en-el-exterior/",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 2,
+      "title": "Cómo repatriar a El Salvador a un familiar fallecido en Estados Unidos - elsalvador.com",
+      "url": "https://www.elsalvador.com/noticias/nacional/repatriar-familiar-a-el-salvador/1296047/2026/",
+      "kind": "secondary",
+      "dated": "2026"
+    },
+    {
+      "n": 3,
+      "title": "Cómo repatriar un cuerpo de Estados Unidos a El Salvador - consuladodelsalvador.com",
+      "url": "https://consuladodelsalvador.com/tramites/repatriar-cuerpo/",
+      "kind": "secondary",
+      "dated": "unknown"
+    },
+    {
+      "n": 4,
+      "title": "Guía paso a paso: Repatriación de restos a El Salvador - Funerales El Perdón",
+      "url": "https://funeraleselperdon.com/guia-paso-a-paso-repatriacion-de-restos-a-el-salvador/",
+      "kind": "secondary",
+      "dated": "unknown"
+    },
+    {
+      "n": 5,
+      "title": "Autorización para exhumar, trasladar o cremar - Ministerio de Salud de El Salvador (transparencia)",
+      "url": "https://www.transparencia.gob.sv/institutions/minsal/services/4638.pdf",
+      "kind": "reverse_direction",
+      "dated": "2016"
+    }
+  ]
+}

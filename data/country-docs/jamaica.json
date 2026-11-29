@@ -1,0 +1,141 @@
+{
+  "slug": "jamaica",
+  "country": "Jamaica",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "medium",
+  "summary": "Jamaica admits a shipment on a transit permit that a registered Jamaican funeral home with a licensed embalmer obtains from the health authority before arrival, with the death certificate, an embalming certificate, a sealed-casket statement and a certificate that the death was not from a communicable disease. A January 2026 report says Jamaica Customs now also requires the permit, so the current process should be confirmed.",
+  "checklist": [
+    {
+      "item": "Death certificate or post-mortem report",
+      "detail": "Must travel with the person to Jamaica, with the transit permit.",
+      "who_provides": "issuing US state",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "item": "Transit permit for bringing the deceased into Jamaica",
+      "detail": "Only registered funeral homes with a licensed embalmer obtain it, from the Medical Officer (Health) of the parish of entry, before arrival. A shipment that arrives without it is held by Customs until it is issued. The permit shows the deceased's name and age.",
+      "who_provides": "unknown",
+      "sources": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "item": "Embalming certificate",
+      "detail": "States how the person was prepared and that the coffin contains only that person.",
+      "who_provides": "US embalmer",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "item": "Sealed-casket statement, or a lead coffin where the death was from a communicable disease",
+      "detail": "Listed with the embalming certificate by the Ottawa High Commission.",
+      "who_provides": "US funeral home",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "item": "Certificate from the originating health authority that death was not due to a communicable disease",
+      "detail": "Toronto's consulate lists it as required.",
+      "who_provides": "issuing US state",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "item": "Identification of the deceased",
+      "detail": "A copy of the birth certificate, death record or passport is listed with the permit application.",
+      "who_provides": "family / next of kin",
+      "sources": [
+        3,
+        5
+      ]
+    },
+    {
+      "item": "Flight itinerary",
+      "detail": "A January 2026 newspaper report on the Customs requirement adds the flight itinerary.",
+      "who_provides": "CSI",
+      "sources": [
+        4
+      ]
+    }
+  ],
+  "embalming": {
+    "required": true,
+    "detail": "The Ottawa High Commission lists an embalming certificate, and the Toronto consulate says only registered funeral homes with a licensed embalmer receive transit permits.",
+    "sources": [
+      2,
+      3
+    ]
+  },
+  "container": {
+    "detail": "A sealed casket, with a lead coffin where the death was from a communicable disease.",
+    "sources": [
+      2
+    ]
+  },
+  "cremated_remains": {
+    "detail": "A death certificate or post-mortem report, a cremation certificate and a transit permit. The Ministry of Health's guideline says the clearance permit for ashes can be obtained before or after arrival.",
+    "sources": [
+      2,
+      3,
+      5
+    ]
+  },
+  "consulate_note": "These requirements come from Jamaica's Ministry of Foreign Affairs and its missions in Ottawa and Toronto and the Ministry of Health guideline published by the Miami Consulate General; the Miami page was not read directly. Jamaica's import permit is issued in Jamaica, so the Jamaican consulate in the US advises but does not issue it.",
+  "conflicts": [
+    "The Ministry of Health guideline (2018) names the Medical Officer (Health) of the parish of entry as the permit issuer; the Toronto consulate names the health departments of Kingston and St Andrew or St James; a January 2026 newspaper report says the Jamaica Customs Agency requires the permit. These are probably the same permit seen from different angles but the issuing body should be confirmed.",
+    "Sources give different permit fees, and the 2026 report differs from the consulate figures. No fee is published in this record."
+  ],
+  "unknowns": [
+    "Whether the US documents need an apostille, and whether a Jamaican official asks to see one; no source reviewed mentions it.",
+    "Whether a translation is needed; Jamaica is English-speaking and no source mentions one.",
+    "The Ministry of Health guideline is dated 2018, so the current form and process should be confirmed with the Miami Consulate General.",
+    "Whether the Customs requirement reported in January 2026 changes who issues the permit.",
+    "Page text for this record was read through web-search excerpts; direct page reads were blocked in the research session, so check every requirement against the live page before it is published."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Transportation of Human Remains to Jamaica - Ministry of Foreign Affairs and Foreign Trade, Jamaica",
+      "url": "https://mfaft.gov.jm/site/transportation-of-human-remains-to-jamaica/",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 2,
+      "title": "Shipping Human Remains - Jamaican High Commission, Ottawa",
+      "url": "https://missions.mfaft.gov.jm/jhcottawa/shipping-human-remains/",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 3,
+      "title": "Transportation of Human Remains - Consulate General of Jamaica, Toronto",
+      "url": "https://jcgtoronto.ca/transportation-of-human-remains-2/",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 4,
+      "title": "Transit permit needed for importation of bodies and ashes, says health authorities - Jamaica Observer",
+      "url": "https://www.jamaicaobserver.com/2026/01/22/transit-permit-needed-importation-bodies-ashes-says-health-authorities/",
+      "kind": "secondary",
+      "dated": "2026"
+    },
+    {
+      "n": 5,
+      "title": "Guidelines for the importation of Human Remains - Consulate General of Jamaica, Miami (Ministry of Health)",
+      "url": "https://congenmiami.mfaft.gov.jm/pdf/Guidelines-for-the-importation-of-Human-Remains.pdf",
+      "kind": "official",
+      "dated": "2018"
+    }
+  ]
+}

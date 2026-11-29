@@ -1,0 +1,30 @@
+{
+  "slug": "portugal",
+  "country": "Portugal",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "low",
+  "summary": "We could not find any published Portuguese requirements for receiving a loved one from the United States. Portuguese law points to the applicable international agreement, which does not cover a US origin, so the documents must be confirmed directly with the Portuguese consulate with jurisdiction.",
+  "checklist": [],
+  "container": {
+    "detail": "Portuguese law bars lead coffins and allows only zinc sheet for metal coffins. This is the general rule for coffins made in Portugal; we did not find it stated as a condition for a shipment arriving from the US.",
+    "sources": [2]
+  },
+  "consulate_note": "Portugal has consulates general in New York, Newark, Boston and San Francisco, among other posts, per an older bilateral protocol we saw; that list may be out of date. We found no consulate page on receiving the deceased from the US.",
+  "conflicts": [
+    "Strasbourg question: Decreto-Lei 411/98 says transport into Portugal of a person who died abroad is governed by the applicable international agreement. Portugal is a party to the 1973 Strasbourg Agreement, but the United States is not, so the Strasbourg mortuary pass (livre-transito mortuario) does not apply to a US shipment. What Portugal asks for in its place is not published in anything we found; any list that applies the Strasbourg standard here would be by analogy only.",
+    "The Portuguese government guide on repatriating remains concerns transfers to another EU member state from Portugal, the opposite direction, and is not used as authority."
+  ],
+  "unknowns": [
+    "Every required document: death certificate form, embalming certificate, permit or licence issued by a Portuguese consulate or health authority.",
+    "Whether the Directorate-General of Health or the municipality of burial must authorise entry.",
+    "Whether documents need an apostille and a Portuguese translation, and which US posts legalise.",
+    "Coffin standard and embalming requirement for a US origin.",
+    "Which Portuguese consulate covers which US states.",
+    "The full text of the cited pages could not be opened in this research session (the fetch tool could not reach foreign government hosts); entries reflect search excerpts. Re-read each source in full before publication."
+  ],
+  "sources": [
+    {"n": 1, "title": "Repatriamento dos restos mortais para outro Estado-Membro - gov.pt", "url": "https://www.gov.pt/guias/repatriamento-dos-restos-mortais-para-outro-estado-membro", "kind": "reverse_direction", "dated": "unknown"},
+    {"n": 2, "title": "Decreto-Lei n. 411/98, de 30 de Dezembro de 1998 - vLex Portugal", "url": "https://vlex.pt/vid/decreto-lei-dezembro-33203643", "kind": "secondary", "dated": "1998"}
+  ]
+}

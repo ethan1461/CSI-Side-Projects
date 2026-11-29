@@ -1,0 +1,139 @@
+{
+  "slug": "hungary",
+  "country": "Hungary",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "high",
+  "summary": "Hungary's consulates in the United States issue a permit for the shipment of human remains against a funeral director's certificate, a Hungarian cemetery's confirmation, the itinerary, a Hungarian contact person, a medical examiner's letter that death was not contagious, and the death certificate. The loved one travels in a double casket with an airtight metal inner casket.",
+  "checklist": [
+    {
+      "item": "Funeral director's certificate",
+      "detail": "Certifies the preparation and packing of the double casket.",
+      "who_provides": "US funeral home",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "item": "Confirmation from a Hungarian cemetery that it will receive the deceased",
+      "detail": "A receipt or confirmation from the cemetery in Hungary.",
+      "who_provides": "family / next of kin",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "item": "Itinerary with the Hungarian point of entry",
+      "detail": "Flight and entry point into Hungary.",
+      "who_provides": "US funeral home",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "item": "Contact person in Hungary",
+      "detail": "Name and contact details.",
+      "who_provides": "family / next of kin",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "item": "Medical examiner's letter that the cause of death was not contagious",
+      "detail": "Listed by the Washington page. One Hungarian mission page seen in the results omits it.",
+      "who_provides": "US funeral home",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "item": "Death certificate",
+      "detail": "Issued by the US state.",
+      "who_provides": "issuing US state",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "item": "Consular permit for shipment of human remains",
+      "detail": "The consulate's permit, issued once the file is accepted. Mail applications need a money order payable to the mission and a stamped self-addressed envelope sent by certified mail; a fee applies.",
+      "who_provides": "destination consulate",
+      "sources": [
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "embalming": {
+    "required": null,
+    "detail": "The Washington page, as read through extracts, calls for treatment of the body with a sublimate solution and a funeral director's certificate of preparation. It does not use the word embalming in the extract. Confirm what the consulate accepts as proof.",
+    "sources": [
+      1,
+      2
+    ]
+  },
+  "container": {
+    "detail": "A double casket: an inner casket of sheet metal (lead or zinc), firm and entirely airtight, with absorbent material such as sawdust on the bottom, inside an outer wooden coffin with strong bolted-on handles. No flowers or objects travel with the deceased.",
+    "sources": [
+      1,
+      2
+    ]
+  },
+  "legalisation": {
+    "method": "not specified; consular permit",
+    "detail": "The extracts list the death certificate without an apostille or Hungarian translation requirement. Hungary's own authentication page was not read.",
+    "sources": [
+      1,
+      2
+    ]
+  },
+  "cremated_remains": {
+    "detail": "No special requirements and no permit from Hungary's missions; the urn must be sealed and may travel as carry-on. The missions advise contacting the airline in advance.",
+    "sources": [
+      1,
+      2
+    ]
+  },
+  "consulate_note": "Hungary has an embassy in Washington and consulates general in New York and Los Angeles; all three publish the same permit list in the extracts. We did not map jurisdiction by state, so confirm which mission covers the place of death.",
+  "conflicts": [
+    "The Washington death page includes a medical examiner's letter among the permit documents, while another Hungarian mission page seen in the results does not; the New York page matches Washington.",
+    "Hungarian missions in the UK publish a 'laissez-passer for a corpse'. That is the Strasbourg Agreement document for a party country of origin; the US is not a party and the US posts publish a consular permit instead, so we have not used the laissez-passer pages."
+  ],
+  "unknowns": [
+    "Whether the consulate wants embalming specifically or accepts the sublimate treatment and director's certificate alone.",
+    "Whether the US death certificate needs an apostille or translation.",
+    "Jurisdiction by US state.",
+    "Any Hungarian customs or health requirement on arrival.",
+    "Extract-only reading; the live pages should be re-checked."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Death - Embassy of Hungary, Washington",
+      "url": "https://washington.mfa.gov.hu/en/death",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 2,
+      "title": "Shipment of human remains to Hungary - Consulate General of Hungary, New York",
+      "url": "https://newyork.mfa.gov.hu/en/shipment-of-human-remains-to-hungary",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 3,
+      "title": "Shipment of human remains to Hungary - Consulate General of Hungary, Los Angeles",
+      "url": "https://losangeles.mfa.gov.hu/en/shipment-of-human-remains-to-hungary",
+      "kind": "official",
+      "dated": "unknown"
+    }
+  ]
+}

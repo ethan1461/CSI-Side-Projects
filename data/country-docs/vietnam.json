@@ -1,0 +1,63 @@
+{
+  "slug": "vietnam",
+  "country": "Vietnam",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "medium",
+  "summary": "Vietnam's embassy and San Francisco consulate issue a permit to transport the deceased to Viet Nam, on an application form with a copy of the death certificate, the deceased's passport or green card, and the local health department's burial or transit permit. Coffin standards are not published for the US posts, so the zinc-lined, wood-cased standard from another Vietnamese mission is a working assumption only.",
+  "checklist": [
+    {
+      "item": "Application for a permit to transport the deceased to Viet Nam (Form M01; Form M03 for ashes)",
+      "detail": "The San Francisco consulate says a family member in Viet Nam completes the form, has it endorsed by the local authorities there, and sends it back to the applicant in the US.",
+      "who_provides": "family / next of kin",
+      "sources": [2]
+    },
+    {
+      "item": "Copy of the death certificate",
+      "detail": "The Washington embassy's page lists a photocopy; a later version of the page asks for a certified photocopy, so supply a certified copy.",
+      "who_provides": "issuing US state",
+      "sources": [1, 2]
+    },
+    {
+      "item": "Copy of the deceased's passport or green card",
+      "detail": "A certified photocopy in the later version of the embassy's page.",
+      "who_provides": "family / next of kin",
+      "sources": [1]
+    },
+    {
+      "item": "Copy of the burial or transit permit issued by the local (state or county) Department of Health",
+      "detail": "Listed on the embassy's permit page.",
+      "who_provides": "issuing US state",
+      "sources": [1]
+    },
+    {
+      "item": "Certificate of cremation (ashes only)",
+      "detail": "A certified photocopy is listed for cremated remains in the later version of the embassy page.",
+      "who_provides": "US funeral home",
+      "sources": [1]
+    }
+  ],
+  "container": {
+    "detail": "The Vietnamese embassy in New Delhi describes a zinc-protected coffin lined with PVC sheeting and absorbent material, inside an outer wooden case that is sealed by the security and health authorities. This is a Vietnamese mission's statement for a different origin country; no US post's coffin standard was found. A third-party guide describes a zinc container or zinc-lined coffin packed in a wooden transport box.",
+    "sources": [3, 4]
+  },
+  "consulate_note": "The Embassy of Viet Nam in Washington and the Consulate General in San Francisco each publish a permit page, and Vietnam also has a consulate in Houston, for which we found nothing. The two pages we read differ in wording (photocopy versus certified photocopy). The San Francisco heading refers to the deceased being of Vietnamese origin, so it is unclear how a deceased of another background is handled.",
+  "conflicts": [
+    "Two versions of the Washington embassy's permit page differ: one asks for a photocopy of the death certificate, the later one for a certified photocopy, plus a certificate of cremation for ashes.",
+    "The coffin standard comes from the Vietnamese embassy in New Delhi and a Russia-to-Vietnam guide, not from a US post.",
+    "An English translation requirement appears in US import rules for remains entering the United States; that is the opposite direction and says nothing about Vietnamese translation."
+  ],
+  "unknowns": [
+    "Whether embalming is required by Vietnam (a funeral-industry insurer's guide says an embalming certificate where the destination requires one).",
+    "Whether the US death certificate must be translated into Vietnamese and legalised or apostilled.",
+    "Whether the Houston consulate publishes its own list.",
+    "Whether a Vietnamese health authority issues a separate import approval at the airport of arrival.",
+    "The full text of the cited pages could not be opened in this research session (the fetch tool could not reach foreign government hosts); entries reflect search excerpts, and the San Francisco list showed numbering gaps so items may be missing. Re-read each source in full before publication."
+  ],
+  "sources": [
+    {"n": 1, "title": "Permit to transport remains and dead bodies to Vietnam - Embassy of Viet Nam in the United States", "url": "https://vietnamembassy-usa.org/consular/permit-transport-remains-and-dead-bodies-vietnam", "kind": "official", "dated": "unknown"},
+    {"n": 2, "title": "Permit for the transportation of human ashes (remains) to Viet Nam - Consulate General of Viet Nam, San Francisco", "url": "https://vietnamconsulate-sf.org/?p=248", "kind": "official", "dated": "unknown"},
+    {"n": 3, "title": "Cremated remains / dead body to Vietnam - Embassy of Viet Nam, New Delhi", "url": "https://vietnamembassydelhi.in/cremated-remains-dead-body-to-vietnam/", "kind": "official", "dated": "unknown"},
+    {"n": 4, "title": "Repatriation of the body from Russia to Vietnam - Ritual.ru", "url": "https://en.ritual.ru/articles/repatriation-of-the-body-from-russia-to-vietnam", "kind": "secondary", "dated": "unknown"}
+  ]
+}

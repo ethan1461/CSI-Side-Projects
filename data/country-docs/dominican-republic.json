@@ -1,0 +1,134 @@
+{
+  "slug": "dominican-republic",
+  "country": "Dominican Republic",
+  "direction": "us_export",
+  "researched_on": "2026-11-29",
+  "confidence": "medium",
+  "summary": "Dominican consulates in the US ask for the death certificate, the burial transit permit, a certificate of no communicable disease and an embalming or cremation certificate, each apostilled, with the casket hermetically sealed. The posts publish slightly different lists, so confirm with the consulate that covers the place of death.",
+  "checklist": [
+    {
+      "item": "Death certificate, original, apostilled",
+      "detail": "Chicago and Los Angeles both list the original death certificate with an apostille.",
+      "who_provides": "issuing US state",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "item": "Burial transit permit, apostilled",
+      "detail": "Chicago calls it the burial transfer permit; Los Angeles lists a transit permit. Both ask for the apostille.",
+      "who_provides": "issuing US state",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "item": "Certificate that death was not from a communicable disease",
+      "detail": "Los Angeles says the funeral home writes and delivers the letter; Chicago lists it as a certificate. Los Angeles asks for it to be apostilled.",
+      "who_provides": "US funeral home",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "item": "Embalming certificate (or cremation certificate for ashes)",
+      "detail": "Chicago lists an embalming or cremation certificate and asks for an apostille on each document.",
+      "who_provides": "US embalmer",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Copy of the passport",
+      "detail": "Chicago asks for a passport copy; the page does not say whose, so confirm with the post.",
+      "who_provides": "family / next of kin",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "item": "Consular fee payment",
+      "detail": "Chicago and Los Angeles each take a consular fee by money order or certified cheque. The amount is not published in this record.",
+      "who_provides": "US funeral home",
+      "sources": [
+        1,
+        2
+      ]
+    }
+  ],
+  "embalming": {
+    "required": true,
+    "detail": "An embalming certificate or a cremation certificate is part of the file at Chicago, so the person is either embalmed or cremated. A Dominican newspaper guide lists an embalming report as a usual requirement.",
+    "sources": [
+      1,
+      4
+    ]
+  },
+  "container": {
+    "detail": "Chicago requires the casket to be hermetically sealed.",
+    "sources": [
+      1
+    ]
+  },
+  "legalisation": {
+    "method": "apostille",
+    "detail": "Chicago and Los Angeles ask for an apostille on each document. Chicago names the Secretary of State of the issuing state as the authority.",
+    "sources": [
+      1,
+      2
+    ]
+  },
+  "cremated_remains": {
+    "detail": "New York's Consulate General lists the original death certificate from the New York City health department and a copy of the cremation certificate, both apostilled. Chicago lists a cremation certificate in place of the embalming certificate.",
+    "sources": [
+      3,
+      1
+    ]
+  },
+  "consulate_note": "Dominican posts in the US publish different lists: Chicago and Los Angeles name the same core documents but differ on the passport copy, the letter of no contagion and how the fee is paid. Which consulate has jurisdiction over which states was not mapped here; confirm with the post covering the place of death.",
+  "conflicts": [
+    "Chicago names the Secretary of State of the issuing state as the apostille authority, while the New York Consulate General's page says documents must be apostilled by the US Department of State. A state-issued death certificate is normally apostilled by the state, so the New York wording may be a simplification, but we could not confirm it.",
+    "Los Angeles asks that the letter of no contagion itself be apostilled; Chicago lists it as a certificate and applies the apostille to every document. Whether the letter is a state or funeral home document differs between the two."
+  ],
+  "unknowns": [
+    "Whether the Dominican consulate requires a Spanish translation. New York has a translations service page listing these documents, which suggests the consulate arranges translation, but no page states the requirement.",
+    "Which Dominican health authority approves entry at the airport and what it asks for; no Dominican Ministry of Public Health source was found.",
+    "Whether the New York Consulate General's list for a full shipment (as opposed to ashes) matches Chicago and Los Angeles; only the ashes page was found.",
+    "Jurisdiction of each Dominican post by US state.",
+    "Miami, Orlando and Boston lists were not found.",
+    "Page text for this record was read through web-search excerpts; direct page reads were blocked in the research session, so check every requirement against the live page before it is published."
+  ],
+  "sources": [
+    {
+      "n": 1,
+      "title": "Requisitos Repatriación de Restos Humanos - Consulado General de la República Dominicana en Chicago",
+      "url": "https://consuladordchicago.com/repatriacion-de-restos-humanos/",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 2,
+      "title": "Servicios Funerarios - Consulado de la República Dominicana (Oeste)",
+      "url": "https://consulatedrwest.gob.do/en/servicios/servicios-funerarios",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 3,
+      "title": "Traducciones - Consulado General de la República Dominicana en New York",
+      "url": "https://usa.mirex.gob.do/consular/new-york/traducciones/",
+      "kind": "official",
+      "dated": "unknown"
+    },
+    {
+      "n": 4,
+      "title": "¿Cómo traer un cadáver de otro país a República Dominicana? - Listín Diario",
+      "url": "https://listindiario.com/la-republica/20240127/llevar-cadaver-pais-republica-dominicana_792922.html",
+      "kind": "secondary",
+      "dated": "2024"
+    }
+  ]
+}

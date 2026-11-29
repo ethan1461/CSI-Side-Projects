@@ -1,13 +1,13 @@
 # Repatriation from the United States to Nigeria
 
 > **Meta title:** Repatriation from the United States to Nigeria | Cargo Sales International
-> **Meta description:** The 9 documents needed to ship a loved one from the US to Nigeria, and who produces each. Cargo Sales International has carried 459 loved ones there. No booking fee.
+> **Meta description:** The 9 documents needed to ship a loved one from the US to Nigeria, and who produces each. Cargo Sales International has carried loved ones there since 2022. No booking fee.
 > **URL:** /repatriation/nigeria/
 > **Index:** yes
 
 When a family needs someone brought home to Nigeria, the arrangements fall to you: the consulate, the paperwork, the airline, the timing. We have made those arrangements on this route many times, and we make them with you rather than handing you a form and a phone number.
 
-Cargo Sales International has carried **459 loved ones** to Nigeria between 2022 and 2026.
+Cargo Sales International has been carrying loved ones to Nigeria **since 2022**.
 
 ## What you need to ship a loved one from the US to Nigeria
 
@@ -51,18 +51,6 @@ Nigeria's consulates in Atlanta and New York and the embassy in Washington each 
 - [Burial Transit Permit - Embassy of Nigeria, Washington DC](https://washingtondc.foreignaffairs.gov.ng/documents/burial-transit-permit/)
 - [Permit Letter to Ship Human Remains - Consulate General of Nigeria, New York](https://nigeriaconsulatenewyork.org/consular-services/permit-letter-to-ship-human-remains-to-nigeria/)
 
-## Our record on this route
-
-| Year | Loved ones carried |
-| --- | --- |
-| 2022 | 54 |
-| 2023 | 85 |
-| 2024 | 87 |
-| 2025 | 126 |
-| 2026 | 107 |
-
-*From Cargo Sales International's own shipment records. Counts are of completed bookings by year of travel.*
-
 ## Shipping human remains from the United States to Nigeria
 
 **Consular documentation.** Authorisations, apostilles, translations and the certified paperwork the destination requires. This is usually the part that decides the timing, and it is the part we are known for.
@@ -87,7 +75,7 @@ We collect from funeral homes in Miami, Houston and Los Angeles.
 
 **Have you shipped to Nigeria before?**
 
-Yes — 459 times since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
+Yes, regularly, and since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
 
 **How soon can you move someone to Nigeria?**
 

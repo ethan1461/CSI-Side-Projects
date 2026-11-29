@@ -1,13 +1,13 @@
 # Repatriation from the United States to Australia
 
 > **Meta title:** Repatriation from the United States to Australia | Cargo Sales International
-> **Meta description:** The 4 documents needed to ship a loved one from the US to Australia, and who produces each. Cargo Sales International has carried 34 loved ones there. No booking fee.
+> **Meta description:** The 4 documents needed to ship a loved one from the US to Australia, and who produces each. Cargo Sales International has carried loved ones there since 2022. No booking fee.
 > **URL:** /repatriation/australia/
 > **Index:** yes
 
 When a family needs someone brought home to Australia, the arrangements fall to you: the consulate, the paperwork, the airline, the timing. We have made those arrangements on this route many times, and we make them with you rather than handing you a form and a phone number.
 
-Cargo Sales International has carried **34 loved ones** to Australia between 2022 and 2026.
+Cargo Sales International has been carrying loved ones to Australia **since 2022**.
 
 ## What you need to ship a loved one from the US to Australia
 
@@ -41,18 +41,6 @@ Australia has no consular legalisation step in the sources found; the controls a
 - [Importing human remains or ashes - Australian Border Force](https://www.abf.gov.au/importing-exporting-and-manufacturing/importing/how-to-import/types-of-imports/importing-human-remains-ashes)
 - [Human health - Department of Agriculture, Fisheries and Forestry, advice to travellers](https://www.agriculture.gov.au/biosecurity-trade/travelling/to-australia/advice-to-travellers/human-health)
 
-## Our record on this route
-
-| Year | Loved ones carried |
-| --- | --- |
-| 2022 | 3 |
-| 2023 | 8 |
-| 2024 | 3 |
-| 2025 | 5 |
-| 2026 | 15 |
-
-*From Cargo Sales International's own shipment records. Counts are of completed bookings by year of travel.*
-
 ## Shipping human remains from the United States to Australia
 
 **Consular documentation.** Authorisations, apostilles, translations and the certified paperwork the destination requires. This is usually the part that decides the timing, and it is the part we are known for.
@@ -77,7 +65,7 @@ We collect from funeral homes in Miami, Houston and Los Angeles.
 
 **Have you shipped to Australia before?**
 
-Yes — 34 times since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
+Yes, regularly, and since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
 
 **How soon can you move someone to Australia?**
 

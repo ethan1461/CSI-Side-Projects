@@ -1,13 +1,13 @@
 # Repatriation from the United States to Ghana
 
 > **Meta title:** Repatriation from the United States to Ghana | Cargo Sales International
-> **Meta description:** The 4 documents needed to ship a loved one from the US to Ghana, and who produces each. Cargo Sales International has carried 78 loved ones there. No booking fee.
+> **Meta description:** The 4 documents needed to ship a loved one from the US to Ghana, and who produces each. Cargo Sales International has carried loved ones there since 2022. No booking fee.
 > **URL:** /repatriation/ghana/
 > **Index:** yes
 
 When a family needs someone brought home to Ghana, the arrangements fall to you: the consulate, the paperwork, the airline, the timing. We have made those arrangements on this route many times, and we make them with you rather than handing you a form and a phone number.
 
-Cargo Sales International has carried **78 loved ones** to Ghana between 2022 and 2026.
+Cargo Sales International has been carrying loved ones to Ghana **since 2022**.
 
 ## What you need to ship a loved one from the US to Ghana
 
@@ -49,18 +49,6 @@ Both the Embassy in Washington and the Consulate General in New York publish a r
 - [Repatriation of a body - Ghana High Commission, London](https://london.mfa.gov.gh/repatriation-of-a-body)
 - [Exportation of dead bodies - Ministry of Trade and Industry, Ghana](https://www.mint.gov.gh/services/exportation-of-dead-bodies/)
 
-## Our record on this route
-
-| Year | Loved ones carried |
-| --- | --- |
-| 2022 | 6 |
-| 2023 | 22 |
-| 2024 | 14 |
-| 2025 | 20 |
-| 2026 | 16 |
-
-*From Cargo Sales International's own shipment records. Counts are of completed bookings by year of travel.*
-
 ## Shipping human remains from the United States to Ghana
 
 **Consular documentation.** Authorisations, apostilles, translations and the certified paperwork the destination requires. This is usually the part that decides the timing, and it is the part we are known for.
@@ -85,7 +73,7 @@ We collect from funeral homes in Miami, Houston and Los Angeles.
 
 **Have you shipped to Ghana before?**
 
-Yes — 78 times since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
+Yes, regularly, and since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
 
 **How soon can you move someone to Ghana?**
 

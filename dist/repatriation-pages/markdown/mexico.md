@@ -1,13 +1,13 @@
 # Repatriation from the United States to Mexico
 
 > **Meta title:** Repatriation from the United States to Mexico | Cargo Sales International
-> **Meta description:** The 9 documents needed to ship a loved one from the US to Mexico, and who produces each. Cargo Sales International has carried 4,169 loved ones there. No booking fee.
+> **Meta description:** The 9 documents needed to ship a loved one from the US to Mexico, and who produces each. Cargo Sales International has carried loved ones there since 2022. No booking fee.
 > **URL:** /repatriation/mexico/
 > **Index:** yes
 
 When a family needs someone brought home to Mexico, the arrangements fall to you: the consulate, the paperwork, the airline, the timing. We have made those arrangements on this route many times, and we make them with you rather than handing you a form and a phone number.
 
-Cargo Sales International has carried **4,169 loved ones** to Mexico between 2022 and 2026.
+Cargo Sales International has carried **4,000+ loved ones** to Mexico since 2022.
 
 ## What you need to ship a loved one from the US to Mexico
 
@@ -60,18 +60,6 @@ Mexico has many posts in the US and each publishes its own list, which differ in
 - [Visado a certificado de tránsito de restos y certificado de embalsamamiento - Consulado de México en El Paso](https://consulmex.sre.gob.mx/elpaso/index.php/servicio-a-personas-mexicanas?id=307)
 - [Traslado de restos a México - Consulado de México en Raleigh](https://consulmex.sre.gob.mx/raleigh/images/articulos/traslado-de-restos-a-mexico.pdf)
 
-## Our record on this route
-
-| Year | Loved ones carried |
-| --- | --- |
-| 2022 | 534 |
-| 2023 | 970 |
-| 2024 | 965 |
-| 2025 | 949 |
-| 2026 | 751 |
-
-*From Cargo Sales International's own shipment records. Counts are of completed bookings by year of travel.*
-
 ## Shipping human remains from the United States to Mexico
 
 **Consular documentation.** Authorisations, apostilles, translations and the certified paperwork the destination requires. This is usually the part that decides the timing, and it is the part we are known for.
@@ -96,7 +84,7 @@ We collect from funeral homes in Miami, Houston and Los Angeles.
 
 **Have you shipped to Mexico before?**
 
-Yes — 4,169 times since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
+Yes, regularly, and since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
 
 **How soon can you move someone to Mexico?**
 

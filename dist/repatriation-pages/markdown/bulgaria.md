@@ -1,13 +1,13 @@
 # Repatriation from the United States to Bulgaria
 
 > **Meta title:** Repatriation from the United States to Bulgaria | Cargo Sales International
-> **Meta description:** The 4 documents needed to ship a loved one from the US to Bulgaria, and who produces each. Cargo Sales International has carried 12 loved ones there. No booking fee.
+> **Meta description:** The 4 documents needed to ship a loved one from the US to Bulgaria, and who produces each. Cargo Sales International has carried loved ones there since 2023. No booking fee.
 > **URL:** /repatriation/bulgaria/
 > **Index:** yes
 
 When a family needs someone brought home to Bulgaria, the arrangements fall to you: the consulate, the paperwork, the airline, the timing. We have made those arrangements on this route many times, and we make them with you rather than handing you a form and a phone number.
 
-Cargo Sales International has carried **12 loved ones** to Bulgaria between 2023 and 2026.
+Cargo Sales International has been carrying loved ones to Bulgaria **since 2023**.
 
 ## What you need to ship a loved one from the US to Bulgaria
 
@@ -43,17 +43,6 @@ Bulgaria has an embassy in Washington (the only US mission we confirmed; we did 
 - [Death abroad - Ministry of Foreign Affairs of Bulgaria](https://mfa.bg/en/services-travel/consular-services/death-abroad)
 - [Civil status: marriage, birth and death abroad - Ministry of Foreign Affairs of Bulgaria](https://www.mfa.bg/en/services-travel/consular-services/consular-services-abroad/civil-status)
 
-## Our record on this route
-
-| Year | Loved ones carried |
-| --- | --- |
-| 2023 | 2 |
-| 2024 | 3 |
-| 2025 | 5 |
-| 2026 | 2 |
-
-*From Cargo Sales International's own shipment records. Counts are of completed bookings by year of travel.*
-
 ## Shipping human remains from the United States to Bulgaria
 
 **Consular documentation.** Authorisations, apostilles, translations and the certified paperwork the destination requires. This is usually the part that decides the timing, and it is the part we are known for.
@@ -78,7 +67,7 @@ We collect from funeral homes in Miami, Houston and Los Angeles.
 
 **Have you shipped to Bulgaria before?**
 
-Yes — 12 times since 2023. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
+Yes, regularly, and since 2023. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
 
 **How soon can you move someone to Bulgaria?**
 

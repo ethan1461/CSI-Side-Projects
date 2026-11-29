@@ -1,13 +1,13 @@
 # Repatriation from the United States to China
 
 > **Meta title:** Repatriation from the United States to China | Cargo Sales International
-> **Meta description:** The 1 documents needed to ship a loved one from the US to China, and who produces each. Cargo Sales International has carried 21 loved ones there. No booking fee.
+> **Meta description:** The 1 documents needed to ship a loved one from the US to China, and who produces each. Cargo Sales International has carried loved ones there since 2022. No booking fee.
 > **URL:** /repatriation/china/
 > **Index:** yes
 
 When a family needs someone brought home to China, the arrangements fall to you: the consulate, the paperwork, the airline, the timing. We have made those arrangements on this route many times, and we make them with you rather than handing you a form and a phone number.
 
-Cargo Sales International has carried **21 loved ones** to China between 2022 and 2026.
+Cargo Sales International has been carrying loved ones to China **since 2022**.
 
 ## What you need to ship a loved one from the US to China
 
@@ -42,18 +42,6 @@ We did not find which Chinese post in the US handles remains or whether posts di
 - [Notice of apostille — Embassy of the People's Republic of China in the United States](https://us.china-embassy.gov.cn/eng/lsfw/zj/gz/202310/t20231025_11167576.htm) (2023)
 - [Handling post-death affairs for foreign nationals in Shanghai](https://english.shanghai.gov.cn/en-FuneralServices/20260519/aee8d96328664c73a5f3a01c2514a9a9.html) (2026)
 
-## Our record on this route
-
-| Year | Loved ones carried |
-| --- | --- |
-| 2022 | 3 |
-| 2023 | 3 |
-| 2024 | 3 |
-| 2025 | 6 |
-| 2026 | 6 |
-
-*From Cargo Sales International's own shipment records. Counts are of completed bookings by year of travel.*
-
 ## Shipping human remains from the United States to China
 
 **Consular documentation.** Authorisations, apostilles, translations and the certified paperwork the destination requires. This is usually the part that decides the timing, and it is the part we are known for.
@@ -78,7 +66,7 @@ We collect from funeral homes in Miami, Houston and Los Angeles.
 
 **Have you shipped to China before?**
 
-Yes — 21 times since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
+Yes, regularly, and since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
 
 **How soon can you move someone to China?**
 

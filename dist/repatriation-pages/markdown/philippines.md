@@ -1,13 +1,13 @@
 # Repatriation from the United States to Philippines
 
 > **Meta title:** Repatriation from the United States to Philippines | Cargo Sales International
-> **Meta description:** The 9 documents needed to ship a loved one from the US to Philippines, and who produces each. Cargo Sales International has carried 396 loved ones there. No booking fee.
+> **Meta description:** The 9 documents needed to ship a loved one from the US to Philippines, and who produces each. Cargo Sales International has carried loved ones there since 2022. No booking fee.
 > **URL:** /repatriation/philippines/
 > **Index:** yes
 
 When a family needs someone brought home to Philippines, the arrangements fall to you: the consulate, the paperwork, the airline, the timing. We have made those arrangements on this route many times, and we make them with you rather than handing you a form and a phone number.
 
-Cargo Sales International has carried **396 loved ones** to Philippines between 2022 and 2026.
+Cargo Sales International has been carrying loved ones to Philippines **since 2022**.
 
 ## What you need to ship a loved one from the US to Philippines
 
@@ -58,18 +58,6 @@ Los Angeles handles deaths in Southern California, Southern Nevada (Clark, Linco
 - [Shipment of Human Remains - Philippine Embassy, Tehran](https://tehranpe.dfa.gov.ph/consular-services/miscellaneous/shipment-of-human-remains)
 - [Philippines: bereavement guide - UK Foreign, Commonwealth and Development Office](https://www.gov.uk/government/publications/philippines-bereavement-pack/philippines-bereavement-guide)
 
-## Our record on this route
-
-| Year | Loved ones carried |
-| --- | --- |
-| 2022 | 43 |
-| 2023 | 91 |
-| 2024 | 97 |
-| 2025 | 87 |
-| 2026 | 78 |
-
-*From Cargo Sales International's own shipment records. Counts are of completed bookings by year of travel.*
-
 ## Shipping human remains from the United States to Philippines
 
 **Consular documentation.** Authorisations, apostilles, translations and the certified paperwork the destination requires. This is usually the part that decides the timing, and it is the part we are known for.
@@ -94,7 +82,7 @@ We collect from funeral homes in Miami, Houston and Los Angeles.
 
 **Have you shipped to Philippines before?**
 
-Yes — 396 times since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
+Yes, regularly, and since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
 
 **How soon can you move someone to Philippines?**
 

@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import csv
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -30,8 +31,19 @@ from build_country_pages import (
     render_checklist_html,
     render_checklist_markdown,
     render_place_html,
+    rounded_volume,
     slugify,
 )
+
+
+def visible(html: str) -> str:
+    """The page without its inlined CSS or JSON-LD.
+
+    Needed because a bare number assertion otherwise matches inside a hex color
+    (`#616161` contains "61") or inside the structured-data blob.
+    """
+    html = re.sub(r"<style>.*?</style>", "", html, flags=re.DOTALL)
+    return re.sub(r"<script[^>]*>.*?</script>", "", html, flags=re.DOTALL)
 
 
 def place(**kwargs: object) -> Place:
@@ -57,8 +69,9 @@ def place(**kwargs: object) -> Place:
 def test_a_total_with_no_year_behind_it_loses_a_sentence_not_the_build() -> None:
     # Guards a latent crash: record_line and faq both index years_active.
     orphan = place(total=500, by_year={})
-    assert render_place_html(orphan, [])
-    assert "loved ones" in render_place_html(orphan, [])
+    page = render_place_html(orphan, [])
+    assert page
+    assert "Testland" in page
 
 
 # ------------------------------------------------------------------------ slugs
@@ -345,3 +358,48 @@ def test_no_page_uses_language_the_tone_rule_forbids() -> None:
         assert word in page
     for forbidden in (" bodies", "the body", "inventory", "units", "act now"):
         assert forbidden not in page
+
+
+# ------------------------------------------ no exact shipment counts, ever
+
+
+@pytest.mark.parametrize(
+    ("total", "expected"),
+    [
+        (2804, "2,000+"),
+        (4529, "4,000+"),
+        (1000, "1,000+"),
+        (999, ""),
+        (61, ""),
+        (0, ""),
+    ],
+)
+def test_volume_is_rounded_down_and_never_invented(total: int, expected: str) -> None:
+    # Ethan, 2026-11-29: exact per-country counts tell competitors what CSI moves on
+    # every lane. Rounding DOWN keeps the claim true; rounding a few hundred up to
+    # "1,000+" would be a fabricated number.
+    assert rounded_volume(total) == expected
+
+
+def test_no_page_publishes_an_exact_shipment_count() -> None:
+    # The guard that matters. A future edit that reinstates place.total anywhere in
+    # the rendered output fails here rather than on the live site.
+    served = place(total=2804, by_year={2024: 900, 2025: 950, 2026: 954})
+    page = visible(render_place_html(served, []))
+    for leaked in ("2,804", "2804", "900", "950", "954"):
+        assert leaked not in page
+    assert "2,000+" in page
+
+
+def test_a_small_route_shows_no_number_rather_than_a_rounded_up_one() -> None:
+    small = place(total=61, by_year={2025: 30, 2026: 31})
+    page = visible(render_place_html(small, []))
+    assert "1,000+" not in page
+    assert "61" not in page
+
+
+def test_the_page_still_says_csi_knows_the_route() -> None:
+    # Removing the numbers must not remove the claim they supported.
+    served = place(total=2804, by_year={2024: 900, 2025: 950, 2026: 954})
+    page = render_place_html(served, []).lower()
+    assert "a route we know" in page

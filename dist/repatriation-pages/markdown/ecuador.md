@@ -1,13 +1,13 @@
 # Repatriation from the United States to Ecuador
 
 > **Meta title:** Repatriation from the United States to Ecuador | Cargo Sales International
-> **Meta description:** The 5 documents needed to ship a loved one from the US to Ecuador, and who produces each. Cargo Sales International has carried 1,153 loved ones there. No booking fee.
+> **Meta description:** The 5 documents needed to ship a loved one from the US to Ecuador, and who produces each. Cargo Sales International has carried loved ones there since 2022. No booking fee.
 > **URL:** /repatriation/ecuador/
 > **Index:** yes
 
 When a family needs someone brought home to Ecuador, the arrangements fall to you: the consulate, the paperwork, the airline, the timing. We have made those arrangements on this route many times, and we make them with you rather than handing you a form and a phone number.
 
-Cargo Sales International has carried **1,153 loved ones** to Ecuador between 2022 and 2026.
+Cargo Sales International has carried **1,000+ loved ones** to Ecuador since 2022.
 
 ## What you need to ship a loved one from the US to Ecuador
 
@@ -48,18 +48,6 @@ The Ministry of Public Health form is the entry authorisation, and the Foreign M
 - [Gestión de protección a ecuatorianos en el exterior: repatriación de cadáveres y traslado de restos mortales (MREMH-023) - gob.ec](https://www.gob.ec/mremh/tramites/gestion-proteccion-ecuatorianos-exterior-repatriacion-cadaveres-traslado-restos-mortales) (2026)
 - [Registro de defunción para el traslado de cenizas o cadáver al Ecuador - Cancillería del Ecuador](https://www.cancilleria.gob.ec/caracas/2021/11/16/registro-de-defuncion-para-el-traslado-de-cenizas-o-cadaver-al-ecuador/) (2021)
 
-## Our record on this route
-
-| Year | Loved ones carried |
-| --- | --- |
-| 2022 | 130 |
-| 2023 | 240 |
-| 2024 | 275 |
-| 2025 | 281 |
-| 2026 | 227 |
-
-*From Cargo Sales International's own shipment records. Counts are of completed bookings by year of travel.*
-
 ## Shipping human remains from the United States to Ecuador
 
 **Consular documentation.** Authorisations, apostilles, translations and the certified paperwork the destination requires. This is usually the part that decides the timing, and it is the part we are known for.
@@ -84,7 +72,7 @@ We collect from funeral homes in Miami, Houston and Los Angeles.
 
 **Have you shipped to Ecuador before?**
 
-Yes — 1,153 times since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
+Yes, regularly, and since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
 
 **How soon can you move someone to Ecuador?**
 

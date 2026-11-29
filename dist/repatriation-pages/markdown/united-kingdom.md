@@ -1,13 +1,13 @@
 # Repatriation from the United States to United Kingdom
 
 > **Meta title:** Repatriation from the United States to United Kingdom | Cargo Sales International
-> **Meta description:** The 4 documents needed to ship a loved one from the US to United Kingdom, and who produces each. Cargo Sales International has carried 334 loved ones there. No booking fee.
+> **Meta description:** The 4 documents needed to ship a loved one from the US to United Kingdom, and who produces each. Cargo Sales International has carried loved ones there since 2022. No booking fee.
 > **URL:** /repatriation/united-kingdom/
 > **Index:** yes
 
 When a family needs someone brought home to United Kingdom, the arrangements fall to you: the consulate, the paperwork, the airline, the timing. We have made those arrangements on this route many times, and we make them with you rather than handing you a form and a phone number.
 
-Cargo Sales International has carried **334 loved ones** to United Kingdom between 2022 and 2026.
+Cargo Sales International has been carrying loved ones to United Kingdom **since 2022**.
 
 ## What you need to ship a loved one from the US to United Kingdom
 
@@ -47,18 +47,6 @@ There is no consular step for the UK. The entry is arranged with the UK funeral 
 - [Repatriation: Bringing a Loved One's Body Back to the UK - Funeral Directory](https://www.funeral-directory.co.uk/guides/repatriation-bringing-a-body-home/)
 - [Repatriation of deceased - moving a body out of England and Wales - Central Bedfordshire Council](https://www.centralbedfordshire.gov.uk/coroner-service/repatriation-deceased-moving-body-out-england-and-wales)
 
-## Our record on this route
-
-| Year | Loved ones carried |
-| --- | --- |
-| 2022 | 46 |
-| 2023 | 91 |
-| 2024 | 61 |
-| 2025 | 71 |
-| 2026 | 65 |
-
-*From Cargo Sales International's own shipment records. Counts are of completed bookings by year of travel.*
-
 ## Shipping human remains from the United States to United Kingdom
 
 **Consular documentation.** Authorisations, apostilles, translations and the certified paperwork the destination requires. This is usually the part that decides the timing, and it is the part we are known for.
@@ -83,7 +71,7 @@ We collect from funeral homes in Miami, Houston and Los Angeles.
 
 **Have you shipped to United Kingdom before?**
 
-Yes — 334 times since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
+Yes, regularly, and since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
 
 **How soon can you move someone to United Kingdom?**
 

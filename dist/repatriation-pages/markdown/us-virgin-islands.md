@@ -1,13 +1,13 @@
 # Shipping a loved one home to US Virgin Islands
 
 > **Meta title:** Shipping a loved one home to US Virgin Islands | Cargo Sales International
-> **Meta description:** The 1 documents needed to ship a loved one from the US to US Virgin Islands, and who produces each. Cargo Sales International has carried 121 loved ones there. No booking fee.
+> **Meta description:** The 1 documents needed to ship a loved one from the US to US Virgin Islands, and who produces each. Cargo Sales International has carried loved ones there since 2022. No booking fee.
 > **URL:** /repatriation/us-virgin-islands/
 > **Index:** yes
 
 US Virgin Islands is part of the United States, so bringing someone home there is a domestic shipment: no consulate, no foreign documentation, no customs entry. It is still a long way, on a schedule that does not run every day, and that is the part we handle. This is one of our most-travelled routes.
 
-Cargo Sales International has carried **121 loved ones** to US Virgin Islands between 2022 and 2026.
+Cargo Sales International has been carrying loved ones to US Virgin Islands **since 2022**.
 
 ## What is usually needed to ship a loved one to US Virgin Islands
 
@@ -38,18 +38,6 @@ Not applicable: this is a domestic shipment.
 
 - [Burial Plot Application 2024 - USVI Department of Public Works](https://dpw.vi.gov/wp-content/uploads/2024/02/Burial-Plot-Application-2024.pdf) (2024)
 
-## Our record on this route
-
-| Year | Loved ones carried |
-| --- | --- |
-| 2022 | 27 |
-| 2023 | 35 |
-| 2024 | 22 |
-| 2025 | 20 |
-| 2026 | 17 |
-
-*From Cargo Sales International's own shipment records. Counts are of completed bookings by year of travel.*
-
 ## Shipping human remains from the United States to US Virgin Islands
 
 **Airline booking and routing.** We do not use airline interline departments. We hold the carrier relationships directly, which is why we confirm faster and at a better rate.
@@ -74,7 +62,7 @@ We collect from funeral homes in Miami, Houston and Los Angeles.
 
 **Have you shipped to US Virgin Islands before?**
 
-Yes — 121 times since 2022. It is a route we know, with carriers we deal with regularly.
+Yes, regularly, and since 2022. It is a route we know, with carriers we deal with regularly.
 
 **How soon can you move someone to US Virgin Islands?**
 

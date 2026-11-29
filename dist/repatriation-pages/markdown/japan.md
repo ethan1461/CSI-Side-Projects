@@ -1,13 +1,13 @@
 # Repatriation from the United States to Japan
 
 > **Meta title:** Repatriation from the United States to Japan | Cargo Sales International
-> **Meta description:** The 3 documents needed to ship a loved one from the US to Japan, and who produces each. Cargo Sales International has carried 32 loved ones there. No booking fee.
+> **Meta description:** The 3 documents needed to ship a loved one from the US to Japan, and who produces each. Cargo Sales International has carried loved ones there since 2022. No booking fee.
 > **URL:** /repatriation/japan/
 > **Index:** yes
 
 When a family needs someone brought home to Japan, the arrangements fall to you: the consulate, the paperwork, the airline, the timing. We have made those arrangements on this route many times, and we make them with you rather than handing you a form and a phone number.
 
-Cargo Sales International has carried **32 loved ones** to Japan between 2022 and 2026.
+Cargo Sales International has been carrying loved ones to Japan **since 2022**.
 
 ## What is usually needed to ship a loved one to Japan
 
@@ -40,18 +40,6 @@ The guidance found is aimed at Japanese nationals and is issued by the Embassy o
 - [Death notification (shibou todoke) - Embassy of Japan in the United States](https://www.us.emb-japan.go.jp/itpr_ja/shibou-todoke.html)
 - [Death Registration/Death Certificate - Embassy of Japan in the United States](https://www.us.emb-japan.go.jp/itpr_en/death-registration-and-certificate.html)
 
-## Our record on this route
-
-| Year | Loved ones carried |
-| --- | --- |
-| 2022 | 2 |
-| 2023 | 2 |
-| 2024 | 8 |
-| 2025 | 11 |
-| 2026 | 9 |
-
-*From Cargo Sales International's own shipment records. Counts are of completed bookings by year of travel.*
-
 ## Shipping human remains from the United States to Japan
 
 **Consular documentation.** Authorisations, apostilles, translations and the certified paperwork the destination requires. This is usually the part that decides the timing, and it is the part we are known for.
@@ -76,7 +64,7 @@ We collect from funeral homes in Miami, Houston and Los Angeles.
 
 **Have you shipped to Japan before?**
 
-Yes — 32 times since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
+Yes, regularly, and since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
 
 **How soon can you move someone to Japan?**
 

@@ -301,24 +301,37 @@ def attach_docs(places: dict[str, Place]) -> None:
 # marketing page talks.
 
 
+def rounded_volume(total: int) -> str:
+    """CSI's experience on a route, rounded down so no exact figure is published.
+
+    Ethan's instruction, 2026-11-29: the precise per-country counts come off the
+    pages, because they tell competitors exactly how much CSI moves on every lane.
+    What stays is a figure rounded down to the nearest thousand with a plus, which
+    is true, is useful to a funeral director, and gives a competitor nothing they
+    could plan against.
+
+    Below a thousand there is no honest way to express it at that granularity, so
+    nothing is shown and the page makes its case qualitatively instead. Rounding a
+    few hundred up to "1,000+" would be a fabricated number (`CLAUDE.md` §7.3).
+    """
+    if total < 1000:
+        return ""
+    return f"{total // 1000 * 1000:,}+"
+
+
 def record_line(place: Place) -> str:
-    """The one sentence no competitor's generated page can write. ** marks bold."""
-    if place.tier != "served":
+    """The experience claim, without the exact number. ** marks bold."""
+    if place.tier != "served" or not place.years_active:
         return ""
-    years = place.years_active
-    if not years:
-        # A total with no year behind it should not happen, because the total is summed
-        # from the years. If a future export ever produces one, the page loses a
-        # sentence rather than the build losing every page.
-        return ""
-    span = (
-        f"since {years[0]}"
-        if len(years) == 1
-        else f"between {years[0]} and {years[-1]}"
-    )
+    volume = rounded_volume(place.total)
+    if volume:
+        return (
+            f"Cargo Sales International has carried **{volume} loved ones** to "
+            f"{place.name} since {place.years_active[0]}."
+        )
     return (
-        f"Cargo Sales International has carried **{place.total:,} loved ones** to "
-        f"{place.name} {span}."
+        f"Cargo Sales International has been carrying loved ones to {place.name} "
+        f"**since {place.years_active[0]}**."
     )
 
 
@@ -416,8 +429,8 @@ def faq(place: Place) -> list[tuple[str, str]]:
             (
                 f"Have you shipped to {place.name} before?",
                 (
-                    f"Yes — {place.total:,} times since {place.years_active[0]}. It is "
-                    "a route we know, with carriers we deal with regularly."
+                    f"Yes, regularly, and since {place.years_active[0]}. It is a "
+                    "route we know, with carriers we deal with regularly."
                     + (
                         ""
                         if place.domestic
@@ -609,24 +622,29 @@ def meta_description(place: Place) -> str:
     checklist or the shipment record — because that is what the searcher is after and
     what an answer engine will lift.
     """
+    # `since <year>` replaced the exact count, so every use of it has to tolerate a
+    # destination with a total but no parseable year.
+    served_with_a_year = place.tier == "served" and bool(place.years_active)
+
     if place.checklist:
         count = len(place.checklist)
-        if place.tier == "served":
+        if served_with_a_year:
             return (
                 f"The {count} documents needed to ship a loved one from the US to "
                 f"{place.name}, and who produces each. Cargo Sales International has "
-                f"carried {place.total:,} loved ones there. No booking fee."
+                "carried loved ones there since "
+                f"{place.years_active[0]}. No booking fee."
             )
         return (
             f"The {count} documents needed to ship a loved one from the US to "
             f"{place.name}, and who produces each. Eight US gateways, consular work "
             "handled, no booking fee."
         )
-    if place.tier == "served":
+    if served_with_a_year:
         return (
-            f"Cargo Sales International has carried {place.total:,} loved ones to "
-            f"{place.name}. Eight US gateways, documentation handled, no booking fee, "
-            "a named agent at any hour."
+            f"Cargo Sales International has carried loved ones to {place.name} "
+            f"since {place.years_active[0]}. Eight US gateways, documentation "
+            "handled, no booking fee, a named agent at any hour."
         )
     return (
         f"Repatriation from the United States to {place.name}: documentation, airline "
@@ -848,7 +866,7 @@ def render_place_html(
 
     proof_number, proof_text = "", ""
     if place.tier == "served" and place.years_active:
-        proof_number = f"{place.total:,}"
+        proof_number = rounded_volume(place.total)
         years = place.years_active
         span = (
             f"since {years[0]}"
@@ -856,6 +874,10 @@ def render_place_html(
             else f"between {years[0]} and {years[-1]}"
         )
         proof_text = f"loved ones carried to {place.name} {span}"
+        if not proof_number:
+            # Under a thousand there is no figure to publish, so the hero makes the
+            # point in words instead of showing a precise count.
+            proof_text = ""
 
     parts = [
         design.header(bits),
@@ -879,23 +901,10 @@ def render_place_html(
         ),
     ]
 
-    # The shipment record, where there is one worth showing.
-    if place.tier == "served" and place.years_active:
-        rows = "".join(
-            f"<tr><td>{year}</td><td>{place.by_year.get(year, 0):,}</td></tr>"
-            for year in place.years_active
-        )
-        parts.append(
-            f'<section><div class="wrap">'
-            f'<div class="mono eyebrow">Our record on this route</div>'
-            f"<h2>What we have carried to {esc(place.name)}</h2>"
-            f'<p class="intro">Counts of completed bookings by year of travel, from '
-            f"our own shipment records. We publish them because on this route the "
-            f"question behind every other question is whether we have done it "
-            f"before.</p>"
-            f"<table><tr><th>Year</th><th>Loved ones carried</th></tr>{rows}</table>"
-            f"</div></section>"
-        )
+    # The per-year shipment table was removed on Ethan's instruction, 2026-11-29:
+    # a year-by-year count per country is a competitive disclosure. The page still
+    # says CSI knows the route, in the hero and in the questions, without publishing
+    # a number anyone could plan against.
 
     feats = "".join(
         f'<div class="feat"><div class="rule"></div><h3>{esc(title)}</h3>'
@@ -980,9 +989,10 @@ def render_continent_html(name: str, members: list[Place]) -> str:
     canonical = f"{SITE}/{PATH_PREFIX}/{slugify(name)}/"
     bits = chrome()
 
+    # Destinations only. The counts are ordered by volume internally, which is
+    # useful, but the numbers themselves are not published (Ethan, 2026-11-29).
     rows = "".join(
-        f'<tr><td><a href="{esc(m.slug)}.html">{esc(m.name)}</a></td>'
-        f"<td>{m.total:,}</td></tr>"
+        f'<li><a href="{esc(m.slug)}.html">{esc(m.name)}</a></li>'
         for m in sorted(served, key=lambda x: -x.total)
     )
     rest = sorted((m for m in members if m.total == 0), key=lambda x: x.name)
@@ -1007,7 +1017,7 @@ def render_continent_html(name: str, members: list[Place]) -> str:
                 design.Cta("Request a shipment", "#request", primary=True),
                 design.Cta(f"Call {PHONE_DISPLAY}", f"tel:{PHONE_HREF}"),
             ],
-            proof_number=f"{total:,}" if total else "",
+            proof_number=rounded_volume(total),
             proof_text=(
                 f"loved ones carried to {len(served)} destinations in {name} "
                 "since 2022"
@@ -1021,11 +1031,10 @@ def render_continent_html(name: str, members: list[Place]) -> str:
             f'<section><div class="wrap">'
             f'<div class="mono eyebrow">Our record</div>'
             f"<h2>Where we have shipped in {esc(name)}</h2>"
-            f'<p class="intro">Completed bookings by destination since 2022, from '
-            f"our own shipment records. Choose a destination for what that route "
-            f"requires, document by document.</p>"
-            f'<table style="max-width:560px">'
-            f"<tr><th>Destination</th><th>Loved ones carried</th></tr>{rows}</table>"
+            f'<p class="intro">The destinations in {esc(name)} we carry to most '
+            f"often. Choose one for what that route requires, document by "
+            f"document.</p>"
+            f'<ul class="places">{rows}</ul>'
             f"</div></section>"
         )
 
@@ -1096,14 +1105,14 @@ def render_index_html(by_continent: dict[str, list[Place]]) -> str:
         members = by_continent.get(name, [])
         if not members:
             continue
-        subtotal = sum(m.total for m in members)
         items = "".join(
             f'<li><a href="{esc(m.slug)}.html">{esc(m.name)}</a></li>'
             for m in sorted(members, key=lambda x: x.name)
         )
         blocks.append(
             f'<section><div class="wrap">'
-            f'<div class="mono eyebrow">{subtotal:,} carried since 2022</div>'
+            f'<div class="mono eyebrow">'
+            f"{len([m for m in members if m.total])} destinations we carry to</div>"
             f'<h2><a href="{esc(slugify(name))}.html" '
             f'style="text-decoration:none">{esc(name)}</a></h2>'
             f'<ul class="places">{items}</ul></div></section>'
@@ -1125,8 +1134,8 @@ def render_index_html(by_continent: dict[str, list[Place]]) -> str:
                 design.Cta("Request a shipment", "#request", primary=True),
                 design.Cta(f"Call {PHONE_DISPLAY}", f"tel:{PHONE_HREF}"),
             ],
-            proof_number=f"{total:,}",
-            proof_text=(f"loved ones carried to {countries} destinations since 2022"),
+            proof_number=rounded_volume(total),
+            proof_text=f"loved ones carried to {countries} destinations since 2022",
         ),
         design.stat_cards(),
         *blocks,
@@ -1210,25 +1219,6 @@ def render_place_markdown(place: Place) -> str:
     if line := record_line(place):
         lines += [line, ""]
     lines += render_checklist_markdown(place)
-    if record_line(place):
-        lines += [
-            "## Our record on this route",
-            "",
-            "| Year | Loved ones carried |",
-            "| --- | --- |",
-        ]
-        lines += [
-            f"| {year} | {place.by_year.get(year, 0):,} |"
-            for year in place.years_active
-        ]
-        lines += [
-            "",
-            (
-                "*From Cargo Sales International's own shipment records. Counts are of "
-                "completed bookings by year of travel.*"
-            ),
-            "",
-        ]
     lines += [
         f"## Shipping human remains from the United States to {place.name}",
         "",

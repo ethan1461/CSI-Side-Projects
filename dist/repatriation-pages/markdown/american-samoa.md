@@ -1,13 +1,13 @@
 # Shipping a loved one home to American Samoa
 
 > **Meta title:** Shipping a loved one home to American Samoa | Cargo Sales International
-> **Meta description:** The 1 documents needed to ship a loved one from the US to American Samoa, and who produces each. Cargo Sales International has carried 35 loved ones there. No booking fee.
+> **Meta description:** The 1 documents needed to ship a loved one from the US to American Samoa, and who produces each. Cargo Sales International has carried loved ones there since 2022. No booking fee.
 > **URL:** /repatriation/american-samoa/
 > **Index:** yes
 
 American Samoa is part of the United States, so bringing someone home there is a domestic shipment: no consulate, no foreign documentation, no customs entry. It is still a long way, on a schedule that does not run every day, and that is the part we handle. This is one of our most-travelled routes.
 
-Cargo Sales International has carried **35 loved ones** to American Samoa between 2022 and 2026.
+Cargo Sales International has been carrying loved ones to American Samoa **since 2022**.
 
 ## What is usually needed to ship a loved one to American Samoa
 
@@ -35,18 +35,6 @@ American Samoa is reached by a very long routing with limited carrier options, n
 
 - [Honolulu (HNL) to Pago Pago (PPG) flights - Expedia](https://www.expedia.com/cn/lp/flights/hnl/ppg/honolulu-to-pago-pago)
 
-## Our record on this route
-
-| Year | Loved ones carried |
-| --- | --- |
-| 2022 | 2 |
-| 2023 | 8 |
-| 2024 | 7 |
-| 2025 | 10 |
-| 2026 | 8 |
-
-*From Cargo Sales International's own shipment records. Counts are of completed bookings by year of travel.*
-
 ## Shipping human remains from the United States to American Samoa
 
 **Airline booking and routing.** We do not use airline interline departments. We hold the carrier relationships directly, which is why we confirm faster and at a better rate.
@@ -71,7 +59,7 @@ We collect from funeral homes in Miami, Houston and Los Angeles.
 
 **Have you shipped to American Samoa before?**
 
-Yes — 35 times since 2022. It is a route we know, with carriers we deal with regularly.
+Yes, regularly, and since 2022. It is a route we know, with carriers we deal with regularly.
 
 **How soon can you move someone to American Samoa?**
 

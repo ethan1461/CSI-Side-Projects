@@ -1,28 +1,17 @@
 # Repatriation from the United States to Cote d'Ivoire
 
 > **Meta title:** Repatriation from the United States to Cote d'Ivoire | Cargo Sales International
-> **Meta description:** Cargo Sales International has carried 16 loved ones to Cote d'Ivoire. Eight US gateways, documentation handled, no booking fee, a named agent at any hour.
+> **Meta description:** Cargo Sales International has carried loved ones to Cote d'Ivoire since 2023. Eight US gateways, documentation handled, no booking fee, a named agent at any hour.
 > **URL:** /repatriation/cote-divoire/
 > **Index:** yes
 
 When a family needs someone brought home to Cote d'Ivoire, the arrangements fall to you: the consulate, the paperwork, the airline, the timing. We have made those arrangements on this route many times, and we make them with you rather than handing you a form and a phone number.
 
-Cargo Sales International has carried **16 loved ones** to Cote d'Ivoire between 2023 and 2026.
+Cargo Sales International has been carrying loved ones to Cote d'Ivoire **since 2023**.
 
 ## What is usually needed to ship a loved one to Cote d'Ivoire
 
 Requirements for Cote d'Ivoire differ by consulate and they change, so rather than publish a list that may be wrong on the day you need it, we confirm the current requirements with the consulate that covers the place of death and tell you what to assemble. That confirmation is part of the booking.
-
-## Our record on this route
-
-| Year | Loved ones carried |
-| --- | --- |
-| 2023 | 2 |
-| 2024 | 2 |
-| 2025 | 4 |
-| 2026 | 8 |
-
-*From Cargo Sales International's own shipment records. Counts are of completed bookings by year of travel.*
 
 ## Shipping human remains from the United States to Cote d'Ivoire
 
@@ -48,7 +37,7 @@ We collect from funeral homes in Miami, Houston and Los Angeles.
 
 **Have you shipped to Cote d'Ivoire before?**
 
-Yes — 16 times since 2023. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
+Yes, regularly, and since 2023. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
 
 **How soon can you move someone to Cote d'Ivoire?**
 

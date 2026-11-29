@@ -1,13 +1,13 @@
 # Repatriation from the United States to Kenya
 
 > **Meta title:** Repatriation from the United States to Kenya | Cargo Sales International
-> **Meta description:** The 6 documents needed to ship a loved one from the US to Kenya, and who produces each. Cargo Sales International has carried 81 loved ones there. No booking fee.
+> **Meta description:** The 6 documents needed to ship a loved one from the US to Kenya, and who produces each. Cargo Sales International has carried loved ones there since 2022. No booking fee.
 > **URL:** /repatriation/kenya/
 > **Index:** yes
 
 When a family needs someone brought home to Kenya, the arrangements fall to you: the consulate, the paperwork, the airline, the timing. We have made those arrangements on this route many times, and we make them with you rather than handing you a form and a phone number.
 
-Cargo Sales International has carried **81 loved ones** to Kenya between 2022 and 2026.
+Cargo Sales International has been carrying loved ones to Kenya **since 2022**.
 
 ## What you need to ship a loved one from the US to Kenya
 
@@ -48,18 +48,6 @@ The Embassy of Kenya in Washington, D.C. is the post we found for the US. Its pa
 - [Transportation of remains of a Deceased Kenyan - Kenya High Commission, Ottawa](https://kenyahighcommission.ca/?p=83)
 - [Transportation of remains of a Deceased Kenyan - Embassy of Kenya, Jakarta](https://kenyaembassyjakarta.org/?p=1711)
 
-## Our record on this route
-
-| Year | Loved ones carried |
-| --- | --- |
-| 2022 | 2 |
-| 2023 | 12 |
-| 2024 | 23 |
-| 2025 | 24 |
-| 2026 | 20 |
-
-*From Cargo Sales International's own shipment records. Counts are of completed bookings by year of travel.*
-
 ## Shipping human remains from the United States to Kenya
 
 **Consular documentation.** Authorisations, apostilles, translations and the certified paperwork the destination requires. This is usually the part that decides the timing, and it is the part we are known for.
@@ -84,7 +72,7 @@ We collect from funeral homes in Miami, Houston and Los Angeles.
 
 **Have you shipped to Kenya before?**
 
-Yes — 81 times since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
+Yes, regularly, and since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
 
 **How soon can you move someone to Kenya?**
 

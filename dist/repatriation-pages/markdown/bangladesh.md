@@ -1,13 +1,13 @@
 # Repatriation from the United States to Bangladesh
 
 > **Meta title:** Repatriation from the United States to Bangladesh | Cargo Sales International
-> **Meta description:** The 6 documents needed to ship a loved one from the US to Bangladesh, and who produces each. Cargo Sales International has carried 13 loved ones there. No booking fee.
+> **Meta description:** The 6 documents needed to ship a loved one from the US to Bangladesh, and who produces each. Cargo Sales International has carried loved ones there since 2022. No booking fee.
 > **URL:** /repatriation/bangladesh/
 > **Index:** yes
 
 When a family needs someone brought home to Bangladesh, the arrangements fall to you: the consulate, the paperwork, the airline, the timing. We have made those arrangements on this route many times, and we make them with you rather than handing you a form and a phone number.
 
-Cargo Sales International has carried **13 loved ones** to Bangladesh between 2022 and 2026.
+Cargo Sales International has been carrying loved ones to Bangladesh **since 2022**.
 
 ## What you need to ship a loved one from the US to Bangladesh
 
@@ -47,17 +47,6 @@ Consular function runs through both the embassy in Washington and consulates gen
 - [Repatriation of Dead Body - Consulate General of Bangladesh, Los Angeles](https://losangeles.mofa.gov.bd/pages/static-pages/6952667435ce18e1c05a93ce)
 - [Jurisdiction of the Consulates General - Embassy of Bangladesh, Washington](https://washington.mofa.gov.bd/pages/static-pages/6952668935ce18e1c05a9df3)
 
-## Our record on this route
-
-| Year | Loved ones carried |
-| --- | --- |
-| 2022 | 2 |
-| 2023 | 3 |
-| 2025 | 5 |
-| 2026 | 3 |
-
-*From Cargo Sales International's own shipment records. Counts are of completed bookings by year of travel.*
-
 ## Shipping human remains from the United States to Bangladesh
 
 **Consular documentation.** Authorisations, apostilles, translations and the certified paperwork the destination requires. This is usually the part that decides the timing, and it is the part we are known for.
@@ -82,7 +71,7 @@ We collect from funeral homes in Miami, Houston and Los Angeles.
 
 **Have you shipped to Bangladesh before?**
 
-Yes — 13 times since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
+Yes, regularly, and since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
 
 **How soon can you move someone to Bangladesh?**
 

@@ -1,13 +1,13 @@
 # Repatriation from the United States to Bosnia and Herzegovina
 
 > **Meta title:** Repatriation from the United States to Bosnia and Herzegovina | Cargo Sales International
-> **Meta description:** The 7 documents needed to ship a loved one from the US to Bosnia and Herzegovina, and who produces each. Cargo Sales International has carried 54 loved ones there. No booking fee.
+> **Meta description:** The 7 documents needed to ship a loved one from the US to Bosnia and Herzegovina, and who produces each. Cargo Sales International has carried loved ones there since 2022. No booking fee.
 > **URL:** /repatriation/bosnia-and-herzegovina/
 > **Index:** yes
 
 When a family needs someone brought home to Bosnia and Herzegovina, the arrangements fall to you: the consulate, the paperwork, the airline, the timing. We have made those arrangements on this route many times, and we make them with you rather than handing you a form and a phone number.
 
-Cargo Sales International has carried **54 loved ones** to Bosnia and Herzegovina between 2022 and 2026.
+Cargo Sales International has been carrying loved ones to Bosnia and Herzegovina **since 2022**.
 
 ## What you need to ship a loved one from the US to Bosnia and Herzegovina
 
@@ -42,18 +42,6 @@ In the United States the Consulate General of Bosnia and Herzegovina in Chicago 
 - [Izdavanje sprovodnice - Embassy of Bosnia and Herzegovina in Sweden](https://www.bihambasada.se/izdavanje-sprovodnice/)
 - [Consular Services - Embassy of Bosnia and Herzegovina to the Netherlands](https://www.bhembassy.nl/consular-services/consular-services)
 
-## Our record on this route
-
-| Year | Loved ones carried |
-| --- | --- |
-| 2022 | 4 |
-| 2023 | 12 |
-| 2024 | 17 |
-| 2025 | 14 |
-| 2026 | 7 |
-
-*From Cargo Sales International's own shipment records. Counts are of completed bookings by year of travel.*
-
 ## Shipping human remains from the United States to Bosnia and Herzegovina
 
 **Consular documentation.** Authorisations, apostilles, translations and the certified paperwork the destination requires. This is usually the part that decides the timing, and it is the part we are known for.
@@ -78,7 +66,7 @@ We collect from funeral homes in Miami, Houston and Los Angeles.
 
 **Have you shipped to Bosnia and Herzegovina before?**
 
-Yes — 54 times since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
+Yes, regularly, and since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
 
 **How soon can you move someone to Bosnia and Herzegovina?**
 

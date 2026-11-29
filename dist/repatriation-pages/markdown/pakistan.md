@@ -1,13 +1,13 @@
 # Repatriation from the United States to Pakistan
 
 > **Meta title:** Repatriation from the United States to Pakistan | Cargo Sales International
-> **Meta description:** The 6 documents needed to ship a loved one from the US to Pakistan, and who produces each. Cargo Sales International has carried 18 loved ones there. No booking fee.
+> **Meta description:** The 6 documents needed to ship a loved one from the US to Pakistan, and who produces each. Cargo Sales International has carried loved ones there since 2022. No booking fee.
 > **URL:** /repatriation/pakistan/
 > **Index:** yes
 
 When a family needs someone brought home to Pakistan, the arrangements fall to you: the consulate, the paperwork, the airline, the timing. We have made those arrangements on this route many times, and we make them with you rather than handing you a form and a phone number.
 
-Cargo Sales International has carried **18 loved ones** to Pakistan between 2022 and 2026.
+Cargo Sales International has been carrying loved ones to Pakistan **since 2022**.
 
 ## What you need to ship a loved one from the US to Pakistan
 
@@ -50,18 +50,6 @@ Jurisdiction is split. The Washington embassy page assigns the District of Colum
 - [Requirements: Transportation of dead body to Pakistan — Consulate General of Pakistan, Vancouver](https://pcgv.org/wp-content/uploads/2021/06/Requirements-Transportation-of-dead-body-to-Pakistan-Issuance-of-certificate-confirming-death.pdf)
 - [Jurisdiction — Consulate General of Pakistan, Los Angeles](https://mofa.gov.pk/los-angeles-jurisdiction)
 
-## Our record on this route
-
-| Year | Loved ones carried |
-| --- | --- |
-| 2022 | 3 |
-| 2023 | 6 |
-| 2024 | 4 |
-| 2025 | 2 |
-| 2026 | 3 |
-
-*From Cargo Sales International's own shipment records. Counts are of completed bookings by year of travel.*
-
 ## Shipping human remains from the United States to Pakistan
 
 **Consular documentation.** Authorisations, apostilles, translations and the certified paperwork the destination requires. This is usually the part that decides the timing, and it is the part we are known for.
@@ -86,7 +74,7 @@ We collect from funeral homes in Miami, Houston and Los Angeles.
 
 **Have you shipped to Pakistan before?**
 
-Yes — 18 times since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
+Yes, regularly, and since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
 
 **How soon can you move someone to Pakistan?**
 

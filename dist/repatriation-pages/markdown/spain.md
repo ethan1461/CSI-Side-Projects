@@ -1,13 +1,13 @@
 # Repatriation from the United States to Spain
 
 > **Meta title:** Repatriation from the United States to Spain | Cargo Sales International
-> **Meta description:** The 5 documents needed to ship a loved one from the US to Spain, and who produces each. Cargo Sales International has carried 73 loved ones there. No booking fee.
+> **Meta description:** The 5 documents needed to ship a loved one from the US to Spain, and who produces each. Cargo Sales International has carried loved ones there since 2022. No booking fee.
 > **URL:** /repatriation/spain/
 > **Index:** yes
 
 When a family needs someone brought home to Spain, the arrangements fall to you: the consulate, the paperwork, the airline, the timing. We have made those arrangements on this route many times, and we make them with you rather than handing you a form and a phone number.
 
-Cargo Sales International has carried **73 loved ones** to Spain between 2022 and 2026.
+Cargo Sales International has been carrying loved ones to Spain **since 2022**.
 
 ## What you need to ship a loved one from the US to Spain
 
@@ -51,18 +51,6 @@ Spain has several consulates in the US and the file goes to the one with jurisdi
 - [Acuerdo de Estrasburgo sobre traslado de cadaveres, instrumento de ratificacion - BOE 13 mayo 1992](https://www.boe.es/boe/dias/1992/05/13/pdfs/A16157-16160.pdf) (1992)
 - [Tipos de feretros para el traslado de cadaveres - Consumoteca](https://www.consumoteca.com/familia-y-consumo/tipos-de-feretros-para-el-traslado-de-cadaveres/)
 
-## Our record on this route
-
-| Year | Loved ones carried |
-| --- | --- |
-| 2022 | 10 |
-| 2023 | 20 |
-| 2024 | 18 |
-| 2025 | 19 |
-| 2026 | 6 |
-
-*From Cargo Sales International's own shipment records. Counts are of completed bookings by year of travel.*
-
 ## Shipping human remains from the United States to Spain
 
 **Consular documentation.** Authorisations, apostilles, translations and the certified paperwork the destination requires. This is usually the part that decides the timing, and it is the part we are known for.
@@ -87,7 +75,7 @@ We collect from funeral homes in Miami, Houston and Los Angeles.
 
 **Have you shipped to Spain before?**
 
-Yes — 73 times since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
+Yes, regularly, and since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
 
 **How soon can you move someone to Spain?**
 

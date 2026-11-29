@@ -1,13 +1,13 @@
 # Repatriation from the United States to Egypt
 
 > **Meta title:** Repatriation from the United States to Egypt | Cargo Sales International
-> **Meta description:** The 5 documents needed to ship a loved one from the US to Egypt, and who produces each. Cargo Sales International has carried 21 loved ones there. No booking fee.
+> **Meta description:** The 5 documents needed to ship a loved one from the US to Egypt, and who produces each. Cargo Sales International has carried loved ones there since 2022. No booking fee.
 > **URL:** /repatriation/egypt/
 > **Index:** yes
 
 When a family needs someone brought home to Egypt, the arrangements fall to you: the consulate, the paperwork, the airline, the timing. We have made those arrangements on this route many times, and we make them with you rather than handing you a form and a phone number.
 
-Cargo Sales International has carried **21 loved ones** to Egypt between 2022 and 2026.
+Cargo Sales International has been carrying loved ones to Egypt **since 2022**.
 
 ## What you need to ship a loved one from the US to Egypt
 
@@ -51,18 +51,6 @@ The Washington consulate covers Delaware, Florida, Georgia, Maryland, North Caro
 - [Authentication of Personal Documents — Embassy of Egypt, Washington](https://egyptembassy.net/consular-services/legalization/personal-legalization-procedure/)
 - [Egypt bereavement information — UK FCDO](https://www.gov.uk/government/publications/egypt-bereavement-information-pack/egypt-bereavement-information)
 
-## Our record on this route
-
-| Year | Loved ones carried |
-| --- | --- |
-| 2022 | 2 |
-| 2023 | 5 |
-| 2024 | 3 |
-| 2025 | 4 |
-| 2026 | 7 |
-
-*From Cargo Sales International's own shipment records. Counts are of completed bookings by year of travel.*
-
 ## Shipping human remains from the United States to Egypt
 
 **Consular documentation.** Authorisations, apostilles, translations and the certified paperwork the destination requires. This is usually the part that decides the timing, and it is the part we are known for.
@@ -87,7 +75,7 @@ We collect from funeral homes in Miami, Houston and Los Angeles.
 
 **Have you shipped to Egypt before?**
 
-Yes — 21 times since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
+Yes, regularly, and since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
 
 **How soon can you move someone to Egypt?**
 

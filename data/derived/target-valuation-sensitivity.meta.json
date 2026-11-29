@@ -1,0 +1,17 @@
+{
+  "source_files": [
+    "data/derived/annual-totals.csv",
+    "reports/carrier-margin-resolved.md",
+    "reports/the-25m-gap.md",
+    "data/derived/adjacent-lane-sizing.csv",
+    "data/raw/geo_4_intl_dest_by_year.tsv",
+    "scripts/target_valuation_model.py (constants)"
+  ],
+  "output_rows": 30,
+  "script": "scripts/target_valuation_model.py",
+  "script_version": "1.0.0",
+  "run_timestamp": "2026-11-29T02:26:18.046175+00:00",
+  "dropped_identifier_columns": [],
+  "contains_decedent_data": false,
+  "note": "One-at-a-time driver sensitivity on the base-case standalone DCF per target."
+}

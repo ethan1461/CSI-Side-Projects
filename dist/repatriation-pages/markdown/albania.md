@@ -1,13 +1,13 @@
 # Repatriation from the United States to Albania
 
 > **Meta title:** Repatriation from the United States to Albania | Cargo Sales International
-> **Meta description:** The 1 documents needed to ship a loved one from the US to Albania, and who produces each. Cargo Sales International has carried 102 loved ones there. No booking fee.
+> **Meta description:** The 1 documents needed to ship a loved one from the US to Albania, and who produces each. Cargo Sales International has carried loved ones there since 2022. No booking fee.
 > **URL:** /repatriation/albania/
 > **Index:** yes
 
 When a family needs someone brought home to Albania, the arrangements fall to you: the consulate, the paperwork, the airline, the timing. We have made those arrangements on this route many times, and we make them with you rather than handing you a form and a phone number.
 
-Cargo Sales International has carried **102 loved ones** to Albania between 2022 and 2026.
+Cargo Sales International has been carrying loved ones to Albania **since 2022**.
 
 ## What is usually needed to ship a loved one to Albania
 
@@ -37,18 +37,6 @@ The Embassy of Albania is at 2100 S Street NW in Washington. We found no consula
 - [Pajisje me leje zhvarrimi ne momentin e aplikimit - Bashkia Tirane](https://tirana.al/artikull/pajisje-me-leje-zhvarrimi-ne-momentin-e-aplikimit)
 - [Death of an American Citizen in Albania - U.S. Embassy Tirana (archived 2013)](https://webarchive.library.unt.edu/web/20130214013538/http://tirana.usembassy.gov/death-abroad.html) (2013)
 
-## Our record on this route
-
-| Year | Loved ones carried |
-| --- | --- |
-| 2022 | 9 |
-| 2023 | 17 |
-| 2024 | 24 |
-| 2025 | 25 |
-| 2026 | 27 |
-
-*From Cargo Sales International's own shipment records. Counts are of completed bookings by year of travel.*
-
 ## Shipping human remains from the United States to Albania
 
 **Consular documentation.** Authorisations, apostilles, translations and the certified paperwork the destination requires. This is usually the part that decides the timing, and it is the part we are known for.
@@ -73,7 +61,7 @@ We collect from funeral homes in Miami, Houston and Los Angeles.
 
 **Have you shipped to Albania before?**
 
-Yes — 102 times since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
+Yes, regularly, and since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
 
 **How soon can you move someone to Albania?**
 

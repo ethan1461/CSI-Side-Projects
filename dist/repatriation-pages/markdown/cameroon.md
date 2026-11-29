@@ -1,13 +1,13 @@
 # Repatriation from the United States to Cameroon
 
 > **Meta title:** Repatriation from the United States to Cameroon | Cargo Sales International
-> **Meta description:** The 2 documents needed to ship a loved one from the US to Cameroon, and who produces each. Cargo Sales International has carried 206 loved ones there. No booking fee.
+> **Meta description:** The 2 documents needed to ship a loved one from the US to Cameroon, and who produces each. Cargo Sales International has carried loved ones there since 2022. No booking fee.
 > **URL:** /repatriation/cameroon/
 > **Index:** yes
 
 When a family needs someone brought home to Cameroon, the arrangements fall to you: the consulate, the paperwork, the airline, the timing. We have made those arrangements on this route many times, and we make them with you rather than handing you a form and a phone number.
 
-Cargo Sales International has carried **206 loved ones** to Cameroon between 2022 and 2026.
+Cargo Sales International has been carrying loved ones to Cameroon **since 2022**.
 
 ## What you need to ship a loved one from the US to Cameroon
 
@@ -38,18 +38,6 @@ The Embassy of Cameroon in Washington is the post that issues the mortuary trave
 - [Repatriation - Cameroon High Commission, London](https://cameroonhighcommission.co.uk/repatriation.html) (2026)
 - [Return of Remains of Deceased Americans (archived US State Department guidance)](https://webharvest.gov/peth04/20041017204052/http://foia.state.gov/masterdocs/07fam/07m0250.pdf) (2004)
 
-## Our record on this route
-
-| Year | Loved ones carried |
-| --- | --- |
-| 2022 | 17 |
-| 2023 | 38 |
-| 2024 | 37 |
-| 2025 | 44 |
-| 2026 | 70 |
-
-*From Cargo Sales International's own shipment records. Counts are of completed bookings by year of travel.*
-
 ## Shipping human remains from the United States to Cameroon
 
 **Consular documentation.** Authorisations, apostilles, translations and the certified paperwork the destination requires. This is usually the part that decides the timing, and it is the part we are known for.
@@ -74,7 +62,7 @@ We collect from funeral homes in Miami, Houston and Los Angeles.
 
 **Have you shipped to Cameroon before?**
 
-Yes — 206 times since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
+Yes, regularly, and since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
 
 **How soon can you move someone to Cameroon?**
 

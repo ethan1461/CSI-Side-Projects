@@ -1,13 +1,13 @@
 # Repatriation from the United States to Moldova
 
 > **Meta title:** Repatriation from the United States to Moldova | Cargo Sales International
-> **Meta description:** The 1 documents needed to ship a loved one from the US to Moldova, and who produces each. Cargo Sales International has carried 11 loved ones there. No booking fee.
+> **Meta description:** The 1 documents needed to ship a loved one from the US to Moldova, and who produces each. Cargo Sales International has carried loved ones there since 2023. No booking fee.
 > **URL:** /repatriation/moldova/
 > **Index:** yes
 
 When a family needs someone brought home to Moldova, the arrangements fall to you: the consulate, the paperwork, the airline, the timing. We have made those arrangements on this route many times, and we make them with you rather than handing you a form and a phone number.
 
-Cargo Sales International has carried **11 loved ones** to Moldova between 2023 and 2026.
+Cargo Sales International has been carrying loved ones to Moldova **since 2023**.
 
 ## What you need to ship a loved one from the US to Moldova
 
@@ -35,17 +35,6 @@ Consular function runs through the embassy in Washington; we found no consulates
 
 - [Mortuary passport - Embassy of the Republic of Moldova in the USA](https://sua.mfa.gov.md/en/content/mortuary-passport)
 
-## Our record on this route
-
-| Year | Loved ones carried |
-| --- | --- |
-| 2023 | 4 |
-| 2024 | 2 |
-| 2025 | 3 |
-| 2026 | 2 |
-
-*From Cargo Sales International's own shipment records. Counts are of completed bookings by year of travel.*
-
 ## Shipping human remains from the United States to Moldova
 
 **Consular documentation.** Authorisations, apostilles, translations and the certified paperwork the destination requires. This is usually the part that decides the timing, and it is the part we are known for.
@@ -70,7 +59,7 @@ We collect from funeral homes in Miami, Houston and Los Angeles.
 
 **Have you shipped to Moldova before?**
 
-Yes — 11 times since 2023. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
+Yes, regularly, and since 2023. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
 
 **How soon can you move someone to Moldova?**
 

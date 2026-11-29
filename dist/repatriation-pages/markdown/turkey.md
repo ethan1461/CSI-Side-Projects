@@ -1,13 +1,13 @@
 # Repatriation from the United States to Turkey
 
 > **Meta title:** Repatriation from the United States to Turkey | Cargo Sales International
-> **Meta description:** The 7 documents needed to ship a loved one from the US to Turkey, and who produces each. Cargo Sales International has carried 35 loved ones there. No booking fee.
+> **Meta description:** The 7 documents needed to ship a loved one from the US to Turkey, and who produces each. Cargo Sales International has carried loved ones there since 2022. No booking fee.
 > **URL:** /repatriation/turkey/
 > **Index:** yes
 
 When a family needs someone brought home to Turkey, the arrangements fall to you: the consulate, the paperwork, the airline, the timing. We have made those arrangements on this route many times, and we make them with you rather than handing you a form and a phone number.
 
-Cargo Sales International has carried **35 loved ones** to Turkey between 2022 and 2026.
+Cargo Sales International has been carrying loved ones to Turkey **since 2022**.
 
 ## What you need to ship a loved one from the US to Turkey
 
@@ -48,18 +48,6 @@ Türkiye's consulates general in New York, Boston, Houston and Los Angeles each 
 - [Cenaze nakil belgeleri - Consulate General of Türkiye in Boston](https://boston-bk.mfa.gov.tr/Content/assets/consulate/images/localCache/1/7dbb0b6f-f441-4b4d-82cb-33b73afdbba3.pdf)
 - [Cenaze nakil belgeleri - Consulate General of Türkiye in Los Angeles](https://losangeles-bk.mfa.gov.tr/Content/assets/consulate/images/localCache/1/0feee1bc-629d-4565-bd63-32e41a655211.pdf)
 
-## Our record on this route
-
-| Year | Loved ones carried |
-| --- | --- |
-| 2022 | 2 |
-| 2023 | 7 |
-| 2024 | 4 |
-| 2025 | 6 |
-| 2026 | 16 |
-
-*From Cargo Sales International's own shipment records. Counts are of completed bookings by year of travel.*
-
 ## Shipping human remains from the United States to Turkey
 
 **Consular documentation.** Authorisations, apostilles, translations and the certified paperwork the destination requires. This is usually the part that decides the timing, and it is the part we are known for.
@@ -84,7 +72,7 @@ We collect from funeral homes in Miami, Houston and Los Angeles.
 
 **Have you shipped to Turkey before?**
 
-Yes — 35 times since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
+Yes, regularly, and since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
 
 **How soon can you move someone to Turkey?**
 

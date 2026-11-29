@@ -1,13 +1,13 @@
 # Repatriation from the United States to Panama
 
 > **Meta title:** Repatriation from the United States to Panama | Cargo Sales International
-> **Meta description:** The 6 documents needed to ship a loved one from the US to Panama, and who produces each. Cargo Sales International has carried 27 loved ones there. No booking fee.
+> **Meta description:** The 6 documents needed to ship a loved one from the US to Panama, and who produces each. Cargo Sales International has carried loved ones there since 2022. No booking fee.
 > **URL:** /repatriation/panama/
 > **Index:** yes
 
 When a family needs someone brought home to Panama, the arrangements fall to you: the consulate, the paperwork, the airline, the timing. We have made those arrangements on this route many times, and we make them with you rather than handing you a form and a phone number.
 
-Cargo Sales International has carried **27 loved ones** to Panama between 2022 and 2026.
+Cargo Sales International has been carrying loved ones to Panama **since 2022**.
 
 ## What you need to ship a loved one from the US to Panama
 
@@ -44,18 +44,6 @@ The checklist found is the Panama consulate in Washington's. A Panamanian Consul
 - [Transportation of human remains - Embassy of Panama in the USA](https://embassyofpanama.org/transportation-of-human-remains-1)
 - [Death of a U.S. Citizen - US Embassy Panama (archived)](https://webarchive.library.unt.edu/web/20130214135805/http://panama.usembassy.gov/death_of_a_us_citizen.html) (2013)
 
-## Our record on this route
-
-| Year | Loved ones carried |
-| --- | --- |
-| 2022 | 3 |
-| 2023 | 9 |
-| 2024 | 4 |
-| 2025 | 3 |
-| 2026 | 8 |
-
-*From Cargo Sales International's own shipment records. Counts are of completed bookings by year of travel.*
-
 ## Shipping human remains from the United States to Panama
 
 **Consular documentation.** Authorisations, apostilles, translations and the certified paperwork the destination requires. This is usually the part that decides the timing, and it is the part we are known for.
@@ -80,7 +68,7 @@ We collect from funeral homes in Miami, Houston and Los Angeles.
 
 **Have you shipped to Panama before?**
 
-Yes — 27 times since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
+Yes, regularly, and since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
 
 **How soon can you move someone to Panama?**
 

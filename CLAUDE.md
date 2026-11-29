@@ -476,6 +476,19 @@ This industry does not respond to growth-hacking language. In all external-facin
   professional who is already carrying a family's grief.
 - Read every line as if a grieving family might see it. Many will.
 
+**American English, always.** Ethan's instruction, 2026-11-29: *"Don't speak in formal
+british English. American english 'program', 'color', is preferred ALWAYS."* This binds
+everywhere — reports, pages, emails, code comments, commit messages. Program, color,
+organization, analyze, labor, defense, recognize, center, catalog, traveling, toward.
+Never "whilst", "amongst", "learnt", "-ise" endings.
+
+**Write for the reader in the room.** Deliverables for Cheryl and Donald are read by a
+CEO and a CFO, not by an analyst. Ethan, 2026-11-29: *"This is not scannable or readable
+for a CEO and CFO."* Lead with what it means for the decision; prefer a score or a chart
+to a prose table of judgments; and **never use this team's internal vocabulary** — no
+agent names, no criterion codes, no repo paths as if they were common knowledge. On
+reading "our corpdev" in a draft, Ethan's note was *"They have no idea what this means."*
+
 ### 7.5 Corporate development — the liability rules
 
 CSI is now pursuing acquisitions and a capital raise. These carry legal exposure that

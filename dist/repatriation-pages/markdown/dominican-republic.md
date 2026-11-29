@@ -1,13 +1,13 @@
 # Repatriation from the United States to Dominican Republic
 
 > **Meta title:** Repatriation from the United States to Dominican Republic | Cargo Sales International
-> **Meta description:** The 6 documents needed to ship a loved one from the US to Dominican Republic, and who produces each. Cargo Sales International has carried 4,529 loved ones there. No booking fee.
+> **Meta description:** The 6 documents needed to ship a loved one from the US to Dominican Republic, and who produces each. Cargo Sales International has carried loved ones there since 2022. No booking fee.
 > **URL:** /repatriation/dominican-republic/
 > **Index:** yes
 
 When a family needs someone brought home to Dominican Republic, the arrangements fall to you: the consulate, the paperwork, the airline, the timing. We have made those arrangements on this route many times, and we make them with you rather than handing you a form and a phone number.
 
-Cargo Sales International has carried **4,529 loved ones** to Dominican Republic between 2022 and 2026.
+Cargo Sales International has carried **4,000+ loved ones** to Dominican Republic since 2022.
 
 ## What you need to ship a loved one from the US to Dominican Republic
 
@@ -52,18 +52,6 @@ Dominican posts in the US publish different lists: Chicago and Los Angeles name 
 - [Traducciones - Consulado General de la República Dominicana en New York](https://usa.mirex.gob.do/consular/new-york/traducciones/)
 - [¿Cómo traer un cadáver de otro país a República Dominicana? - Listín Diario](https://listindiario.com/la-republica/20240127/llevar-cadaver-pais-republica-dominicana_792922.html) (2024)
 
-## Our record on this route
-
-| Year | Loved ones carried |
-| --- | --- |
-| 2022 | 455 |
-| 2023 | 1,105 |
-| 2024 | 1,056 |
-| 2025 | 1,028 |
-| 2026 | 885 |
-
-*From Cargo Sales International's own shipment records. Counts are of completed bookings by year of travel.*
-
 ## Shipping human remains from the United States to Dominican Republic
 
 **Consular documentation.** Authorisations, apostilles, translations and the certified paperwork the destination requires. This is usually the part that decides the timing, and it is the part we are known for.
@@ -88,7 +76,7 @@ We collect from funeral homes in Miami, Houston and Los Angeles.
 
 **Have you shipped to Dominican Republic before?**
 
-Yes — 4,529 times since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
+Yes, regularly, and since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
 
 **How soon can you move someone to Dominican Republic?**
 

@@ -1,13 +1,13 @@
 # Repatriation from the United States to India
 
 > **Meta title:** Repatriation from the United States to India | Cargo Sales International
-> **Meta description:** The 8 documents needed to ship a loved one from the US to India, and who produces each. Cargo Sales International has carried 211 loved ones there. No booking fee.
+> **Meta description:** The 8 documents needed to ship a loved one from the US to India, and who produces each. Cargo Sales International has carried loved ones there since 2022. No booking fee.
 > **URL:** /repatriation/india/
 > **Index:** yes
 
 When a family needs someone brought home to India, the arrangements fall to you: the consulate, the paperwork, the airline, the timing. We have made those arrangements on this route many times, and we make them with you rather than handing you a form and a phone number.
 
-Cargo Sales International has carried **211 loved ones** to India between 2022 and 2026.
+Cargo Sales International has been carrying loved ones to India **since 2022**.
 
 ## What you need to ship a loved one from the US to India
 
@@ -51,18 +51,6 @@ Posts differ in what they handle. Chicago states it issues only the NOC and that
 - [Attestation of Death Documents - Consulate General of India, Atlanta](https://indiainatlanta.gov.in/eoial_pages/MjY,)
 - [Transportation of Mortal Remains - Embassy of India, Paris](https://www.eoiparis.gov.in/page/Transportation_of_mortal_remains/)
 
-## Our record on this route
-
-| Year | Loved ones carried |
-| --- | --- |
-| 2022 | 20 |
-| 2023 | 37 |
-| 2024 | 35 |
-| 2025 | 58 |
-| 2026 | 61 |
-
-*From Cargo Sales International's own shipment records. Counts are of completed bookings by year of travel.*
-
 ## Shipping human remains from the United States to India
 
 **Consular documentation.** Authorisations, apostilles, translations and the certified paperwork the destination requires. This is usually the part that decides the timing, and it is the part we are known for.
@@ -87,7 +75,7 @@ We collect from funeral homes in Miami, Houston and Los Angeles.
 
 **Have you shipped to India before?**
 
-Yes — 211 times since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
+Yes, regularly, and since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
 
 **How soon can you move someone to India?**
 

@@ -1,13 +1,13 @@
 # Repatriation from the United States to Costa Rica
 
 > **Meta title:** Repatriation from the United States to Costa Rica | Cargo Sales International
-> **Meta description:** The 2 documents needed to ship a loved one from the US to Costa Rica, and who produces each. Cargo Sales International has carried 56 loved ones there. No booking fee.
+> **Meta description:** The 2 documents needed to ship a loved one from the US to Costa Rica, and who produces each. Cargo Sales International has carried loved ones there since 2022. No booking fee.
 > **URL:** /repatriation/costa-rica/
 > **Index:** yes
 
 When a family needs someone brought home to Costa Rica, the arrangements fall to you: the consulate, the paperwork, the airline, the timing. We have made those arrangements on this route many times, and we make them with you rather than handing you a form and a phone number.
 
-Cargo Sales International has carried **56 loved ones** to Costa Rica between 2022 and 2026.
+Cargo Sales International has been carrying loved ones to Costa Rica **since 2022**.
 
 ## What you need to ship a loved one from the US to Costa Rica
 
@@ -47,18 +47,6 @@ Documents are presented to the Costa Rican consulate with jurisdiction over the 
 - [Traslado Internacional de Cadaveres documentos - Miami Apostilla](https://miamiapostilla.com/traslado-internacional-de-cadaveres-documentos/)
 - [Requisitos Importacion de Animales y Traslado de Cenizas Mortuorias - Consulado General de Costa Rica en Mexico](http://embajadadecostarica.com.mx/wp-content/uploads/2022/12/COSTA-RICA-Requisitos-Importacion-de-Animales-y-Traslado-de-Cenizas-Mortuorias.pdf) (2022)
 
-## Our record on this route
-
-| Year | Loved ones carried |
-| --- | --- |
-| 2022 | 3 |
-| 2023 | 13 |
-| 2024 | 14 |
-| 2025 | 10 |
-| 2026 | 16 |
-
-*From Cargo Sales International's own shipment records. Counts are of completed bookings by year of travel.*
-
 ## Shipping human remains from the United States to Costa Rica
 
 **Consular documentation.** Authorisations, apostilles, translations and the certified paperwork the destination requires. This is usually the part that decides the timing, and it is the part we are known for.
@@ -83,7 +71,7 @@ We collect from funeral homes in Miami, Houston and Los Angeles.
 
 **Have you shipped to Costa Rica before?**
 
-Yes — 56 times since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
+Yes, regularly, and since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
 
 **How soon can you move someone to Costa Rica?**
 

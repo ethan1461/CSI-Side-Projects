@@ -1,13 +1,13 @@
 # Repatriation from the United States to Trinidad and Tobago
 
 > **Meta title:** Repatriation from the United States to Trinidad and Tobago | Cargo Sales International
-> **Meta description:** The 7 documents needed to ship a loved one from the US to Trinidad and Tobago, and who produces each. Cargo Sales International has carried 61 loved ones there. No booking fee.
+> **Meta description:** The 7 documents needed to ship a loved one from the US to Trinidad and Tobago, and who produces each. Cargo Sales International has carried loved ones there since 2022. No booking fee.
 > **URL:** /repatriation/trinidad-and-tobago/
 > **Index:** yes
 
 When a family needs someone brought home to Trinidad and Tobago, the arrangements fall to you: the consulate, the paperwork, the airline, the timing. We have made those arrangements on this route many times, and we make them with you rather than handing you a form and a phone number.
 
-Cargo Sales International has carried **61 loved ones** to Trinidad and Tobago between 2022 and 2026.
+Cargo Sales International has been carrying loved ones to Trinidad and Tobago **since 2022**.
 
 ## What you need to ship a loved one from the US to Trinidad and Tobago
 
@@ -56,18 +56,6 @@ The Consulate General in New York handles deaths in nine northeastern states (Co
 - [Cremated Remains Guidelines 110825 - Trinidad and Tobago Ministry of Foreign and CARICOM Affairs](https://foreign.gov.tt/documents/1718/Cremated_Remains_Guidelines_110825.pdf) (2025)
 - [Disposition of Remains Report 2022 - U.S. Embassy in Trinidad and Tobago](https://common.usembassy.gov/wp-content/uploads/sites/52/2015/06/DISPOSITION-OF-REMAINS-REPORT-2022Trinidad-Tobago-Web-version-1.pdf) (2022)
 
-## Our record on this route
-
-| Year | Loved ones carried |
-| --- | --- |
-| 2022 | 11 |
-| 2023 | 14 |
-| 2024 | 16 |
-| 2025 | 10 |
-| 2026 | 10 |
-
-*From Cargo Sales International's own shipment records. Counts are of completed bookings by year of travel.*
-
 ## Shipping human remains from the United States to Trinidad and Tobago
 
 **Consular documentation.** Authorisations, apostilles, translations and the certified paperwork the destination requires. This is usually the part that decides the timing, and it is the part we are known for.
@@ -92,7 +80,7 @@ We collect from funeral homes in Miami, Houston and Los Angeles.
 
 **Have you shipped to Trinidad and Tobago before?**
 
-Yes — 61 times since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
+Yes, regularly, and since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
 
 **How soon can you move someone to Trinidad and Tobago?**
 

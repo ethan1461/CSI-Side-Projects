@@ -1,0 +1,17 @@
+{
+  "source_files": [
+    "data/derived/annual-totals.csv",
+    "reports/carrier-margin-resolved.md",
+    "reports/the-25m-gap.md",
+    "data/derived/adjacent-lane-sizing.csv",
+    "data/raw/geo_4_intl_dest_by_year.tsv",
+    "scripts/target_valuation_model.py (constants)"
+  ],
+  "output_rows": 6,
+  "script": "scripts/target_valuation_model.py",
+  "script_version": "1.0.0",
+  "run_timestamp": "2026-11-29T02:26:18.035016+00:00",
+  "dropped_identifier_columns": [],
+  "contains_decedent_data": false,
+  "note": "Pre-contact valuation framework. NO target has supplied financials. Every volume and margin input is [ESTIMATE] or [ASSUMPTION] with its basis in the script constants. Not a price. CLAUDE.md 7.3, 7.5."
+}

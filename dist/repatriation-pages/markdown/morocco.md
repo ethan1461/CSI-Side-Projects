@@ -1,13 +1,13 @@
 # Repatriation from the United States to Morocco
 
 > **Meta title:** Repatriation from the United States to Morocco | Cargo Sales International
-> **Meta description:** The 8 documents needed to ship a loved one from the US to Morocco, and who produces each. Cargo Sales International has carried 14 loved ones there. No booking fee.
+> **Meta description:** The 8 documents needed to ship a loved one from the US to Morocco, and who produces each. Cargo Sales International has carried loved ones there since 2023. No booking fee.
 > **URL:** /repatriation/morocco/
 > **Index:** yes
 
 When a family needs someone brought home to Morocco, the arrangements fall to you: the consulate, the paperwork, the airline, the timing. We have made those arrangements on this route many times, and we make them with you rather than handing you a form and a phone number.
 
-Cargo Sales International has carried **14 loved ones** to Morocco between 2023 and 2026.
+Cargo Sales International has been carrying loved ones to Morocco **since 2023**.
 
 ## What you need to ship a loved one from the US to Morocco
 
@@ -49,17 +49,6 @@ The Washington consular section (the Moroccan Embassy's consulate section) is th
 - [Services for Moroccan Citizens (Arabic version) - Embassy of Morocco, Washington](https://us.diplomatie.ma/index.php/en/%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D9%82%D9%86%D8%B5%D9%84%D9%8A%D8%A9-%D9%84%D9%84%D9%85%D9%88%D8%A7%D8%B7%D9%86%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D8%BA%D8%A7%D8%B1%D8%A8%D8%A9)
 - [Consulate Section of the Kingdom of Morocco in Washington DC](https://us.diplomatie.ma/en/consulate-section-kingdom-morocco-washington-dc)
 
-## Our record on this route
-
-| Year | Loved ones carried |
-| --- | --- |
-| 2023 | 2 |
-| 2024 | 3 |
-| 2025 | 4 |
-| 2026 | 5 |
-
-*From Cargo Sales International's own shipment records. Counts are of completed bookings by year of travel.*
-
 ## Shipping human remains from the United States to Morocco
 
 **Consular documentation.** Authorisations, apostilles, translations and the certified paperwork the destination requires. This is usually the part that decides the timing, and it is the part we are known for.
@@ -84,7 +73,7 @@ We collect from funeral homes in Miami, Houston and Los Angeles.
 
 **Have you shipped to Morocco before?**
 
-Yes — 14 times since 2023. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
+Yes, regularly, and since 2023. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
 
 **How soon can you move someone to Morocco?**
 

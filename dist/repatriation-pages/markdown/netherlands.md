@@ -1,13 +1,13 @@
 # Repatriation from the United States to Netherlands
 
 > **Meta title:** Repatriation from the United States to Netherlands | Cargo Sales International
-> **Meta description:** The 2 documents needed to ship a loved one from the US to Netherlands, and who produces each. Cargo Sales International has carried 36 loved ones there. No booking fee.
+> **Meta description:** The 2 documents needed to ship a loved one from the US to Netherlands, and who produces each. Cargo Sales International has carried loved ones there since 2023. No booking fee.
 > **URL:** /repatriation/netherlands/
 > **Index:** yes
 
 When a family needs someone brought home to Netherlands, the arrangements fall to you: the consulate, the paperwork, the airline, the timing. We have made those arrangements on this route many times, and we make them with you rather than handing you a form and a phone number.
 
-Cargo Sales International has carried **36 loved ones** to Netherlands between 2023 and 2026.
+Cargo Sales International has been carrying loved ones to Netherlands **since 2023**.
 
 ## What you need to ship a loved one from the US to Netherlands
 
@@ -37,17 +37,6 @@ The Dutch pages found do not name which Dutch consular post covers which US stat
 - [Repatriation - Netherlands Worldwide (Dutch Ministry of Foreign Affairs)](https://www.netherlandsworldwide.nl/death-abroad/repatriation)
 - [Transport of the deceased (laissez-passer) - Municipality of Hilversum](https://hilversum.nl/en/overlijden/vervoer-overledene-laissez-passer)
 
-## Our record on this route
-
-| Year | Loved ones carried |
-| --- | --- |
-| 2023 | 7 |
-| 2024 | 13 |
-| 2025 | 7 |
-| 2026 | 9 |
-
-*From Cargo Sales International's own shipment records. Counts are of completed bookings by year of travel.*
-
 ## Shipping human remains from the United States to Netherlands
 
 **Consular documentation.** Authorisations, apostilles, translations and the certified paperwork the destination requires. This is usually the part that decides the timing, and it is the part we are known for.
@@ -72,7 +61,7 @@ We collect from funeral homes in Miami, Houston and Los Angeles.
 
 **Have you shipped to Netherlands before?**
 
-Yes — 36 times since 2023. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
+Yes, regularly, and since 2023. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
 
 **How soon can you move someone to Netherlands?**
 

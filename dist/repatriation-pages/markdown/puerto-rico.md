@@ -1,13 +1,13 @@
 # Shipping a loved one home to Puerto Rico
 
 > **Meta title:** Shipping a loved one home to Puerto Rico | Cargo Sales International
-> **Meta description:** The 4 documents needed to ship a loved one from the US to Puerto Rico, and who produces each. Cargo Sales International has carried 2,211 loved ones there. No booking fee.
+> **Meta description:** The 4 documents needed to ship a loved one from the US to Puerto Rico, and who produces each. Cargo Sales International has carried loved ones there since 2022. No booking fee.
 > **URL:** /repatriation/puerto-rico/
 > **Index:** yes
 
 Puerto Rico is part of the United States, so bringing someone home there is a domestic shipment: no consulate, no foreign documentation, no customs entry. It is still a long way, on a schedule that does not run every day, and that is the part we handle. This is one of our most-travelled routes.
 
-Cargo Sales International has carried **2,211 loved ones** to Puerto Rico between 2022 and 2026.
+Cargo Sales International has carried **2,000+ loved ones** to Puerto Rico since 2022.
 
 ## What you need to ship a loved one from the US to Puerto Rico
 
@@ -46,18 +46,6 @@ Not applicable: this is a domestic shipment and no foreign government is involve
 - [Ley Núm. 208 de 2018, enmienda a la Ley de Servicios Funerarios de Puerto Rico - Lexjuris](https://www.lexjuris.com/lexlex/Leyes2018/lexl2018208.htm) (2018)
 - [Manual para el Director Funerario - Registro Demográfico y Estadísticas Vitales de Puerto Rico](https://estadisticas.pr/files/inventario/documentos-metodologicos/DS_Manual_para_los_Directores_Funerarios_20150101.pdf) (2015)
 
-## Our record on this route
-
-| Year | Loved ones carried |
-| --- | --- |
-| 2022 | 323 |
-| 2023 | 500 |
-| 2024 | 479 |
-| 2025 | 489 |
-| 2026 | 420 |
-
-*From Cargo Sales International's own shipment records. Counts are of completed bookings by year of travel.*
-
 ## Shipping human remains from the United States to Puerto Rico
 
 **Airline booking and routing.** We do not use airline interline departments. We hold the carrier relationships directly, which is why we confirm faster and at a better rate.
@@ -82,7 +70,7 @@ We collect from funeral homes in Miami, Houston and Los Angeles.
 
 **Have you shipped to Puerto Rico before?**
 
-Yes — 2,211 times since 2022. It is a route we know, with carriers we deal with regularly.
+Yes, regularly, and since 2022. It is a route we know, with carriers we deal with regularly.
 
 **How soon can you move someone to Puerto Rico?**
 

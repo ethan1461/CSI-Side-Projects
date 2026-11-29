@@ -1,13 +1,13 @@
 # Repatriation from the United States to Ethiopia
 
 > **Meta title:** Repatriation from the United States to Ethiopia | Cargo Sales International
-> **Meta description:** The 4 documents needed to ship a loved one from the US to Ethiopia, and who produces each. Cargo Sales International has carried 41 loved ones there. No booking fee.
+> **Meta description:** The 4 documents needed to ship a loved one from the US to Ethiopia, and who produces each. Cargo Sales International has carried loved ones there since 2022. No booking fee.
 > **URL:** /repatriation/ethiopia/
 > **Index:** yes
 
 When a family needs someone brought home to Ethiopia, the arrangements fall to you: the consulate, the paperwork, the airline, the timing. We have made those arrangements on this route many times, and we make them with you rather than handing you a form and a phone number.
 
-Cargo Sales International has carried **41 loved ones** to Ethiopia between 2022 and 2026.
+Cargo Sales International has been carrying loved ones to Ethiopia **since 2022**.
 
 ## What you need to ship a loved one from the US to Ethiopia
 
@@ -39,18 +39,6 @@ The embassy in Washington handles the application through its consular section. 
 - [Requirements for Shipping Human Remains - Embassy of Ethiopia, Washington](https://ethiopianembassy.org/?p=3486)
 - [Shipment of Human Remains to Ethiopia, Service Details - Embassy of Ethiopia consular portal](https://consular.ethiopianembassy.org/service-details_HR)
 
-## Our record on this route
-
-| Year | Loved ones carried |
-| --- | --- |
-| 2022 | 10 |
-| 2023 | 9 |
-| 2024 | 8 |
-| 2025 | 4 |
-| 2026 | 10 |
-
-*From Cargo Sales International's own shipment records. Counts are of completed bookings by year of travel.*
-
 ## Shipping human remains from the United States to Ethiopia
 
 **Consular documentation.** Authorisations, apostilles, translations and the certified paperwork the destination requires. This is usually the part that decides the timing, and it is the part we are known for.
@@ -75,7 +63,7 @@ We collect from funeral homes in Miami, Houston and Los Angeles.
 
 **Have you shipped to Ethiopia before?**
 
-Yes — 41 times since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
+Yes, regularly, and since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
 
 **How soon can you move someone to Ethiopia?**
 

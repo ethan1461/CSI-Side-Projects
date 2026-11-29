@@ -1,13 +1,13 @@
 # Repatriation from the United States to Ireland
 
 > **Meta title:** Repatriation from the United States to Ireland | Cargo Sales International
-> **Meta description:** The 2 documents needed to ship a loved one from the US to Ireland, and who produces each. Cargo Sales International has carried 114 loved ones there. No booking fee.
+> **Meta description:** The 2 documents needed to ship a loved one from the US to Ireland, and who produces each. Cargo Sales International has carried loved ones there since 2022. No booking fee.
 > **URL:** /repatriation/ireland/
 > **Index:** yes
 
 When a family needs someone brought home to Ireland, the arrangements fall to you: the consulate, the paperwork, the airline, the timing. We have made those arrangements on this route many times, and we make them with you rather than handing you a form and a phone number.
 
-Cargo Sales International has carried **114 loved ones** to Ireland between 2022 and 2026.
+Cargo Sales International has been carrying loved ones to Ireland **since 2022**.
 
 ## What is usually needed to ship a loved one to Ireland
 
@@ -37,18 +37,6 @@ The Embassy of Ireland in Washington and the Irish consulates in the US are the 
 - [Death abroad - Department of Foreign Affairs, Ireland](https://dfa.ie/travel/assistance-abroad/death-abroad/)
 - [Sending a body from Ireland for burial or cremation abroad - gov.ie](https://www.gov.ie/en/service/99a82-sending-a-body-from-ireland-for-burial-or-cremation-abroad)
 
-## Our record on this route
-
-| Year | Loved ones carried |
-| --- | --- |
-| 2022 | 12 |
-| 2023 | 23 |
-| 2024 | 16 |
-| 2025 | 30 |
-| 2026 | 33 |
-
-*From Cargo Sales International's own shipment records. Counts are of completed bookings by year of travel.*
-
 ## Shipping human remains from the United States to Ireland
 
 **Consular documentation.** Authorisations, apostilles, translations and the certified paperwork the destination requires. This is usually the part that decides the timing, and it is the part we are known for.
@@ -73,7 +61,7 @@ We collect from funeral homes in Miami, Houston and Los Angeles.
 
 **Have you shipped to Ireland before?**
 
-Yes — 114 times since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
+Yes, regularly, and since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
 
 **How soon can you move someone to Ireland?**
 

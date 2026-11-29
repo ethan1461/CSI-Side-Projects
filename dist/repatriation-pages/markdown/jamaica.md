@@ -1,13 +1,13 @@
 # Repatriation from the United States to Jamaica
 
 > **Meta title:** Repatriation from the United States to Jamaica | Cargo Sales International
-> **Meta description:** The 7 documents needed to ship a loved one from the US to Jamaica, and who produces each. Cargo Sales International has carried 594 loved ones there. No booking fee.
+> **Meta description:** The 7 documents needed to ship a loved one from the US to Jamaica, and who produces each. Cargo Sales International has carried loved ones there since 2022. No booking fee.
 > **URL:** /repatriation/jamaica/
 > **Index:** yes
 
 When a family needs someone brought home to Jamaica, the arrangements fall to you: the consulate, the paperwork, the airline, the timing. We have made those arrangements on this route many times, and we make them with you rather than handing you a form and a phone number.
 
-Cargo Sales International has carried **594 loved ones** to Jamaica between 2022 and 2026.
+Cargo Sales International has been carrying loved ones to Jamaica **since 2022**.
 
 ## What you need to ship a loved one from the US to Jamaica
 
@@ -51,18 +51,6 @@ These requirements come from Jamaica's Ministry of Foreign Affairs and its missi
 - [Transit permit needed for importation of bodies and ashes, says health authorities - Jamaica Observer](https://www.jamaicaobserver.com/2026/01/22/transit-permit-needed-importation-bodies-ashes-says-health-authorities/) (2026)
 - [Guidelines for the importation of Human Remains - Consulate General of Jamaica, Miami (Ministry of Health)](https://congenmiami.mfaft.gov.jm/pdf/Guidelines-for-the-importation-of-Human-Remains.pdf) (2018)
 
-## Our record on this route
-
-| Year | Loved ones carried |
-| --- | --- |
-| 2022 | 85 |
-| 2023 | 132 |
-| 2024 | 120 |
-| 2025 | 123 |
-| 2026 | 134 |
-
-*From Cargo Sales International's own shipment records. Counts are of completed bookings by year of travel.*
-
 ## Shipping human remains from the United States to Jamaica
 
 **Consular documentation.** Authorisations, apostilles, translations and the certified paperwork the destination requires. This is usually the part that decides the timing, and it is the part we are known for.
@@ -87,7 +75,7 @@ We collect from funeral homes in Miami, Houston and Los Angeles.
 
 **Have you shipped to Jamaica before?**
 
-Yes — 594 times since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
+Yes, regularly, and since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
 
 **How soon can you move someone to Jamaica?**
 

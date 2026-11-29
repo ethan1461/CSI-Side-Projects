@@ -1,13 +1,13 @@
 # Repatriation from the United States to Uganda
 
 > **Meta title:** Repatriation from the United States to Uganda | Cargo Sales International
-> **Meta description:** The 7 documents needed to ship a loved one from the US to Uganda, and who produces each. Cargo Sales International has carried 36 loved ones there. No booking fee.
+> **Meta description:** The 7 documents needed to ship a loved one from the US to Uganda, and who produces each. Cargo Sales International has carried loved ones there since 2022. No booking fee.
 > **URL:** /repatriation/uganda/
 > **Index:** yes
 
 When a family needs someone brought home to Uganda, the arrangements fall to you: the consulate, the paperwork, the airline, the timing. We have made those arrangements on this route many times, and we make them with you rather than handing you a form and a phone number.
 
-Cargo Sales International has carried **36 loved ones** to Uganda between 2022 and 2026.
+Cargo Sales International has been carrying loved ones to Uganda **since 2022**.
 
 ## What you need to ship a loved one from the US to Uganda
 
@@ -47,18 +47,6 @@ The Uganda Embassy in Washington publishes the certification procedure; the Ugan
 - [Official Documents - Embassy of the Republic of Uganda, Washington DC](https://washington.mofa.go.ug/node/48)
 - [Frequently asked questions and procedures at Entebbe International Airport - Uganda Civil Aviation Authority](https://caa.go.ug/frequently-asked-questions-and-procedures-in-relation-to-covid-19-requirements-at-entebbe-international-airport-as-per-april-27-2022/) (2022)
 
-## Our record on this route
-
-| Year | Loved ones carried |
-| --- | --- |
-| 2022 | 7 |
-| 2023 | 7 |
-| 2024 | 4 |
-| 2025 | 10 |
-| 2026 | 8 |
-
-*From Cargo Sales International's own shipment records. Counts are of completed bookings by year of travel.*
-
 ## Shipping human remains from the United States to Uganda
 
 **Consular documentation.** Authorisations, apostilles, translations and the certified paperwork the destination requires. This is usually the part that decides the timing, and it is the part we are known for.
@@ -83,7 +71,7 @@ We collect from funeral homes in Miami, Houston and Los Angeles.
 
 **Have you shipped to Uganda before?**
 
-Yes — 36 times since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
+Yes, regularly, and since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
 
 **How soon can you move someone to Uganda?**
 

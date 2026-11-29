@@ -1,13 +1,13 @@
 # Repatriation from the United States to Guatemala
 
 > **Meta title:** Repatriation from the United States to Guatemala | Cargo Sales International
-> **Meta description:** The 7 documents needed to ship a loved one from the US to Guatemala, and who produces each. Cargo Sales International has carried 2,804 loved ones there. No booking fee.
+> **Meta description:** The 7 documents needed to ship a loved one from the US to Guatemala, and who produces each. Cargo Sales International has carried loved ones there since 2022. No booking fee.
 > **URL:** /repatriation/guatemala/
 > **Index:** yes
 
 When a family needs someone brought home to Guatemala, the arrangements fall to you: the consulate, the paperwork, the airline, the timing. We have made those arrangements on this route many times, and we make them with you rather than handing you a form and a phone number.
 
-Cargo Sales International has carried **2,804 loved ones** to Guatemala between 2022 and 2026.
+Cargo Sales International has carried **2,000+ loved ones** to Guatemala since 2022.
 
 ## What you need to ship a loved one from the US to Guatemala
 
@@ -59,18 +59,6 @@ Jurisdiction follows the state where the death occurred, not the family's addres
 - [Disposition of Remains - U.S. Embassy in Guatemala](https://gt.usembassy.gov/disposition-of-remains-2/) (2024)
 - [Repatriation of Remains: Sending a Guatemalan's Body Home from the USA (2026 Guide) - Living in Guatemala](https://livinginguatemala.com/consulates/repatriation-of-remains-to-guatemala/) (2026)
 
-## Our record on this route
-
-| Year | Loved ones carried |
-| --- | --- |
-| 2022 | 375 |
-| 2023 | 656 |
-| 2024 | 669 |
-| 2025 | 592 |
-| 2026 | 512 |
-
-*From Cargo Sales International's own shipment records. Counts are of completed bookings by year of travel.*
-
 ## Shipping human remains from the United States to Guatemala
 
 **Consular documentation.** Authorisations, apostilles, translations and the certified paperwork the destination requires. This is usually the part that decides the timing, and it is the part we are known for.
@@ -95,7 +83,7 @@ We collect from funeral homes in Miami, Houston and Los Angeles.
 
 **Have you shipped to Guatemala before?**
 
-Yes — 2,804 times since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
+Yes, regularly, and since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
 
 **How soon can you move someone to Guatemala?**
 

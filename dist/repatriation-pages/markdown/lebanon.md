@@ -1,13 +1,13 @@
 # Repatriation from the United States to Lebanon
 
 > **Meta title:** Repatriation from the United States to Lebanon | Cargo Sales International
-> **Meta description:** The 3 documents needed to ship a loved one from the US to Lebanon, and who produces each. Cargo Sales International has carried 41 loved ones there. No booking fee.
+> **Meta description:** The 3 documents needed to ship a loved one from the US to Lebanon, and who produces each. Cargo Sales International has carried loved ones there since 2023. No booking fee.
 > **URL:** /repatriation/lebanon/
 > **Index:** yes
 
 When a family needs someone brought home to Lebanon, the arrangements fall to you: the consulate, the paperwork, the airline, the timing. We have made those arrangements on this route many times, and we make them with you rather than handing you a form and a phone number.
 
-Cargo Sales International has carried **41 loved ones** to Lebanon between 2023 and 2026.
+Cargo Sales International has been carrying loved ones to Lebanon **since 2023**.
 
 ## What you need to ship a loved one from the US to Lebanon
 
@@ -37,17 +37,6 @@ The Embassy of Lebanon in Washington and the Consulate General in New York each 
 - [Shipping of Human Remains Application - Consulate General of Lebanon, New York](https://nylebcons.org/wp-content/uploads/2024/09/Shipping-of-Human-Remains-Application.pdf) (2024)
 - [Remains - Consulate General of Lebanon, Detroit](https://www.lebanonconsulategdetroit.org/remains.html)
 
-## Our record on this route
-
-| Year | Loved ones carried |
-| --- | --- |
-| 2023 | 7 |
-| 2024 | 5 |
-| 2025 | 15 |
-| 2026 | 14 |
-
-*From Cargo Sales International's own shipment records. Counts are of completed bookings by year of travel.*
-
 ## Shipping human remains from the United States to Lebanon
 
 **Consular documentation.** Authorisations, apostilles, translations and the certified paperwork the destination requires. This is usually the part that decides the timing, and it is the part we are known for.
@@ -72,7 +61,7 @@ We collect from funeral homes in Miami, Houston and Los Angeles.
 
 **Have you shipped to Lebanon before?**
 
-Yes — 41 times since 2023. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
+Yes, regularly, and since 2023. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
 
 **How soon can you move someone to Lebanon?**
 

@@ -1,13 +1,13 @@
 # Repatriation from the United States to Colombia
 
 > **Meta title:** Repatriation from the United States to Colombia | Cargo Sales International
-> **Meta description:** The 4 documents needed to ship a loved one from the US to Colombia, and who produces each. Cargo Sales International has carried 402 loved ones there. No booking fee.
+> **Meta description:** The 4 documents needed to ship a loved one from the US to Colombia, and who produces each. Cargo Sales International has carried loved ones there since 2022. No booking fee.
 > **URL:** /repatriation/colombia/
 > **Index:** yes
 
 When a family needs someone brought home to Colombia, the arrangements fall to you: the consulate, the paperwork, the airline, the timing. We have made those arrangements on this route many times, and we make them with you rather than handing you a form and a phone number.
 
-Cargo Sales International has carried **402 loved ones** to Colombia between 2022 and 2026.
+Cargo Sales International has been carrying loved ones to Colombia **since 2022**.
 
 ## What you need to ship a loved one from the US to Colombia
 
@@ -47,18 +47,6 @@ Colombia's foreign ministry says it advises and accompanies families but has no 
 - [Cancillería explica sus alcances en materia de repatriación de restos humanos - Cancillería de Colombia](https://cancilleria.gov.co/sala-de-prensa/noticias/cancilleria-explica-sus-alcances-en-materia-de-repatriacion-de-restos-humanos-y-reitera-la-importancia-de-adquirir-una-poliza-de-viaje)
 - [¿Cómo trasladar un cuerpo a Colombia desde el exterior? - Colombia Hub](https://colombiahub.org/guia-consular-como-trasladar-un-cuerpo-a-colombia-desde-el-exterior/?lng=en)
 
-## Our record on this route
-
-| Year | Loved ones carried |
-| --- | --- |
-| 2022 | 40 |
-| 2023 | 81 |
-| 2024 | 90 |
-| 2025 | 81 |
-| 2026 | 110 |
-
-*From Cargo Sales International's own shipment records. Counts are of completed bookings by year of travel.*
-
 ## Shipping human remains from the United States to Colombia
 
 **Consular documentation.** Authorisations, apostilles, translations and the certified paperwork the destination requires. This is usually the part that decides the timing, and it is the part we are known for.
@@ -83,7 +71,7 @@ We collect from funeral homes in Miami, Houston and Los Angeles.
 
 **Have you shipped to Colombia before?**
 
-Yes — 402 times since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
+Yes, regularly, and since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
 
 **How soon can you move someone to Colombia?**
 

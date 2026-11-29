@@ -1,13 +1,13 @@
 # Repatriation from the United States to Greece
 
 > **Meta title:** Repatriation from the United States to Greece | Cargo Sales International
-> **Meta description:** The 4 documents needed to ship a loved one from the US to Greece, and who produces each. Cargo Sales International has carried 120 loved ones there. No booking fee.
+> **Meta description:** The 4 documents needed to ship a loved one from the US to Greece, and who produces each. Cargo Sales International has carried loved ones there since 2022. No booking fee.
 > **URL:** /repatriation/greece/
 > **Index:** yes
 
 When a family needs someone brought home to Greece, the arrangements fall to you: the consulate, the paperwork, the airline, the timing. We have made those arrangements on this route many times, and we make them with you rather than handing you a form and a phone number.
 
-Cargo Sales International has carried **120 loved ones** to Greece between 2022 and 2026.
+Cargo Sales International has been carrying loved ones to Greece **since 2022**.
 
 ## What you need to ship a loved one from the US to Greece
 
@@ -42,18 +42,6 @@ The transport certificate comes from the Greek consular authority for the distri
 - [Metafora Soroy, Oston kai Tefras - Greek Ministry of Foreign Affairs (USA)](https://www.mfa.gr/usa/services/loipes-ypiresies/metafora-soroy-oston-kai-tefras/)
 - [Metafora Soroy, Oston kai Tefras - Greek Ministry of Foreign Affairs](https://www.mfa.gr/services/dioikitikes-upotheseis/metafora-soroy-oston-kai-tefras/)
 
-## Our record on this route
-
-| Year | Loved ones carried |
-| --- | --- |
-| 2022 | 10 |
-| 2023 | 26 |
-| 2024 | 28 |
-| 2025 | 26 |
-| 2026 | 30 |
-
-*From Cargo Sales International's own shipment records. Counts are of completed bookings by year of travel.*
-
 ## Shipping human remains from the United States to Greece
 
 **Consular documentation.** Authorisations, apostilles, translations and the certified paperwork the destination requires. This is usually the part that decides the timing, and it is the part we are known for.
@@ -78,7 +66,7 @@ We collect from funeral homes in Miami, Houston and Los Angeles.
 
 **Have you shipped to Greece before?**
 
-Yes — 120 times since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
+Yes, regularly, and since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
 
 **How soon can you move someone to Greece?**
 

@@ -1,13 +1,13 @@
 # Repatriation from the United States to Saint Lucia
 
 > **Meta title:** Repatriation from the United States to Saint Lucia | Cargo Sales International
-> **Meta description:** The 2 documents needed to ship a loved one from the US to Saint Lucia, and who produces each. Cargo Sales International has carried 27 loved ones there. No booking fee.
+> **Meta description:** The 2 documents needed to ship a loved one from the US to Saint Lucia, and who produces each. Cargo Sales International has carried loved ones there since 2022. No booking fee.
 > **URL:** /repatriation/saint-lucia/
 > **Index:** yes
 
 When a family needs someone brought home to Saint Lucia, the arrangements fall to you: the consulate, the paperwork, the airline, the timing. We have made those arrangements on this route many times, and we make them with you rather than handing you a form and a phone number.
 
-Cargo Sales International has carried **27 loved ones** to Saint Lucia between 2022 and 2026.
+Cargo Sales International has been carrying loved ones to Saint Lucia **since 2022**.
 
 ## What is usually needed to ship a loved one to Saint Lucia
 
@@ -37,18 +37,6 @@ No consular role was found; Saint Lucia's regime sits with its Ministry of Healt
 - [Public Health (Transportation of Human Remains) Regulations - Revised Laws of Saint Lucia](https://www.attorneygeneralchambers.com/laws-of-saint-lucia/public-health-act/public-health-(transportation-of-human-remains)-regulations-section-9-(statutory-instruments-19-1978-and-31-2020))
 - [Public Health Act section 8A - Revised Laws of Saint Lucia](https://attorneygeneralchambers.com/laws-of-saint-lucia/public-health-act/section-8a)
 
-## Our record on this route
-
-| Year | Loved ones carried |
-| --- | --- |
-| 2022 | 2 |
-| 2023 | 11 |
-| 2024 | 5 |
-| 2025 | 5 |
-| 2026 | 4 |
-
-*From Cargo Sales International's own shipment records. Counts are of completed bookings by year of travel.*
-
 ## Shipping human remains from the United States to Saint Lucia
 
 **Consular documentation.** Authorisations, apostilles, translations and the certified paperwork the destination requires. This is usually the part that decides the timing, and it is the part we are known for.
@@ -73,7 +61,7 @@ We collect from funeral homes in Miami, Houston and Los Angeles.
 
 **Have you shipped to Saint Lucia before?**
 
-Yes — 27 times since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
+Yes, regularly, and since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
 
 **How soon can you move someone to Saint Lucia?**
 

@@ -1,13 +1,13 @@
 # Repatriation from the United States to Bahamas
 
 > **Meta title:** Repatriation from the United States to Bahamas | Cargo Sales International
-> **Meta description:** The 2 documents needed to ship a loved one from the US to Bahamas, and who produces each. Cargo Sales International has carried 18 loved ones there. No booking fee.
+> **Meta description:** The 2 documents needed to ship a loved one from the US to Bahamas, and who produces each. Cargo Sales International has carried loved ones there since 2023. No booking fee.
 > **URL:** /repatriation/bahamas/
 > **Index:** yes
 
 When a family needs someone brought home to Bahamas, the arrangements fall to you: the consulate, the paperwork, the airline, the timing. We have made those arrangements on this route many times, and we make them with you rather than handing you a form and a phone number.
 
-Cargo Sales International has carried **18 loved ones** to Bahamas between 2023 and 2026.
+Cargo Sales International has been carrying loved ones to Bahamas **since 2023**.
 
 ## What is usually needed to ship a loved one to Bahamas
 
@@ -40,17 +40,6 @@ No Bahamian consular source was found, including for the Miami consulate.
 - [Bahamas High Commission, Canada — page on shipping human remains (as summarised in search)](https://www.bahighco.ca/?p=235)
 - [When someone dies in the Bahamas — UK FCDO](https://gov.uk/guidance/when-someone-dies-in-the-bahamas)
 
-## Our record on this route
-
-| Year | Loved ones carried |
-| --- | --- |
-| 2023 | 6 |
-| 2024 | 5 |
-| 2025 | 4 |
-| 2026 | 3 |
-
-*From Cargo Sales International's own shipment records. Counts are of completed bookings by year of travel.*
-
 ## Shipping human remains from the United States to Bahamas
 
 **Consular documentation.** Authorisations, apostilles, translations and the certified paperwork the destination requires. This is usually the part that decides the timing, and it is the part we are known for.
@@ -75,7 +64,7 @@ We collect from funeral homes in Miami, Houston and Los Angeles.
 
 **Have you shipped to Bahamas before?**
 
-Yes — 18 times since 2023. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
+Yes, regularly, and since 2023. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
 
 **How soon can you move someone to Bahamas?**
 

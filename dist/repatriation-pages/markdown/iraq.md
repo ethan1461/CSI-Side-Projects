@@ -1,13 +1,13 @@
 # Repatriation from the United States to Iraq
 
 > **Meta title:** Repatriation from the United States to Iraq | Cargo Sales International
-> **Meta description:** The 4 documents needed to ship a loved one from the US to Iraq, and who produces each. Cargo Sales International has carried 14 loved ones there. No booking fee.
+> **Meta description:** The 4 documents needed to ship a loved one from the US to Iraq, and who produces each. Cargo Sales International has carried loved ones there since 2022. No booking fee.
 > **URL:** /repatriation/iraq/
 > **Index:** yes
 
 When a family needs someone brought home to Iraq, the arrangements fall to you: the consulate, the paperwork, the airline, the timing. We have made those arrangements on this route many times, and we make them with you rather than handing you a form and a phone number.
 
-Cargo Sales International has carried **14 loved ones** to Iraq between 2022 and 2026.
+Cargo Sales International has been carrying loved ones to Iraq **since 2022**.
 
 ## What you need to ship a loved one from the US to Iraq
 
@@ -43,17 +43,6 @@ Iraq has an embassy in Washington and a consulate general in Los Angeles; the Lo
 - [Requirements for the issuance of death certificates - Iraqi Consulate General, Los Angeles](https://mofa.gov.iq/losangeles/?p=2387)
 - [Transferring janazah (deceased) to Kurdistan - Kurdistan Regional Government, US representation](https://us.gov.krd/en/services/transferring-janazah-deceased-to-kurdistan)
 
-## Our record on this route
-
-| Year | Loved ones carried |
-| --- | --- |
-| 2022 | 2 |
-| 2024 | 5 |
-| 2025 | 5 |
-| 2026 | 2 |
-
-*From Cargo Sales International's own shipment records. Counts are of completed bookings by year of travel.*
-
 ## Shipping human remains from the United States to Iraq
 
 **Consular documentation.** Authorisations, apostilles, translations and the certified paperwork the destination requires. This is usually the part that decides the timing, and it is the part we are known for.
@@ -78,7 +67,7 @@ We collect from funeral homes in Miami, Houston and Los Angeles.
 
 **Have you shipped to Iraq before?**
 
-Yes — 14 times since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
+Yes, regularly, and since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
 
 **How soon can you move someone to Iraq?**
 

@@ -103,11 +103,13 @@ FONTS = (
 # Note for whoever maintains this: the site says "+24 years" and `CLAUDE.md` §1 says
 # 23. The pages use the site's figure because they sit beside pages making that
 # claim, and one site contradicting itself is the worse error. Raised with Ethan.
+#
+# "100% female owned" was removed on Ethan's instruction, 2026-11-29, even though the
+# live site publishes it. Do not reinstate it without asking him.
 SITE_PROOF = (
     ("+100k", "Cases safely shipped"),
     ("+24", "Years of logistics experience"),
     ("24 hrs", "We are not a call center"),
-    ("100%", "Female owned"),
 )
 
 HERO_IMAGE_BRIEF = """\
@@ -339,7 +341,7 @@ border:1px solid rgba(255,255,255,.2);margin-bottom:26px}}
 
 /* ---- stat cards ---- */
 .stats{{background:var(--surface-alt);padding:50px 0}}
-.stats .row{{display:grid;grid-template-columns:repeat(4,1fr);gap:30px}}
+.stats .row{{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}}
 .stat{{background:var(--surface);border-radius:20px;box-shadow:var(--shadow-card);
 padding:34px 24px;text-align:center}}
 .stat .n{{font:700 44px/1.2 var(--font-body);color:var(--csi-navy)}}

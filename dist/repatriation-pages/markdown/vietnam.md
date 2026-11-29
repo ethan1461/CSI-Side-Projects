@@ -1,13 +1,13 @@
 # Repatriation from the United States to Vietnam
 
 > **Meta title:** Repatriation from the United States to Vietnam | Cargo Sales International
-> **Meta description:** The 5 documents needed to ship a loved one from the US to Vietnam, and who produces each. Cargo Sales International has carried 74 loved ones there. No booking fee.
+> **Meta description:** The 5 documents needed to ship a loved one from the US to Vietnam, and who produces each. Cargo Sales International has carried loved ones there since 2022. No booking fee.
 > **URL:** /repatriation/vietnam/
 > **Index:** yes
 
 When a family needs someone brought home to Vietnam, the arrangements fall to you: the consulate, the paperwork, the airline, the timing. We have made those arrangements on this route many times, and we make them with you rather than handing you a form and a phone number.
 
-Cargo Sales International has carried **74 loved ones** to Vietnam between 2022 and 2026.
+Cargo Sales International has been carrying loved ones to Vietnam **since 2022**.
 
 ## What you need to ship a loved one from the US to Vietnam
 
@@ -45,18 +45,6 @@ The Embassy of Viet Nam in Washington and the Consulate General in San Francisco
 - [Cremated remains / dead body to Vietnam - Embassy of Viet Nam, New Delhi](https://vietnamembassydelhi.in/cremated-remains-dead-body-to-vietnam/)
 - [Repatriation of the body from Russia to Vietnam - Ritual.ru](https://en.ritual.ru/articles/repatriation-of-the-body-from-russia-to-vietnam)
 
-## Our record on this route
-
-| Year | Loved ones carried |
-| --- | --- |
-| 2022 | 14 |
-| 2023 | 8 |
-| 2024 | 19 |
-| 2025 | 19 |
-| 2026 | 14 |
-
-*From Cargo Sales International's own shipment records. Counts are of completed bookings by year of travel.*
-
 ## Shipping human remains from the United States to Vietnam
 
 **Consular documentation.** Authorisations, apostilles, translations and the certified paperwork the destination requires. This is usually the part that decides the timing, and it is the part we are known for.
@@ -81,7 +69,7 @@ We collect from funeral homes in Miami, Houston and Los Angeles.
 
 **Have you shipped to Vietnam before?**
 
-Yes — 74 times since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
+Yes, regularly, and since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
 
 **How soon can you move someone to Vietnam?**
 

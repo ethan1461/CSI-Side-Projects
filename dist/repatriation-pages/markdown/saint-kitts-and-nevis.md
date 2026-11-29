@@ -1,13 +1,13 @@
 # Repatriation from the United States to Saint Kitts and Nevis
 
 > **Meta title:** Repatriation from the United States to Saint Kitts and Nevis | Cargo Sales International
-> **Meta description:** The 7 documents needed to ship a loved one from the US to Saint Kitts and Nevis, and who produces each. Cargo Sales International has carried 23 loved ones there. No booking fee.
+> **Meta description:** The 7 documents needed to ship a loved one from the US to Saint Kitts and Nevis, and who produces each. Cargo Sales International has carried loved ones there since 2022. No booking fee.
 > **URL:** /repatriation/saint-kitts-and-nevis/
 > **Index:** yes
 
 When a family needs someone brought home to Saint Kitts and Nevis, the arrangements fall to you: the consulate, the paperwork, the airline, the timing. We have made those arrangements on this route many times, and we make them with you rather than handing you a form and a phone number.
 
-Cargo Sales International has carried **23 loved ones** to Saint Kitts and Nevis between 2022 and 2026.
+Cargo Sales International has been carrying loved ones to Saint Kitts and Nevis **since 2022**.
 
 ## What you need to ship a loved one from the US to Saint Kitts and Nevis
 
@@ -47,18 +47,6 @@ Requirements were found for the London and Ottawa/Toronto posts only. Whether th
 - [Repatriation — St Kitts and Nevis High Commission, UK](https://stkittsnevishcuk.gov.kn/repatriation)
 - [Cremated Human Remains — St Kitts and Nevis High Commission, Ottawa](https://sknhcottawa.gov.kn/wp-content/uploads/2018/07/Cremated-Human-Remains.pdf) (2018)
 
-## Our record on this route
-
-| Year | Loved ones carried |
-| --- | --- |
-| 2022 | 2 |
-| 2023 | 7 |
-| 2024 | 2 |
-| 2025 | 9 |
-| 2026 | 3 |
-
-*From Cargo Sales International's own shipment records. Counts are of completed bookings by year of travel.*
-
 ## Shipping human remains from the United States to Saint Kitts and Nevis
 
 **Consular documentation.** Authorisations, apostilles, translations and the certified paperwork the destination requires. This is usually the part that decides the timing, and it is the part we are known for.
@@ -83,7 +71,7 @@ We collect from funeral homes in Miami, Houston and Los Angeles.
 
 **Have you shipped to Saint Kitts and Nevis before?**
 
-Yes — 23 times since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
+Yes, regularly, and since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
 
 **How soon can you move someone to Saint Kitts and Nevis?**
 

@@ -1,13 +1,13 @@
 # Repatriation from the United States to Haiti
 
 > **Meta title:** Repatriation from the United States to Haiti | Cargo Sales International
-> **Meta description:** The 6 documents needed to ship a loved one from the US to Haiti, and who produces each. Cargo Sales International has carried 69 loved ones there. No booking fee.
+> **Meta description:** The 6 documents needed to ship a loved one from the US to Haiti, and who produces each. Cargo Sales International has carried loved ones there since 2022. No booking fee.
 > **URL:** /repatriation/haiti/
 > **Index:** yes
 
 When a family needs someone brought home to Haiti, the arrangements fall to you: the consulate, the paperwork, the airline, the timing. We have made those arrangements on this route many times, and we make them with you rather than handing you a form and a phone number.
 
-Cargo Sales International has carried **69 loved ones** to Haiti between 2022 and 2026.
+Cargo Sales International has been carrying loved ones to Haiti **since 2022**.
 
 ## What you need to ship a loved one from the US to Haiti
 
@@ -48,18 +48,6 @@ The Embassy of Haiti in Washington publishes the procedure we could read, and th
 - [Transporting Human Remains from the United States to Haiti - Consulate of Haiti, Chicago](https://haitianconsulatechicago.com/?p=36)
 - [Importation of Human Remains into the U.S. for Burial, Entombment, or Cremation - CDC](https://cdc.gov/importation/human-remains/index.html)
 
-## Our record on this route
-
-| Year | Loved ones carried |
-| --- | --- |
-| 2022 | 24 |
-| 2023 | 22 |
-| 2024 | 12 |
-| 2025 | 2 |
-| 2026 | 9 |
-
-*From Cargo Sales International's own shipment records. Counts are of completed bookings by year of travel.*
-
 ## Shipping human remains from the United States to Haiti
 
 **Consular documentation.** Authorisations, apostilles, translations and the certified paperwork the destination requires. This is usually the part that decides the timing, and it is the part we are known for.
@@ -84,7 +72,7 @@ We collect from funeral homes in Miami, Houston and Los Angeles.
 
 **Have you shipped to Haiti before?**
 
-Yes — 69 times since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
+Yes, regularly, and since 2022. It is a route we know, with carriers we deal with regularly. And consulates we deal with regularly.
 
 **How soon can you move someone to Haiti?**
 

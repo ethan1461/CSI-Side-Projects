@@ -10,6 +10,7 @@ import {
   Reveal,
   Eyebrow,
 } from "@/components/shared";
+import { ScrollPlane } from "@/components/ScrollPlane";
 
 function HeroSection() {
   const [mounted, setMounted] = useState(false);
@@ -392,11 +393,12 @@ export default function Home() {
   };
 
   return (
-    <main className="min-h-screen">
+    <main className="min-h-screen relative">
       {showIntro && !introComplete && (
         <PlaneIntroAnimation onComplete={handleIntroComplete} />
       )}
       <Navigation />
+      <ScrollPlane />
       <HeroSection />
       <StatsSection />
       <ServicesSection />

@@ -1,0 +1,28 @@
+{
+  "title": "What CSI keeps, after the price and after the cost of doing the deal",
+  "subtitle": "In $ thousands. Value ceiling less purchase price, legal, accounting, tax and integration. Base case, estimates",
+  "max": 500,
+  "unit": "K",
+  "rows": [
+    {
+      "label": "Pierson (Miami)",
+      "value": 440
+    },
+    {
+      "label": "ABOVE International Transport",
+      "value": 401
+    },
+    {
+      "label": "internationalremainsshipping.com",
+      "value": 245
+    },
+    {
+      "label": "mortuary-shipping.com",
+      "value": 107
+    },
+    {
+      "label": "La Nacional (Miami)",
+      "value": 11
+    }
+  ]
+}

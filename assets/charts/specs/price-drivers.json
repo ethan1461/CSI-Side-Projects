@@ -1,0 +1,13 @@
+{
+  "title": "One number decides the price, and it is the one we can actually go and find out",
+  "subtitle": "How far the price moves when each input alone is swung across its plausible range. ABOVE International, base price $1.36M",
+  "max": 170,
+  "unit": "%",
+  "rows": [
+    {"label": "How many shipments it moves", "value": 162},
+    {"label": "Its profit margin", "value": 87},
+    {"label": "The multiple we pay", "value": 70},
+    {"label": "Revenue per shipment", "value": 31},
+    {"label": "Platform revenue share", "value": 7}
+  ]
+}

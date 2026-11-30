@@ -1,0 +1,56 @@
+{
+  "form": "range",
+  "money": true,
+  "title": "What each business could be worth, and what we should pay",
+  "subtitle": "The width of each band is what we do not know. It narrows only after a conversation.",
+  "rows": [
+    {
+      "label": "ABOVE Intl",
+      "low": 173250.0,
+      "base": 1089000.0,
+      "high": 5486250.0,
+      "markers": [
+        {
+          "value": 1359279.20136,
+          "style": "solid"
+        },
+        {
+          "value": 1989930.6712,
+          "style": "hollow"
+        }
+      ]
+    },
+    {
+      "label": "Pierson",
+      "low": 157500.0,
+      "base": 1155000.0,
+      "high": 5670000.0,
+      "markers": [
+        {
+          "value": 1454273.63424,
+          "style": "solid"
+        },
+        {
+          "value": 2152578.7808,
+          "style": "hollow"
+        }
+      ]
+    },
+    {
+      "label": "La Nacional",
+      "low": 49875.0,
+      "base": 456000.0,
+      "high": 2394000.0,
+      "markers": [
+        {
+          "value": 540182.8780799999,
+          "style": "solid"
+        },
+        {
+          "value": 736609.5935999999,
+          "style": "hollow"
+        }
+      ]
+    }
+  ]
+}

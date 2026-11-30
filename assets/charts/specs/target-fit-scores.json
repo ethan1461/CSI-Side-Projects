@@ -1,0 +1,12 @@
+{
+  "title": "Strategic fit, scored against the seven criteria",
+  "subtitle": "Higher is a better fit for CSI specifically, not a judgment of the business",
+  "max": 100,
+  "rows": [
+    {"label": "Pierson (Miami)", "value": 74},
+    {"label": "ABOVE International Transport", "value": 69},
+    {"label": "La Nacional (Miami)", "value": 58},
+    {"label": "internationalremainsshipping.com", "value": null, "note": "not scored — we do not know who they are"},
+    {"label": "mortuary-shipping.com", "value": null, "note": "not scored — we do not know who they are"}
+  ]
+}

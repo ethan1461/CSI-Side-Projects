@@ -1,0 +1,13 @@
+{
+  "title": "Deal costs eat small deals: legal, accounting, tax and integration as a share of the price",
+  "subtitle": "The fixed component is about $125,000 whether the price is $400,000 or $1.5M",
+  "max": 50,
+  "unit": "%",
+  "rows": [
+    {"label": "Advertiser D2  ·  $377K deal", "value": 49},
+    {"label": "La Nacional  ·  $540K deal", "value": 34},
+    {"label": "Advertiser D1  ·  $699K deal", "value": 30},
+    {"label": "Pierson  ·  $1,454K deal", "value": 18},
+    {"label": "ABOVE International  ·  $1,359K deal", "value": 17}
+  ]
+}

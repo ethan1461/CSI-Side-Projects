@@ -1,0 +1,24 @@
+{
+  "title": "Where the value in a deal actually comes from",
+  "subtitle": "Annual run-rate savings in $ thousands, ABOVE International at base volume, before a 30% realization haircut and the platform revenue share",
+  "max": 130,
+  "unit": "K",
+  "rows": [
+    {
+      "label": "Their freight on our carrier rates",
+      "value": 121
+    },
+    {
+      "label": "Their back office switched off",
+      "value": 120
+    },
+    {
+      "label": "Our desk absorbs the bookings",
+      "value": 39
+    },
+    {
+      "label": "Cross-sell into their customers",
+      "value": 23
+    }
+  ]
+}

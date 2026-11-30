@@ -3,49 +3,113 @@
 import { useEffect, useRef, useState, useCallback } from "react";
 
 const GATEWAYS = [
-  { code: "JFK", label: "New York" },
-  { code: "BOS", label: "Boston" },
-  { code: "IAD", label: "Washington" },
-  { code: "MIA", label: "Miami" },
-  { code: "IAH", label: "Houston" },
-  { code: "DFW", label: "Dallas" },
-  { code: "LAX", label: "Los Angeles" },
-  { code: "SFO", label: "San Francisco" },
+  { code: "JFK" },
+  { code: "BOS" },
+  { code: "IAD" },
+  { code: "MIA" },
+  { code: "IAH" },
+  { code: "DFW" },
+  { code: "LAX" },
+  { code: "SFO" },
 ];
 
 function PlaneIcon() {
   return (
     <svg
-      width="80"
-      height="80"
-      viewBox="0 0 80 80"
+      width="140"
+      height="140"
+      viewBox="0 0 140 140"
       fill="none"
-      style={{ filter: "drop-shadow(0 4px 16px rgba(0,0,0,0.5))" }}
+      style={{ filter: "drop-shadow(0 2px 20px rgba(0,0,0,0.35))" }}
     >
-      <ellipse cx="40" cy="40" rx="32" ry="6" fill="#C8D6E0" transform="rotate(-15 40 40)" />
-      <ellipse cx="38" cy="38.5" rx="28" ry="3" fill="#DDE6ED" transform="rotate(-15 40 40)" />
-      <ellipse cx="68" cy="32.5" rx="6" ry="3.5" fill="#B0C0CC" transform="rotate(-15 68 32.5)" />
-      <path d="M 32 36 L 20 18 L 24 17 L 46 34" fill="#A0B4C4" />
-      <path d="M 32 44 L 20 62 L 24 63 L 46 46" fill="#8EA8BA" />
-      <line x1="26" y1="20" x2="42" y2="35" stroke="#8EA8BA" strokeWidth="0.5" />
-      <line x1="26" y1="60" x2="42" y2="45" stroke="#7A96AA" strokeWidth="0.5" />
-      <path d="M 14 38 L 8 24 L 12 23 L 18 36" fill="#0088B3" />
-      <path d="M 10 28 Q 12 26, 15 27 Q 17 28, 14 30 Q 11 31, 10 28Z" fill="#8FD3E8" opacity="0.8" />
-      <path d="M 12 40 L 6 34 L 8 33 L 16 38" fill="#90A8B8" />
-      <path d="M 12 40 L 6 46 L 8 47 L 16 42" fill="#85A0B2" />
-      <ellipse cx="30" cy="31" rx="4" ry="2" fill="#8A9EAE" transform="rotate(-15 30 31)" />
-      <ellipse cx="30" cy="49" rx="4" ry="2" fill="#8A9EAE" transform="rotate(-15 30 49)" />
-      {[0, 1, 2, 3, 4, 5, 6, 7].map((i) => (
-        <circle
-          key={i}
-          cx={28 + i * 5}
-          cy={40 - i * 1.3}
-          r="0.8"
-          fill="#6090B0"
+      {/* Top-down commercial aircraft — nose points right (+x) */}
+      <g transform="translate(70 70) rotate(-20) translate(-70 -70)">
+        {/* Fuselage */}
+        <path
+          d="M 20 70 Q 20 62, 40 60 L 110 64 Q 125 67, 125 70 Q 125 73, 110 76 L 40 80 Q 20 78, 20 70Z"
+          fill="#D0DAE2"
+        />
+        {/* Fuselage highlight (top half shine) */}
+        <path
+          d="M 25 70 Q 25 64, 42 62 L 108 65.5 Q 122 68, 122 70 L 42 72 Q 25 71, 25 70Z"
+          fill="#E2EAF0"
+          opacity="0.7"
+        />
+        {/* Nose cone */}
+        <path
+          d="M 110 64 Q 132 67, 135 70 Q 132 73, 110 76 L 110 64Z"
+          fill="#B8C8D4"
+        />
+        {/* Cockpit windows */}
+        <path
+          d="M 118 68 Q 124 69, 126 70 Q 124 71, 118 72Z"
+          fill="#3A6E8A"
           opacity="0.6"
         />
-      ))}
-      <path d="M 64 33 L 66 32 L 68 32.5 L 66 33.5Z" fill="#4080A0" opacity="0.7" />
+
+        {/* Main wings */}
+        <path
+          d="M 55 68 L 38 32 Q 39 30, 42 30 L 52 31 L 72 66"
+          fill="#B0C0CC"
+        />
+        <path
+          d="M 55 72 L 38 108 Q 39 110, 42 110 L 52 109 L 72 74"
+          fill="#A0B4C2"
+        />
+        {/* Wing surface detail */}
+        <line x1="45" y1="38" x2="65" y2="67" stroke="#98B0BE" strokeWidth="0.5" />
+        <line x1="45" y1="102" x2="65" y2="73" stroke="#90A8B8" strokeWidth="0.5" />
+
+        {/* Engine nacelles */}
+        <ellipse cx="52" cy="48" rx="6" ry="3" fill="#8A9EAE" />
+        <ellipse cx="52" cy="48" rx="4" ry="2" fill="#A0B4C2" />
+        <ellipse cx="52" cy="92" rx="6" ry="3" fill="#8A9EAE" />
+        <ellipse cx="52" cy="92" rx="4" ry="2" fill="#A0B4C2" />
+
+        {/* Vertical stabilizer (tail fin) — CSI Wing Teal */}
+        <path
+          d="M 22 68 L 12 42 Q 13 39, 16 39 L 22 40 L 28 66"
+          fill="#0088B3"
+        />
+        {/* CSI swoosh mark on tail */}
+        <path
+          d="M 14 48 Q 18 44, 22 46 Q 25 48, 22 52 Q 18 54, 14 48Z"
+          fill="#8FD3E8"
+          opacity="0.85"
+        />
+
+        {/* Horizontal stabilizers */}
+        <path
+          d="M 24 68 L 14 54 Q 15 52, 18 53 L 30 66"
+          fill="#96ACB8"
+        />
+        <path
+          d="M 24 72 L 14 86 Q 15 88, 18 87 L 30 74"
+          fill="#8EA4B2"
+        />
+
+        {/* Cabin windows */}
+        {[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((i) => (
+          <circle
+            key={i}
+            cx={40 + i * 6.5}
+            cy={70 - 3.5 + (i < 6 ? -i * 0.3 : -(11 - i) * 0.3)}
+            r="0.7"
+            fill="#5A8AA0"
+            opacity="0.5"
+          />
+        ))}
+        {[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((i) => (
+          <circle
+            key={`b${i}`}
+            cx={40 + i * 6.5}
+            cy={70 + 3.5 - (i < 6 ? -i * 0.3 : -(11 - i) * 0.3)}
+            r="0.7"
+            fill="#5A8AA0"
+            opacity="0.4"
+          />
+        ))}
+      </g>
     </svg>
   );
 }
@@ -74,7 +138,7 @@ export function ScrollPlane() {
   const [isMobile, setIsMobile] = useState(true);
   const waypointsRef = useRef<Waypoint[]>([]);
   const linesRef = useRef<(SVGLineElement | null)[]>([]);
-  const dotsRef = useRef<(HTMLDivElement | null)[]>([]);
+  const codesRef = useRef<(HTMLDivElement | null)[]>([]);
 
   const measure = useCallback(() => {
     const w = window.innerWidth;
@@ -91,12 +155,12 @@ export function ScrollPlane() {
     const routeAbsHeight = routeRect ? routeRect.height : 2800;
 
     const waypoints: Waypoint[] = [
-      { x: 0.62, y: h * 0.32, scale: 2.8, rotation: -15 },
-      { x: 0.68, y: heroEnd - 80, scale: 1.6, rotation: -10 },
+      { x: 0.58, y: h * 0.28, scale: 2.4, rotation: -20 },
+      { x: 0.65, y: heroEnd - 80, scale: 1.4, rotation: -12 },
     ];
 
     GW_POSITIONS.forEach((pos, i) => {
-      const prevPos = i > 0 ? GW_POSITIONS[i - 1] : { x: 0.68, y: -0.02 };
+      const prevPos = i > 0 ? GW_POSITIONS[i - 1] : { x: 0.65, y: -0.02 };
       const dx = pos.x - prevPos.x;
       const dy = pos.y - prevPos.y;
       const angle = Math.atan2(dy * routeAbsHeight, dx * w) * (180 / Math.PI);
@@ -104,7 +168,7 @@ export function ScrollPlane() {
       waypoints.push({
         x: pos.x,
         y: routeAbsTop + pos.y * routeAbsHeight,
-        scale: 0.75,
+        scale: 0.65,
         rotation: Math.max(-60, Math.min(60, angle)),
       });
     });
@@ -164,56 +228,21 @@ export function ScrollPlane() {
         }
 
         const plane = planeRef.current;
-        plane.style.transform = `translate(${screenX - 40 * scale}px, ${screenY - 40 * scale}px) scale(${scale}) rotate(${rotation}deg)`;
+        plane.style.transform = `translate(${screenX - 70 * scale}px, ${screenY - 70 * scale}px) scale(${scale}) rotate(${rotation}deg)`;
         plane.style.opacity = String(opacity);
 
         const routeStart = 2;
-        const currentRouteWp = Math.max(
-          0,
-          Math.floor(wpProgress) - routeStart + 1
-        );
         const routeVisible = wpProgress > routeStart - 0.5;
 
-        dotsRef.current.forEach((dot, i) => {
-          if (!dot) return;
-          const isActive = i < currentRouteWp;
-          const isCurrent = i === currentRouteWp - 1;
-          dot.style.opacity = routeVisible ? "1" : "0";
-
-          const gwDot = dot.querySelector<HTMLElement>(".gw-dot");
-          const gwCode = dot.querySelector<HTMLElement>(".gw-code");
-          const gwLabel = dot.querySelector<HTMLElement>(".gw-label");
-
-          if (gwDot) {
-            gwDot.style.background = isActive
-              ? "#E3B341"
-              : "rgba(0,136,179,0.3)";
-            gwDot.style.boxShadow = isCurrent
-              ? "0 0 20px rgba(227,179,65,0.6)"
-              : "none";
-            gwDot.style.width = isCurrent ? "14px" : "10px";
-            gwDot.style.height = isCurrent ? "14px" : "10px";
-          }
-          if (gwCode) {
-            gwCode.style.color = isActive ? "#E3B341" : "rgba(0,136,179,0.5)";
-          }
-          if (gwLabel) {
-            gwLabel.style.opacity = isActive ? "1" : "0";
-          }
+        // Lines and codes stay muted — just fade in/out
+        linesRef.current.forEach((line) => {
+          if (!line) return;
+          line.style.opacity = routeVisible ? "1" : "0";
         });
 
-        linesRef.current.forEach((line, i) => {
-          if (!line) return;
-          const isActive = i < currentRouteWp - 1;
-          line.style.opacity = routeVisible
-            ? isActive
-              ? "0.7"
-              : "0.12"
-            : "0";
-          line.style.stroke = isActive
-            ? "#0088B3"
-            : "rgba(0,136,179,0.2)";
-          line.style.strokeWidth = isActive ? "2" : "1";
+        codesRef.current.forEach((el) => {
+          if (!el) return;
+          el.style.opacity = routeVisible ? "1" : "0";
         });
       });
     };
@@ -227,15 +256,17 @@ export function ScrollPlane() {
 
   return (
     <>
+      {/* Muted route overlay */}
       <div
         ref={routeRef}
         className="absolute left-0 right-0 pointer-events-none"
         style={{
           top: "100svh",
           height: "3200px",
-          zIndex: 15,
+          zIndex: 2,
         }}
       >
+        {/* Thin muted connection lines */}
         <svg
           className="absolute inset-0 w-full h-full"
           style={{ overflow: "visible" }}
@@ -252,75 +283,42 @@ export function ScrollPlane() {
                 y1={`${from.y * 100}%`}
                 x2={`${to.x * 100}%`}
                 y2={`${to.y * 100}%`}
-                stroke="rgba(0,136,179,0.12)"
+                stroke="rgba(143,211,232,0.08)"
                 strokeWidth="1"
-                strokeDasharray="6 6"
-                style={{
-                  transition: "opacity 0.5s, stroke 0.5s, stroke-width 0.3s",
-                }}
+                style={{ transition: "opacity 0.8s" }}
               />
             );
           })}
         </svg>
 
+        {/* Muted airport codes — no dots, just ghost text */}
         {GATEWAYS.map((gw, i) => {
           const pos = GW_POSITIONS[i];
           return (
             <div
               key={gw.code}
               ref={(el) => {
-                dotsRef.current[i] = el;
+                codesRef.current[i] = el;
               }}
-              className="absolute flex flex-col items-center"
+              className="absolute font-mono font-medium"
               style={{
                 left: `${pos.x * 100}%`,
                 top: `${pos.y * 100}%`,
                 transform: "translate(-50%, -50%)",
+                fontSize: "0.7rem",
+                letterSpacing: "0.12em",
+                color: "rgba(143,211,232,0.12)",
                 opacity: 0,
-                transition: "opacity 0.6s",
+                transition: "opacity 0.8s",
               }}
             >
-              <div
-                className="gw-dot rounded-full"
-                style={{
-                  width: "10px",
-                  height: "10px",
-                  background: "rgba(0,136,179,0.3)",
-                  transition:
-                    "background 0.5s, box-shadow 0.5s, width 0.3s, height 0.3s",
-                }}
-              />
-              <span
-                className="gw-code font-mono mt-1.5 font-bold"
-                style={{
-                  fontSize: "0.8rem",
-                  letterSpacing: "0.1em",
-                  color: "rgba(0,136,179,0.5)",
-                  transition: "color 0.5s",
-                  textShadow:
-                    "0 0 8px rgba(7,26,46,0.9), 0 0 16px rgba(7,26,46,0.6)",
-                }}
-              >
-                {gw.code}
-              </span>
-              <span
-                className="gw-label"
-                style={{
-                  fontSize: "0.65rem",
-                  color: "rgba(143,211,232,0.6)",
-                  opacity: 0,
-                  transition: "opacity 0.5s",
-                  marginTop: "1px",
-                  textShadow: "0 0 8px rgba(7,26,46,0.9)",
-                }}
-              >
-                {gw.label}
-              </span>
+              {gw.code}
             </div>
           );
         })}
       </div>
 
+      {/* Plane (fixed overlay) */}
       <div
         ref={planeRef}
         className="fixed top-0 left-0 pointer-events-none"

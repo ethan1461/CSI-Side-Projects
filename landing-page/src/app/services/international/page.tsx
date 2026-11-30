@@ -1,292 +1,246 @@
 "use client";
 
 import Link from "next/link";
-import { Navigation, Footer, FloatingCTA } from "@/components/shared";
+import {
+  Navigation,
+  Footer,
+  FloatingCTA,
+  Reveal,
+  Eyebrow,
+} from "@/components/shared";
+
+const handles = [
+  "Consular requirements",
+  "Death certificate translation",
+  "Apostille and legalization",
+  "Customs clearance",
+  "Airline coordination",
+  "Embalming certificates",
+  "Zinc-lined casket compliance",
+  "Foreign government paperwork",
+];
 
 const regions = [
+  { name: "Latin America & Caribbean", examples: "Mexico, Guatemala, Dominican Republic, Colombia, Haiti, Jamaica, Ecuador, Brazil" },
+  { name: "Europe", examples: "Poland, UK, Germany, Spain, Italy, France" },
+  { name: "Middle East", examples: "Israel, Lebanon, Jordan, Saudi Arabia" },
+  { name: "Asia & Pacific", examples: "Philippines, China, India, Vietnam" },
+  { name: "Africa", examples: "Nigeria, Ghana, Ethiopia, Kenya" },
+];
+
+const steps = [
   {
-    name: "Central America & Caribbean",
-    countries: "Mexico, Guatemala, Honduras, Jamaica, Haiti, Dominican Republic, Cuba, and more",
-    icon: (
-      <svg className="w-8 h-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-        <circle cx="12" cy="12" r="10" />
-        <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
-      </svg>
-    ),
+    num: "01",
+    title: "You make one call",
+    description: "Tell us the destination country and we map out every requirement: consulate, documents, preparation, routing.",
   },
   {
-    name: "South America",
-    countries: "Brazil, Colombia, Venezuela, Peru, Ecuador, Argentina, Chile, and more",
-    icon: (
-      <svg className="w-8 h-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-        <circle cx="12" cy="12" r="10" />
-        <line x1="2" y1="12" x2="22" y2="12" />
-      </svg>
-    ),
+    num: "02",
+    title: "We handle the paperwork",
+    description: "Translations, apostilles, consular visits, customs forms — all coordinated by your dedicated agent.",
   },
   {
-    name: "Europe",
-    countries: "United Kingdom, Germany, France, Italy, Spain, Poland, and more",
-    icon: (
-      <svg className="w-8 h-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-        <circle cx="12" cy="12" r="10" />
-        <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10" />
-      </svg>
-    ),
+    num: "03",
+    title: "We move the shipment",
+    description: "Airline booking, export clearance, import clearance at destination, and coordination with the receiving funeral home or agent.",
   },
   {
-    name: "Africa",
-    countries: "Nigeria, Ghana, Ethiopia, Kenya, South Africa, Egypt, and more",
-    icon: (
-      <svg className="w-8 h-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-        <circle cx="12" cy="12" r="10" />
-        <path d="M12 2v20M2 12h20" />
-      </svg>
-    ),
-  },
-  {
-    name: "Asia & Middle East",
-    countries: "India, Philippines, China, Japan, UAE, Saudi Arabia, and more",
-    icon: (
-      <svg className="w-8 h-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-        <circle cx="12" cy="12" r="10" />
-        <path d="M12 2a15.3 15.3 0 0 0-4 10 15.3 15.3 0 0 0 4 10" />
-      </svg>
-    ),
+    num: "04",
+    title: "You update the family",
+    description: "We confirm delivery and send you the documentation. You pass the news to the family with confidence.",
   },
 ];
 
-const services = [
-  {
-    title: "Customs Clearance",
-    description: "We navigate complex customs procedures and international regulations - you just make one call.",
-  },
-  {
-    title: "Consular Documentation",
-    description: "Translations, apostilles, legalization - we handle all consular requirements so you don't have to.",
-  },
-  {
-    title: "Strategic Airline Alliances",
-    description: "Our 50+ airline partnerships mean optimal routing and pricing without you shopping around.",
-  },
-  {
-    title: "Real-Time Tracking",
-    description: "Stay informed without chasing updates - we keep you posted throughout the journey.",
-  },
-];
-
-export default function InternationalServicesPage() {
+export default function InternationalPage() {
   return (
-    <main className="min-h-screen bg-white">
+    <main className="min-h-screen">
       <Navigation />
 
       {/* Hero */}
-      <section className="pt-32 pb-16 bg-gradient-to-b from-[#E0F2F5] to-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <Link
-            href="/services"
-            className="inline-flex items-center gap-2 text-[#2E7BBF] mb-4 hover:gap-3 transition-all"
-          >
-            <svg className="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-              <line x1="19" y1="12" x2="5" y2="12" />
-              <polyline points="12 19 5 12 12 5" />
-            </svg>
-            Back to Services
-          </Link>
-          <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-[#0c2940] mb-6">
-            International <span className="text-[#2E7BBF]">Shipping</span>
+      <section className="bg-[#071A2E] pt-28 pb-20 lg:pt-36 lg:pb-28 relative overflow-hidden">
+        <div
+          className="absolute inset-0 pointer-events-none"
+          style={{
+            background:
+              "radial-gradient(ellipse 60% 50% at 80% 50%, rgba(0,136,179,0.12), transparent 70%)",
+          }}
+        />
+        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <Eyebrow className="text-[#E3B341] mb-4">International Repatriation</Eyebrow>
+          <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl font-800 text-white tracking-[-0.035em] leading-[0.95] mb-6">
+            You don&rsquo;t need to<br />
+            be an expert.<br />
+            <span className="text-[#8FD3E8]">We are.</span>
           </h1>
-          <p className="text-lg text-slate-600 max-w-2xl mx-auto">
-            Consulates, translations, customs, regulations - we handle it all. You focus on
-            your families, we&apos;ll handle the complexity of international shipping.
+          <p className="font-serif italic text-lg text-[#8FD3E8]/80 max-w-lg">
+            Consulates, translations, customs, regulations — we handle it all so you can focus on the families.
           </p>
         </div>
       </section>
 
-      {/* Main Content */}
-      <section className="py-16">
+      {/* Callout */}
+      <section className="bg-white section-pad">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid lg:grid-cols-2 gap-16 items-start">
-            {/* Left - Info */}
-            <div>
-              {/* Key Value Proposition */}
-              <div className="bg-[#E0F2F5] rounded-xl p-6 mb-8 border-l-4 border-[#2E7BBF]">
-                <h3 className="font-bold text-[#0c2940] text-lg mb-2">
-                  You Don&apos;t Need to Be an Expert - We Are
-                </h3>
-                <p className="text-slate-600">
-                  International shipping involves consulates, translations, apostilles, customs
-                  regulations, and complex logistics. <strong>That&apos;s our specialty, not yours.</strong> Focus
-                  on caring for your families while we handle the complexity.
-                </p>
-              </div>
+          <Reveal>
+            <div className="border-l-2 border-[#0088B3] pl-8 py-2 max-w-2xl">
+              <p className="text-[#071A2E] text-lg leading-relaxed mb-3">
+                International repatriation is our bread and butter. Funeral directors are not expected to know the consular requirements for 190+ countries — that is our job.
+              </p>
+              <p className="text-[#5A646E] text-sm leading-relaxed">
+                Every country has different rules. Some require apostilled documents. Some require zinc-lined caskets. Some require consular visits in person. We know every one, and we handle every one, so you never have to.
+              </p>
+            </div>
+          </Reveal>
+        </div>
+      </section>
 
-              <h2 className="text-3xl font-bold text-[#0c2940] mb-6">
-                Global Reach, Local Expertise
+      {/* What We Handle */}
+      <section className="bg-[#F5F2EC] section-pad">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <Reveal>
+            <div className="max-w-2xl mb-12">
+              <Eyebrow className="mb-4">What We Handle</Eyebrow>
+              <h2 className="font-display text-3xl sm:text-4xl font-700 text-[#071A2E] tracking-[-0.03em] mb-4">
+                One call. Every document. Every border.
               </h2>
-              <p className="text-slate-600 mb-6">
-                With over 24 years of experience shipping to destinations worldwide, Cargo Sales
-                International has established strategic alliances with numerous airlines that
-                enable us to offer the best routing at the most affordable prices.
-              </p>
-              <p className="text-slate-600 mb-8">
-                Our multilingual team (English, Spanish, Portuguese, French, and Creole) helps
-                funeral homes better serve their families with expertise and care. We handle all
-                aspects of international shipping including customs clearance, consular documentation,
-                and real-time coordination - so you don&apos;t have to.
-              </p>
-
-              {/* Services List */}
-              <div className="grid sm:grid-cols-2 gap-6">
-                {services.map((service, i) => (
-                  <div key={i} className="flex items-start gap-3">
-                    <div className="w-8 h-8 bg-[#E0F2F5] rounded-full flex items-center justify-center flex-shrink-0 mt-0.5">
-                      <svg className="w-4 h-4 text-[#2E7BBF]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                        <polyline points="20 6 9 17 4 12" />
-                      </svg>
-                    </div>
-                    <div>
-                      <h4 className="font-semibold text-[#0c2940]">{service.title}</h4>
-                      <p className="text-sm text-slate-600">{service.description}</p>
-                    </div>
-                  </div>
-                ))}
-              </div>
             </div>
+          </Reveal>
 
-            {/* Right - Stats Card */}
-            <div className="bg-[#0c2940] text-white rounded-3xl p-8 lg:p-12">
-              <div className="text-center mb-8">
-                <div className="inline-flex items-center justify-center w-20 h-20 bg-white/10 rounded-full mb-4">
-                  <svg className="w-10 h-10 text-[#6BB5C0]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                    <circle cx="12" cy="12" r="10" />
-                    <line x1="2" y1="12" x2="22" y2="12" />
-                    <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
-                  </svg>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            {handles.map((item, i) => (
+              <Reveal key={item} delay={i * 0.06}>
+                <div className="bg-white p-5 flex items-start gap-3">
+                  <span className="w-1.5 h-1.5 bg-[#0088B3] rounded-full mt-2 shrink-0" />
+                  <span className="text-sm text-[#071A2E]">{item}</span>
                 </div>
-                <h3 className="text-2xl font-bold mb-2">Worldwide Coverage</h3>
-                <p className="text-white/60">Shipping to destinations across the globe</p>
-              </div>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
 
-              <div className="grid grid-cols-2 gap-6 mb-8">
-                {[
-                  { value: "100+", label: "Countries Served" },
-                  { value: "50+", label: "Airline Partners" },
-                  { value: "100k+", label: "Cases Shipped" },
-                  { value: "$0", label: "Hidden Fees" },
-                ].map((stat, i) => (
-                  <div key={i} className="text-center">
-                    <div className="text-3xl font-bold text-[#6BB5C0] mb-1">{stat.value}</div>
-                    <div className="text-white/60 text-sm">{stat.label}</div>
-                  </div>
-                ))}
-              </div>
-
-              <div className="pt-6 border-t border-white/10">
-                <h4 className="font-semibold mb-3 text-center">Prepaid Flights</h4>
-                <p className="text-white/70 text-sm text-center">
-                  All shipments are prepaid on our account, eliminating the necessity
-                  to bring payments to the airport. No surprise fees, no hassle.
-                </p>
-              </div>
+      {/* How It Works */}
+      <section className="bg-white section-pad">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <Reveal>
+            <div className="max-w-2xl mb-16">
+              <Eyebrow className="mb-4">How It Works</Eyebrow>
+              <h2 className="font-display text-3xl sm:text-4xl font-700 text-[#071A2E] tracking-[-0.03em]">
+                Four steps. Zero guesswork.
+              </h2>
             </div>
+          </Reveal>
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+            {steps.map((step, i) => (
+              <Reveal key={step.num} delay={i * 0.1}>
+                <div className="border-t-2 border-[#0088B3] pt-6">
+                  <span className="font-mono text-xs tracking-[0.14em] text-[#0088B3] mb-3 block">
+                    {step.num}
+                  </span>
+                  <h3 className="font-display text-lg font-700 text-[#071A2E] tracking-[-0.02em] mb-3">
+                    {step.title}
+                  </h3>
+                  <p className="text-[#5A646E] text-sm leading-relaxed">
+                    {step.description}
+                  </p>
+                </div>
+              </Reveal>
+            ))}
           </div>
         </div>
       </section>
 
       {/* Regions */}
-      <section className="py-16 bg-slate-50">
+      <section className="bg-[#EEF3F6] section-pad">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-3xl font-bold text-[#0c2940] text-center mb-4">
-            Regions We Serve
-          </h2>
-          <p className="text-slate-600 text-center mb-12 max-w-2xl mx-auto">
-            Our international network spans all continents with established relationships
-            and routing expertise.
-          </p>
+          <Reveal>
+            <div className="max-w-2xl mb-12">
+              <Eyebrow className="mb-4">Regions Served</Eyebrow>
+              <h2 className="font-display text-3xl sm:text-4xl font-700 text-[#071A2E] tracking-[-0.03em] mb-4">
+                Global reach. Local knowledge.
+              </h2>
+              <p className="text-[#5A646E]">
+                We ship to and from virtually every country, with established agent networks and documented procedures for each.
+              </p>
+            </div>
+          </Reveal>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {regions.map((region, i) => (
-              <div
-                key={i}
-                className="bg-white rounded-xl p-6 shadow-sm border border-slate-100 hover:shadow-lg hover:border-[#2E7BBF]/20 transition-all"
-              >
-                <div className="w-14 h-14 bg-[#E0F2F5] rounded-xl flex items-center justify-center mb-4 text-[#2E7BBF]">
-                  {region.icon}
+              <Reveal key={region.name} delay={i * 0.08}>
+                <div className="bg-white p-6">
+                  <h3 className="font-display text-base font-700 text-[#071A2E] tracking-[-0.02em] mb-2">
+                    {region.name}
+                  </h3>
+                  <p className="text-[#5A646E] text-sm">{region.examples}</p>
                 </div>
-                <h3 className="font-bold text-[#0c2940] text-lg mb-2">{region.name}</h3>
-                <p className="text-slate-600 text-sm">{region.countries}</p>
-              </div>
+              </Reveal>
             ))}
           </div>
         </div>
       </section>
 
-      {/* Process */}
-      <section className="py-16">
+      {/* Customs Clearance */}
+      <section className="bg-white section-pad">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-3xl font-bold text-[#0c2940] text-center mb-12">
-            How It Works
-          </h2>
+          <Reveal>
+            <div className="max-w-2xl mb-12">
+              <Eyebrow className="mb-4">Inbound Customs</Eyebrow>
+              <h2 className="font-display text-3xl sm:text-4xl font-700 text-[#071A2E] tracking-[-0.03em] mb-4">
+                Customs clearance at three major gateways
+              </h2>
+              <p className="text-[#5A646E]">
+                We clear inbound international shipments through U.S. customs at MIA, LAX, and JFK — the three busiest ports for human remains.
+              </p>
+            </div>
+          </Reveal>
 
-          <div className="grid md:grid-cols-4 gap-8">
-            {[
-              {
-                step: "1",
-                title: "Contact Us",
-                description: "Call or email with your shipment details",
-              },
-              {
-                step: "2",
-                title: "Get Quote",
-                description: "Receive transparent pricing with no hidden fees",
-              },
-              {
-                step: "3",
-                title: "We Handle It",
-                description: "Documentation, booking, and customs clearance",
-              },
-              {
-                step: "4",
-                title: "Delivery",
-                description: "Real-time tracking until safe arrival",
-              },
-            ].map((item, i) => (
-              <div key={i} className="text-center">
-                <div className="w-16 h-16 bg-gradient-to-br from-[#2E7BBF] to-[#4A9BA8] text-white rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-bold">
-                  {item.step}
+          <Reveal delay={0.2}>
+            <div className="flex flex-wrap gap-3">
+              {["MIA — Miami", "LAX — Los Angeles", "JFK — New York"].map((gw) => (
+                <div
+                  key={gw}
+                  className="font-mono text-sm tracking-[0.08em] text-[#071A2E] border border-[#0088B3]/20 bg-[#0088B3]/5 px-6 py-3"
+                >
+                  {gw}
                 </div>
-                <h3 className="font-bold text-[#0c2940] mb-2">{item.title}</h3>
-                <p className="text-slate-600 text-sm">{item.description}</p>
-              </div>
-            ))}
-          </div>
+              ))}
+            </div>
+          </Reveal>
         </div>
       </section>
 
       {/* CTA */}
-      <section className="py-16 bg-gradient-to-br from-[#2E7BBF] to-[#4A9BA8] text-white">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-3xl sm:text-4xl font-bold mb-6">
-            Ready to Ship Internationally?
-          </h2>
-          <p className="text-white/80 mb-8">
-            Get a quote today. Our multilingual team is available 24/7 to assist you.
-          </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link
-              href="/book"
-              className="bg-white text-[#2E7BBF] px-8 py-4 rounded-full font-bold hover:shadow-xl transition-all"
-            >
-              Get a Quote
-            </Link>
-            <a
-              href="tel:+18662872583"
-              className="border-2 border-white text-white px-8 py-4 rounded-full font-bold hover:bg-white/10 transition-all"
-            >
-              Call +1 (866) 287-2583
-            </a>
-          </div>
+      <section className="bg-[#071A2E] section-pad">
+        <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <Reveal>
+            <Eyebrow className="text-[#E3B341] mb-4">Get Started</Eyebrow>
+            <h2 className="font-display text-3xl sm:text-4xl font-700 text-white tracking-[-0.03em] mb-4">
+              Ship anywhere in the world.
+            </h2>
+            <p className="font-serif italic text-lg text-[#8FD3E8]/80 mb-10">
+              We handle the complexity. You focus on the families.
+            </p>
+            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+              <Link
+                href="/book"
+                className="inline-flex items-center justify-center gap-2 bg-[#E3B341] text-[#0A0F14] px-7 py-3.5 font-bold text-sm hover:bg-[#d4a534] transition-colors"
+              >
+                Book a Shipment
+                <svg className="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                  <polyline points="12 5 19 12 12 19" />
+                </svg>
+              </Link>
+              <a
+                href="tel:+18662872583"
+                className="inline-flex items-center justify-center gap-2 border border-white/30 text-white px-7 py-3.5 font-medium text-sm hover:border-white/60 transition-colors"
+              >
+                866.287.2583
+              </a>
+            </div>
+          </Reveal>
         </div>
       </section>
 

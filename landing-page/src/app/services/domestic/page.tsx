@@ -1,199 +1,217 @@
 "use client";
 
 import Link from "next/link";
-import { Navigation, Footer, FloatingCTA } from "@/components/shared";
+import {
+  Navigation,
+  Footer,
+  FloatingCTA,
+  Reveal,
+  Eyebrow,
+} from "@/components/shared";
 
-const cities = [
+const steps = [
   {
-    name: "Miami",
-    state: "Florida",
-    description: "Our headquarters with comprehensive pick-up and delivery services throughout Miami-Dade County.",
+    num: "01",
+    title: "You call or book online",
+    description: "Tell us the origin, destination, and timeline. We give you routing options within minutes.",
   },
   {
-    name: "Houston",
-    state: "Texas",
-    description: "Full service coverage across the greater Houston metropolitan area.",
+    num: "02",
+    title: "We coordinate everything",
+    description: "Airline booking, documentation, pick-up scheduling — handled by your dedicated agent.",
   },
   {
-    name: "Los Angeles",
-    state: "California",
-    description: "Serving the LA basin and surrounding counties with reliable logistics.",
-  },
-  {
-    name: "New York",
-    state: "New York",
-    description: "Complete coverage of all five boroughs and surrounding areas.",
-  },
-  {
-    name: "Washington D.C.",
-    state: "District of Columbia",
-    description: "Service throughout the DC metro area including Northern Virginia and Maryland.",
+    num: "03",
+    title: "Track and confirm",
+    description: "Real-time updates from departure to arrival. We confirm delivery so you can inform the family.",
   },
 ];
 
-export default function DomesticServicesPage() {
+const gateways = [
+  { code: "MIA", city: "Miami", pickup: true, customs: true },
+  { code: "IAH", city: "Houston", pickup: true, customs: false },
+  { code: "LAX", city: "Los Angeles", pickup: true, customs: true },
+  { code: "JFK", city: "New York", pickup: false, customs: true },
+  { code: "IAD", city: "Washington, D.C.", pickup: false, customs: false },
+  { code: "BOS", city: "Boston", pickup: false, customs: false },
+  { code: "DFW", city: "Dallas / Fort Worth", pickup: false, customs: false },
+  { code: "SFO", city: "San Francisco", pickup: false, customs: false },
+];
+
+const features = [
+  {
+    title: "Multiple routing options",
+    description: "We quote several airlines on every booking so you can choose the best fit for time and cost.",
+  },
+  {
+    title: "No booking fees",
+    description: "Zero fees, zero markups, zero surcharges. We earn from the airlines, not from you.",
+  },
+  {
+    title: "Door-to-door available",
+    description: "Funeral home pick-up and delivery in select cities. Airport-to-airport everywhere else.",
+  },
+  {
+    title: "Cremated remains",
+    description: "Specialized handling and documentation for cremated remains via air or ground.",
+  },
+];
+
+export default function DomesticPage() {
   return (
-    <main className="min-h-screen bg-white">
+    <main className="min-h-screen">
       <Navigation />
 
       {/* Hero */}
-      <section className="pt-32 pb-16 bg-gradient-to-b from-[#E0F2F5] to-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <Link
-            href="/services"
-            className="inline-flex items-center gap-2 text-[#2E7BBF] mb-4 hover:gap-3 transition-all"
-          >
-            <svg className="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-              <line x1="19" y1="12" x2="5" y2="12" />
-              <polyline points="12 19 5 12 12 5" />
-            </svg>
-            Back to Services
-          </Link>
-          <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-[#0c2940] mb-6">
-            Domestic <span className="text-[#2E7BBF]">Services</span>
+      <section className="bg-[#071A2E] pt-28 pb-20 lg:pt-36 lg:pb-28">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <Eyebrow className="text-[#E3B341] mb-4">Domestic Shipping</Eyebrow>
+          <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl font-800 text-white tracking-[-0.035em] leading-[0.95] mb-6">
+            Coast to coast.<br />
+            Door to door.
           </h1>
-          <p className="text-lg text-slate-600 max-w-2xl mx-auto">
-            Reliable pick-up and delivery services across major U.S. cities with professional handling and coordination.
+          <p className="font-serif italic text-lg text-[#8FD3E8] max-w-lg">
+            Airport-to-airport and door-to-door shipping within the United States, with multiple routing options on every booking.
           </p>
         </div>
       </section>
 
-      {/* Service Overview */}
-      <section className="py-16">
+      {/* How It Works */}
+      <section className="bg-white section-pad">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid lg:grid-cols-2 gap-16 items-center">
-            <div>
-              <h2 className="text-3xl font-bold text-[#0c2940] mb-6">
-                Local Pick-ups & Deliveries
+          <Reveal>
+            <div className="max-w-2xl mb-16">
+              <Eyebrow className="mb-4">How It Works</Eyebrow>
+              <h2 className="font-display text-3xl sm:text-4xl font-700 text-[#071A2E] tracking-[-0.03em]">
+                Three steps. One call.
               </h2>
-              <p className="text-slate-600 mb-6">
-                We provide comprehensive pick-up and delivery services from local funeral homes
-                in major U.S. cities. Our network ensures reliable, timely, and professional
-                handling of all domestic shipments.
-              </p>
-              <p className="text-slate-600 mb-8">
-                Whether you need transportation to the airport for an international shipment
-                or delivery to a local funeral home, our team coordinates every detail to
-                ensure seamless service.
-              </p>
-
-              {/* Features */}
-              <div className="grid sm:grid-cols-2 gap-4">
-                {[
-                  "Door-to-door service",
-                  "Airport transfers",
-                  "Same-day availability",
-                  "Professional drivers",
-                  "Real-time tracking",
-                  "24/7 coordination",
-                ].map((feature, i) => (
-                  <div key={i} className="flex items-center gap-2">
-                    <svg className="w-5 h-5 text-[#4A9BA8]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                      <polyline points="20 6 9 17 4 12" />
-                    </svg>
-                    <span className="text-slate-700">{feature}</span>
-                  </div>
-                ))}
-              </div>
             </div>
+          </Reveal>
 
-            {/* Service Card */}
-            <div className="bg-gradient-to-br from-[#2E7BBF] to-[#4A9BA8] text-white rounded-3xl p-8 lg:p-12">
-              <div className="text-center mb-8">
-                <div className="inline-flex items-center justify-center w-20 h-20 bg-white/10 rounded-full mb-4">
-                  <svg className="w-10 h-10" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                    <rect x="1" y="3" width="15" height="13" />
-                    <polygon points="16 8 20 8 23 11 23 16 16 16 16 8" />
-                    <circle cx="5.5" cy="18.5" r="2.5" />
-                    <circle cx="18.5" cy="18.5" r="2.5" />
-                  </svg>
+          <div className="grid md:grid-cols-3 gap-8">
+            {steps.map((step, i) => (
+              <Reveal key={step.num} delay={i * 0.1}>
+                <div className="border-t-2 border-[#0088B3] pt-6">
+                  <span className="font-mono text-xs tracking-[0.14em] text-[#0088B3] mb-3 block">
+                    {step.num}
+                  </span>
+                  <h3 className="font-display text-lg font-700 text-[#071A2E] tracking-[-0.02em] mb-3">
+                    {step.title}
+                  </h3>
+                  <p className="text-[#5A646E] text-sm leading-relaxed">
+                    {step.description}
+                  </p>
                 </div>
-                <h3 className="text-2xl font-bold mb-2">Nationwide Coverage</h3>
-                <p className="text-white/60">Professional service across the U.S.</p>
-              </div>
-
-              <div className="space-y-4">
-                {[
-                  { label: "Response Time", value: "< 2 Hours" },
-                  { label: "Service Areas", value: "5+ Major Cities" },
-                  { label: "Availability", value: "24/7" },
-                  { label: "Additional Fees", value: "$0" },
-                ].map((item, i) => (
-                  <div key={i} className="flex justify-between items-center py-3 border-b border-white/10 last:border-0">
-                    <span className="text-white/70">{item.label}</span>
-                    <span className="font-bold text-[#E0F2F5]">{item.value}</span>
-                  </div>
-                ))}
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Cities Grid */}
-      <section className="py-16 bg-slate-50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-3xl font-bold text-[#0c2940] text-center mb-4">
-            Service Areas
-          </h2>
-          <p className="text-slate-600 text-center mb-12 max-w-2xl mx-auto">
-            We provide local pick-up and delivery services in these major metropolitan areas.
-          </p>
-
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {cities.map((city, i) => (
-              <div
-                key={i}
-                className="bg-white rounded-xl p-6 shadow-sm border border-slate-100 hover:shadow-lg transition-shadow"
-              >
-                <div className="flex items-start gap-4">
-                  <div className="w-12 h-12 bg-[#E0F2F5] rounded-full flex items-center justify-center flex-shrink-0">
-                    <svg className="w-6 h-6 text-[#2E7BBF]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                      <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
-                      <circle cx="12" cy="10" r="3" />
-                    </svg>
-                  </div>
-                  <div>
-                    <h3 className="font-bold text-[#0c2940]">{city.name}</h3>
-                    <p className="text-sm text-[#2E7BBF] mb-2">{city.state}</p>
-                    <p className="text-slate-600 text-sm">{city.description}</p>
-                  </div>
-                </div>
-              </div>
+              </Reveal>
             ))}
           </div>
+        </div>
+      </section>
 
-          <div className="text-center mt-8">
-            <p className="text-slate-500 text-sm">
-              Don&apos;t see your area? Contact us - we can arrange service in many additional locations.
-            </p>
+      {/* Gateways */}
+      <section className="bg-[#F5F2EC] section-pad">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <Reveal>
+            <div className="max-w-2xl mb-12">
+              <Eyebrow className="mb-4">Coverage</Eyebrow>
+              <h2 className="font-display text-3xl sm:text-4xl font-700 text-[#071A2E] tracking-[-0.03em] mb-4">
+                8 U.S. gateways
+              </h2>
+              <p className="text-[#5A646E]">
+                Direct handling at the airports that move the most human remains across the country.
+              </p>
+            </div>
+          </Reveal>
+
+          <Reveal delay={0.2}>
+            <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+              {gateways.map((gw) => (
+                <div
+                  key={gw.code}
+                  className="bg-white p-5 border border-transparent hover:border-[#0088B3]/10 transition-colors"
+                >
+                  <span className="font-mono text-2xl font-500 tracking-[0.08em] text-[#071A2E] block mb-1">
+                    {gw.code}
+                  </span>
+                  <span className="text-sm text-[#5A646E] block mb-3">{gw.city}</span>
+                  <div className="flex flex-wrap gap-2">
+                    {gw.pickup && (
+                      <span className="font-mono text-[10px] uppercase tracking-[0.12em] text-[#0088B3] bg-[#0088B3]/8 px-2 py-1">
+                        Pickup
+                      </span>
+                    )}
+                    {gw.customs && (
+                      <span className="font-mono text-[10px] uppercase tracking-[0.12em] text-[#007BC0] bg-[#007BC0]/8 px-2 py-1">
+                        Customs
+                      </span>
+                    )}
+                  </div>
+                </div>
+              ))}
+            </div>
+          </Reveal>
+        </div>
+      </section>
+
+      {/* Features */}
+      <section className="bg-white section-pad">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <Reveal>
+            <div className="max-w-2xl mb-16">
+              <Eyebrow className="mb-4">What You Get</Eyebrow>
+              <h2 className="font-display text-3xl sm:text-4xl font-700 text-[#071A2E] tracking-[-0.03em]">
+                Built around your workflow.
+              </h2>
+            </div>
+          </Reveal>
+
+          <div className="grid md:grid-cols-2 gap-6">
+            {features.map((feature, i) => (
+              <Reveal key={feature.title} delay={i * 0.1}>
+                <div className="p-8 bg-[#EEF3F6]">
+                  <h3 className="font-display text-lg font-700 text-[#071A2E] tracking-[-0.02em] mb-3">
+                    {feature.title}
+                  </h3>
+                  <p className="text-[#5A646E] text-sm leading-relaxed">
+                    {feature.description}
+                  </p>
+                </div>
+              </Reveal>
+            ))}
           </div>
         </div>
       </section>
 
       {/* CTA */}
-      <section className="py-16 bg-[#0c2940] text-white">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-3xl sm:text-4xl font-bold mb-6">
-            Need Domestic Service?
-          </h2>
-          <p className="text-white/70 mb-8">
-            Contact us for reliable pick-up and delivery anywhere in the U.S.
-          </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link
-              href="/book"
-              className="bg-white text-[#0c2940] px-8 py-4 rounded-full font-bold hover:shadow-xl transition-all"
-            >
-              Request Service
-            </Link>
-            <a
-              href="tel:+18662872583"
-              className="border-2 border-white text-white px-8 py-4 rounded-full font-bold hover:bg-white/10 transition-all"
-            >
-              Call +1 (866) 287-2583
-            </a>
-          </div>
+      <section className="bg-[#071A2E] section-pad">
+        <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <Reveal>
+            <Eyebrow className="text-[#E3B341] mb-4">Get Started</Eyebrow>
+            <h2 className="font-display text-3xl sm:text-4xl font-700 text-white tracking-[-0.03em] mb-4">
+              Ship anywhere in the U.S.
+            </h2>
+            <p className="font-serif italic text-lg text-[#8FD3E8]/80 mb-10">
+              One call. Multiple options. No fees.
+            </p>
+            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+              <Link
+                href="/book"
+                className="inline-flex items-center justify-center gap-2 bg-[#E3B341] text-[#0A0F14] px-7 py-3.5 font-bold text-sm hover:bg-[#d4a534] transition-colors"
+              >
+                Book a Shipment
+                <svg className="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                  <polyline points="12 5 19 12 12 19" />
+                </svg>
+              </Link>
+              <a
+                href="tel:+18662872583"
+                className="inline-flex items-center justify-center gap-2 border border-white/30 text-white px-7 py-3.5 font-medium text-sm hover:border-white/60 transition-colors"
+              >
+                866.287.2583
+              </a>
+            </div>
+          </Reveal>
         </div>
       </section>
 

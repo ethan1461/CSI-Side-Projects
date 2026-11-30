@@ -46,9 +46,11 @@
  */
 
 const fs = require("fs");
+const path = require("path");
 const {
   AlignmentType,
   BorderStyle,
+  ImageRun,
   Document,
   Footer,
   Header,
@@ -257,6 +259,62 @@ function buildTable(lines) {
 }
 
 /**
+ * A Markdown image, scaled to the text column.
+ *
+ * Charts are rendered to PNG at 2x by `scripts/render_chart.js`, so the intrinsic
+ * pixel size is twice the intended size on the page; the caller passes the CSS
+ * width in the alt text as `|width=NNN` when it needs something other than full
+ * column width.
+ */
+function image(src, alt, baseDir) {
+  const file = path.resolve(baseDir, src);
+  if (!fs.existsSync(file)) {
+    return new Paragraph({
+      spacing: { before: 60, after: 200 },
+      children: [
+        new TextRun({
+          text: `[missing image: ${src}]`,
+          font: MONO,
+          size: 17,
+          color: "B91C1C",
+        }),
+      ],
+    });
+  }
+  const buffer = fs.readFileSync(file);
+  const png = pngSize(buffer);
+  // Fit to the text column, preserving the aspect ratio. docx-js takes the
+  // transformation in PIXELS at 96 DPI, not points — getting that wrong is what
+  // made the first embed render at three quarters width. A DXA is 1/1440 inch, so
+  // the column in 96-DPI pixels is CONTENT_WIDTH / 15.
+  const columnPx = CONTENT_WIDTH / 15;
+  const naturalPx = png.width / 2; // charts are rendered at 2x
+  const scale = naturalPx ? Math.min(1, columnPx / naturalPx) : 1;
+  return new Paragraph({
+    spacing: { before: 80, after: 240 },
+    children: [
+      new ImageRun({
+        type: "png",
+        data: buffer,
+        transformation: {
+          width: Math.round(naturalPx * scale),
+          height: Math.round((png.height / 2) * scale),
+        },
+        altText: { title: alt, description: alt, name: alt },
+      }),
+    ],
+  });
+}
+
+/** Intrinsic pixel size from a PNG's IHDR chunk. */
+function pngSize(buffer) {
+  if (buffer.length < 24 || buffer.readUInt32BE(0) !== 0x89504e47) {
+    return { width: 0, height: 0 };
+  }
+  return { width: buffer.readUInt32BE(16), height: buffer.readUInt32BE(20) };
+}
+
+/**
  * A fenced code block: monospace, one paragraph per line so alignment survives,
  * in a tinted box. The dossier uses these for ASCII bar charts, and without this
  * the fence markers leak into the text and the bars scramble.
@@ -341,7 +399,7 @@ function isBlockStart(line) {
   );
 }
 
-function convert(markdown) {
+function convert(markdown, baseDir) {
   const lines = markdown.split("\n");
   const children = [];
   let i = 0;
@@ -350,6 +408,13 @@ function convert(markdown) {
   while (i < lines.length) {
     const line = lines[i];
     if (!line.trim()) {
+      i += 1;
+      continue;
+    }
+
+    const picture = line.trim().match(/^!\[([^\]]*)\]\(([^)]+)\)$/);
+    if (picture) {
+      children.push(image(picture[2], picture[1], baseDir));
       i += 1;
       continue;
     }
@@ -700,7 +765,7 @@ function main() {
             ["Prepared by", "Ethan Silvey, Chief Strategy Officer"],
             ["Date", "November 29, 2026"],
           ]),
-          ...convert(source),
+          ...convert(source, path.dirname(path.resolve(input))),
         ],
       },
     ],

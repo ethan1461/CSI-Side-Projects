@@ -313,13 +313,15 @@ TARGETS: Final[tuple[Target, ...]] = (
         key="above",
         name="ABOVE International Transport Solutions",
         short="ABOVE Intl",
-        evidence="IDENTIFIED THIS SESSION from a trade-association member directory "
-        "(THANOS, active member): TSA-approved freight forwarder, 'over 30 years in the "
-        "funeral industry', worldwide repatriation, consulate documentation, "
-        "translations, flight arrangements, ground transport, and repatriation "
-        "merchandise (air trays, Ziegler boxes). Listed address 5010 4th Avenue, 21225 "
-        "'Brooklyn' — that ZIP is Baltimore, Maryland, not New York. Single source; "
-        "no company website or independent record found.",
+        evidence="Trade-association member directory (THANOS, active member): "
+        "TSA-approved freight forwarder, 'over 30 years in the funeral industry', "
+        "worldwide repatriation, consulate documentation, translations, flight "
+        "arrangements, ground transport, and repatriation merchandise (air trays, "
+        "Ziegler boxes). Listed address 5010 4th Avenue, 21225 'Brooklyn' — that ZIP is "
+        "Baltimore, Maryland, not New York. "
+        "ETHAN, 2026-11-30: it is in NEW YORK, run by Pat Marmo, with a significant "
+        "presence in the New York area. That resolves the address contradiction in "
+        "favor of New York (JFK). Legal entity still unconfirmed in public records.",
         volume_low=500,
         volume_base=1100,
         volume_high=2500,
@@ -335,25 +337,34 @@ TARGETS: Final[tuple[Target, ...]] = (
         scores={
             "same_work_we_already_do": 5,
             "volume_we_can_keep": 3,
-            "owner_likely_to_sell": 4,
+            # REVISED DOWN 4 -> 2 on 2026-11-30. The original 4 rested on "over 30
+            # years in the industry" read as a retirement signal. With a named,
+            # active owner holding a significant regional presence, this presents as
+            # someone building rather than winding down. Availability is therefore
+            # price-driven, not succession-driven, which is a weaker and more
+            # expensive basis. Ethan's own wording: "the right offer might do the
+            # trick."
+            "owner_likely_to_sell": 2,
             "extends_what_we_can_sell": 4,
             "records_we_can_lift": 2,
             "easy_to_absorb": 3,
             "margin_mix": 4,
         },
         notes="The only name on the list whose published service list spans brokerage "
-        "AND gateway trade services AND merchandise. That is the shape Ethan is asking "
-        "for: it extends what CSI sells using assets CSI already owns. If the Baltimore "
-        "read is right it sits about 40 miles from IAD, a CSI gateway with agents but "
-        "no pickup.",
+        "AND gateway trade services AND merchandise — it extends what CSI sells using "
+        "assets CSI already owns. New York places it on JFK, a CSI gateway with agents "
+        "but no pickup. A significant New York presence argues for the upper half of "
+        "the volume band, so the 1,800-shipment case is shown alongside the base.",
         red_flags=(
             (
-                "Identified from a single trade-directory listing. No website, no "
-                "registry record, no independent confirmation."
+                "Company facts rest on a single trade-directory listing. No website, "
+                "no business registry record, no independent confirmation."
             ),
             (
-                "Listed city and ZIP code contradict each other — we do not know what "
-                "state it is in."
+                "Owner identified but his disposition toward a sale is unknown, and "
+                "Ethan holds information bearing on it that is not written down. A "
+                "named active owner with a large regional presence is a WEAKER "
+                "availability signal than the long tenure first suggested."
             ),
             "'Over 30 years' is self-reported and undated.",
             (

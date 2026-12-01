@@ -14,14 +14,13 @@ const GATEWAYS = [
   { code: "SFO" },
 ];
 
-const PLANE_W = 200;
-const PLANE_H = 85;
+const PLANE_W = 220;
+const PLANE_H = 75;
 
 interface Waypoint {
   x: number;
   y: number;
   scale: number;
-  rotation: number;
 }
 
 const GW_POSITIONS = [
@@ -64,8 +63,17 @@ function interpolateSpline(waypoints: Waypoint[], progress: number) {
     x: catmullRom(waypoints[i0].x, waypoints[i1].x, waypoints[i2].x, waypoints[i3].x, t),
     y: catmullRom(waypoints[i0].y, waypoints[i1].y, waypoints[i2].y, waypoints[i3].y, t),
     scale: catmullRom(waypoints[i0].scale, waypoints[i1].scale, waypoints[i2].scale, waypoints[i3].scale, t),
-    rotation: catmullRom(waypoints[i0].rotation, waypoints[i1].rotation, waypoints[i2].rotation, waypoints[i3].rotation, t),
   };
+}
+
+function splineDx(waypoints: Waypoint[], progress: number): number {
+  const epsilon = 0.05;
+  const n = waypoints.length - 1;
+  const a = Math.max(0, progress - epsilon);
+  const b = Math.min(n, progress + epsilon);
+  const pa = interpolateSpline(waypoints, a);
+  const pb = interpolateSpline(waypoints, b);
+  return pb.x - pa.x;
 }
 
 function scrollToProgress(waypoints: Waypoint[], scrollY: number, viewportH: number): number {
@@ -82,14 +90,20 @@ function scrollToProgress(waypoints: Waypoint[], scrollY: number, viewportH: num
   return waypoints.length - 1;
 }
 
+type PlaneAngle = "hero" | "left" | "right";
+
 export function ScrollPlane() {
   const planeRef = useRef<HTMLDivElement>(null);
+  const heroImgRef = useRef<HTMLImageElement>(null);
+  const leftImgRef = useRef<HTMLImageElement>(null);
+  const rightImgRef = useRef<HTMLImageElement>(null);
   const routeRef = useRef<HTMLDivElement>(null);
   const [isMobile, setIsMobile] = useState(true);
   const waypointsRef = useRef<Waypoint[]>([]);
   const linesRef = useRef<(SVGLineElement | null)[]>([]);
   const codesRef = useRef<(HTMLDivElement | null)[]>([]);
   const smoothProgressRef = useRef(0);
+  const currentAngleRef = useRef<PlaneAngle>("hero");
   const rafRef = useRef<number>(0);
 
   const measure = useCallback(() => {
@@ -107,22 +121,16 @@ export function ScrollPlane() {
     const routeAbsHeight = routeRect ? routeRect.height : 2800;
 
     const waypoints: Waypoint[] = [
-      { x: 0.55, y: h * 0.25, scale: 2.2, rotation: -25 },
-      { x: 0.58, y: h * 0.55, scale: 1.6, rotation: -20 },
-      { x: 0.62, y: heroEnd - 80, scale: 1.0, rotation: -15 },
+      { x: 0.55, y: h * 0.25, scale: 2.2 },
+      { x: 0.58, y: h * 0.55, scale: 1.6 },
+      { x: 0.62, y: heroEnd - 80, scale: 1.0 },
     ];
 
-    GW_POSITIONS.forEach((pos, i) => {
-      const prevPos = i > 0 ? GW_POSITIONS[i - 1] : { x: 0.62, y: -0.02 };
-      const dx = pos.x - prevPos.x;
-      const dy = pos.y - prevPos.y;
-      const angle = Math.atan2(dy * routeAbsHeight, dx * w) * (180 / Math.PI);
-
+    GW_POSITIONS.forEach((pos) => {
       waypoints.push({
         x: pos.x,
         y: routeAbsTop + pos.y * routeAbsHeight,
         scale: 0.5,
-        rotation: Math.max(-70, Math.min(70, angle)),
       });
     });
 
@@ -143,6 +151,7 @@ export function ScrollPlane() {
     if (isMobile) return;
 
     const LERP = 0.14;
+    const HERO_END = 2.5;
 
     const tick = () => {
       rafRef.current = requestAnimationFrame(tick);
@@ -174,9 +183,47 @@ export function ScrollPlane() {
       const halfW = (PLANE_W * cur.scale) / 2;
       const halfH = (PLANE_H * cur.scale) / 2;
 
+      // Determine which angle to show based on progress and direction
+      const dx = splineDx(waypoints, sp);
+      let targetAngle: PlaneAngle;
+      if (sp < HERO_END) {
+        targetAngle = "hero";
+      } else {
+        targetAngle = dx > 0 ? "right" : "left";
+      }
+
+      // Crossfade: hero fades out as we enter route, side views fade in
+      const heroFade = sp < HERO_END - 0.5
+        ? 1
+        : sp < HERO_END + 0.5
+          ? 1 - (sp - (HERO_END - 0.5))
+          : 0;
+
+      const sideOpacity = 1 - heroFade;
+
+      if (heroImgRef.current) {
+        heroImgRef.current.style.opacity = String(heroFade * opacity);
+      }
+      if (leftImgRef.current) {
+        leftImgRef.current.style.opacity =
+          targetAngle === "left" || sp < HERO_END
+            ? String(sideOpacity * opacity)
+            : "0";
+      }
+      if (rightImgRef.current) {
+        rightImgRef.current.style.opacity =
+          targetAngle === "right" && sp >= HERO_END
+            ? String(sideOpacity * opacity)
+            : "0";
+      }
+      currentAngleRef.current = targetAngle;
+
+      // Subtle tilt based on route angle (images already have flight angle baked in)
+      const dy = sp > 0.1 ? interpolateSpline(waypoints, Math.min(sp + 0.05, waypoints.length - 1)).y - cur.y : 0;
+      const tilt = sp < HERO_END ? 0 : Math.max(-8, Math.min(8, (dy / 50)));
+
       const plane = planeRef.current;
-      plane.style.transform = `translate(${screenX - halfW}px, ${screenY - halfH}px) scale(${cur.scale}) rotate(${cur.rotation}deg)`;
-      plane.style.opacity = String(opacity);
+      plane.style.transform = `translate(${screenX - halfW}px, ${screenY - halfH}px) scale(${cur.scale}) rotate(${tilt}deg)`;
 
       const routeStart = 3;
       const routeVisible = sp > routeStart - 0.5;
@@ -197,6 +244,16 @@ export function ScrollPlane() {
   }, [isMobile]);
 
   if (isMobile) return null;
+
+  const imgStyle: React.CSSProperties = {
+    position: "absolute",
+    top: 0,
+    left: 0,
+    width: "100%",
+    height: "100%",
+    objectFit: "contain",
+    transition: "opacity 0.4s ease",
+  };
 
   return (
     <>
@@ -260,25 +317,44 @@ export function ScrollPlane() {
         })}
       </div>
 
-      {/* Plane (fixed overlay) — real image */}
+      {/* Plane (fixed overlay) — multi-angle real images */}
       <div
         ref={planeRef}
         className="fixed top-0 left-0 pointer-events-none"
         style={{
           zIndex: 35,
-          willChange: "transform, opacity",
+          willChange: "transform",
           width: PLANE_W,
           height: PLANE_H,
           filter: "drop-shadow(0 4px 24px rgba(0,0,0,0.3))",
         }}
       >
         <Image
-          src="/images/plane-topdown.png"
+          ref={heroImgRef}
+          src="/images/plane-hero.png"
           alt=""
-          width={PLANE_W}
-          height={PLANE_H}
+          width={643}
+          height={218}
           priority
-          style={{ width: "100%", height: "100%", objectFit: "contain" }}
+          style={{ ...imgStyle, opacity: 1 }}
+        />
+        <Image
+          ref={leftImgRef}
+          src="/images/plane-side-left.png"
+          alt=""
+          width={712}
+          height={238}
+          priority
+          style={{ ...imgStyle, opacity: 0 }}
+        />
+        <Image
+          ref={rightImgRef}
+          src="/images/plane-side-right.png"
+          alt=""
+          width={644}
+          height={186}
+          priority
+          style={{ ...imgStyle, opacity: 0 }}
         />
       </div>
     </>

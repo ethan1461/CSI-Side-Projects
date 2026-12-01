@@ -34,12 +34,27 @@ const GW_POSITIONS = [
   { x: 0.14, y: 0.86 },
 ];
 
+/* ── Entrance (landing) animation ────────────────────────── */
+const ENTRANCE_DELAY = 400;
+const ENTRANCE_DURATION = 2000;
+
+interface PathPoint { x: number; y: number; scale: number }
+
+const ENTRANCE_PATH: PathPoint[] = [
+  { x: 1.25, y: -0.15, scale: 0.4 },
+  { x: 0.95, y: 0.08,  scale: 0.7 },
+  { x: 0.78, y: 0.25,  scale: 1.0 },
+  { x: 0.68, y: 0.40,  scale: 1.3 },
+];
+
+function easeOutCubic(t: number): number {
+  return 1 - Math.pow(1 - t, 3);
+}
+
+/* ── Catmull-Rom spline math ─────────────────────────────── */
+
 function catmullRom(
-  p0: number,
-  p1: number,
-  p2: number,
-  p3: number,
-  t: number
+  p0: number, p1: number, p2: number, p3: number, t: number
 ): number {
   return 0.5 * (
     2 * p1 +
@@ -53,16 +68,30 @@ function interpolateSpline(waypoints: Waypoint[], progress: number) {
   const n = waypoints.length;
   const idx = Math.min(Math.floor(progress), n - 2);
   const t = progress - idx;
-
   const i0 = Math.max(0, idx - 1);
   const i1 = idx;
   const i2 = Math.min(n - 1, idx + 1);
   const i3 = Math.min(n - 1, idx + 2);
-
   return {
     x: catmullRom(waypoints[i0].x, waypoints[i1].x, waypoints[i2].x, waypoints[i3].x, t),
     y: catmullRom(waypoints[i0].y, waypoints[i1].y, waypoints[i2].y, waypoints[i3].y, t),
     scale: catmullRom(waypoints[i0].scale, waypoints[i1].scale, waypoints[i2].scale, waypoints[i3].scale, t),
+  };
+}
+
+function interpolatePath(path: PathPoint[], progress: number): PathPoint {
+  const n = path.length;
+  const p = Math.max(0, Math.min(progress, n - 1));
+  const idx = Math.min(Math.floor(p), n - 2);
+  const t = p - idx;
+  const i0 = Math.max(0, idx - 1);
+  const i1 = idx;
+  const i2 = Math.min(n - 1, idx + 1);
+  const i3 = Math.min(n - 1, idx + 2);
+  return {
+    x: catmullRom(path[i0].x, path[i1].x, path[i2].x, path[i3].x, t),
+    y: catmullRom(path[i0].y, path[i1].y, path[i2].y, path[i3].y, t),
+    scale: catmullRom(path[i0].scale, path[i1].scale, path[i2].scale, path[i3].scale, t),
   };
 }
 
@@ -71,14 +100,13 @@ function splineDx(waypoints: Waypoint[], progress: number): number {
   const n = waypoints.length - 1;
   const a = Math.max(0, progress - epsilon);
   const b = Math.min(n, progress + epsilon);
-  const pa = interpolateSpline(waypoints, a);
-  const pb = interpolateSpline(waypoints, b);
-  return pb.x - pa.x;
+  return interpolateSpline(waypoints, b).x - interpolateSpline(waypoints, a).x;
 }
 
-function scrollToProgress(waypoints: Waypoint[], scrollY: number, viewportH: number): number {
+function scrollToProgress(
+  waypoints: Waypoint[], scrollY: number, viewportH: number
+): number {
   const viewCenter = scrollY + viewportH * 0.4;
-
   for (let i = 0; i < waypoints.length - 1; i++) {
     const y1 = waypoints[i].y;
     const y2 = waypoints[i + 1].y;
@@ -103,8 +131,10 @@ export function ScrollPlane() {
   const linesRef = useRef<(SVGLineElement | null)[]>([]);
   const codesRef = useRef<(HTMLDivElement | null)[]>([]);
   const smoothProgressRef = useRef(0);
-  const currentAngleRef = useRef<PlaneAngle>("hero");
   const rafRef = useRef<number>(0);
+
+  const startTimeRef = useRef(0);
+  const hasLandedRef = useRef(false);
 
   const measure = useCallback(() => {
     const w = window.innerWidth;
@@ -115,15 +145,13 @@ export function ScrollPlane() {
     const heroEnd = h;
     const routeOverlay = routeRef.current;
     const routeRect = routeOverlay?.getBoundingClientRect();
-    const routeAbsTop = routeRect
-      ? routeRect.top + window.scrollY
-      : heroEnd;
+    const routeAbsTop = routeRect ? routeRect.top + window.scrollY : heroEnd;
     const routeAbsHeight = routeRect ? routeRect.height : 2800;
 
     const waypoints: Waypoint[] = [
-      { x: 0.55, y: h * 0.25, scale: 2.2 },
-      { x: 0.58, y: h * 0.55, scale: 1.6 },
-      { x: 0.62, y: heroEnd - 80, scale: 1.0 },
+      { x: 0.68, y: h * 0.40, scale: 1.3 },
+      { x: 0.74, y: h * 0.72, scale: 0.8 },
+      { x: 0.80, y: heroEnd - 20, scale: 0.5 },
     ];
 
     GW_POSITIONS.forEach((pos) => {
@@ -150,18 +178,70 @@ export function ScrollPlane() {
   useEffect(() => {
     if (isMobile) return;
 
+    startTimeRef.current = performance.now();
+    if (window.scrollY > 100) hasLandedRef.current = true;
+
     const LERP = 0.14;
     const HERO_END = 2.5;
 
     const tick = () => {
       rafRef.current = requestAnimationFrame(tick);
 
+      const now = performance.now();
       const sy = window.scrollY;
       const waypoints = waypointsRef.current;
       if (!waypoints.length || !planeRef.current) return;
 
-      const targetProgress = scrollToProgress(waypoints, sy, window.innerHeight);
+      const vw = window.innerWidth;
+      const vh = window.innerHeight;
 
+      /* ── Entrance (landing) phase ──────────────────────── */
+      if (!hasLandedRef.current) {
+        const elapsed = now - startTimeRef.current - ENTRANCE_DELAY;
+
+        if (elapsed < 0) {
+          planeRef.current.style.opacity = "0";
+          return;
+        }
+
+        const rawT = Math.min(1, elapsed / ENTRANCE_DURATION);
+        const eased = easeOutCubic(rawT);
+
+        if (sy > 100) {
+          hasLandedRef.current = true;
+          smoothProgressRef.current = scrollToProgress(waypoints, sy, vh);
+        } else {
+          const pathProgress = eased * (ENTRANCE_PATH.length - 1);
+          const pos = interpolatePath(ENTRANCE_PATH, pathProgress);
+
+          const screenX = pos.x * vw;
+          const screenY = pos.y * vh;
+          const rotation = 5 * (1 - eased);
+
+          const halfW = (PLANE_W * pos.scale) / 2;
+          const halfH = (PLANE_H * pos.scale) / 2;
+
+          planeRef.current.style.transform =
+            `translate(${screenX - halfW}px, ${screenY - halfH}px) scale(${pos.scale}) rotate(${rotation}deg)`;
+          planeRef.current.style.opacity = String(Math.min(1, eased * 3));
+
+          if (heroImgRef.current) heroImgRef.current.style.opacity = "1";
+          if (leftImgRef.current) leftImgRef.current.style.opacity = "0";
+          if (rightImgRef.current) rightImgRef.current.style.opacity = "0";
+
+          linesRef.current.forEach((l) => { if (l) l.style.opacity = "0"; });
+          codesRef.current.forEach((e) => { if (e) e.style.opacity = "0"; });
+
+          if (rawT >= 1) {
+            hasLandedRef.current = true;
+            smoothProgressRef.current = 0;
+          }
+          return;
+        }
+      }
+
+      /* ── Scroll-driven phase ───────────────────────────── */
+      const targetProgress = scrollToProgress(waypoints, sy, vh);
       smoothProgressRef.current +=
         (targetProgress - smoothProgressRef.current) * LERP;
 
@@ -169,10 +249,10 @@ export function ScrollPlane() {
       const cur = interpolateSpline(waypoints, sp);
 
       const screenY = cur.y - sy;
-      const screenX = cur.x * window.innerWidth;
+      const screenX = cur.x * vw;
 
       const totalScrollable =
-        document.documentElement.scrollHeight - window.innerHeight;
+        document.documentElement.scrollHeight - vh;
       const scrollFraction = totalScrollable > 0 ? sy / totalScrollable : 0;
 
       let opacity = 1;
@@ -183,7 +263,6 @@ export function ScrollPlane() {
       const halfW = (PLANE_W * cur.scale) / 2;
       const halfH = (PLANE_H * cur.scale) / 2;
 
-      // Determine which angle to show based on progress and direction
       const dx = splineDx(waypoints, sp);
       let targetAngle: PlaneAngle;
       if (sp < HERO_END) {
@@ -192,13 +271,11 @@ export function ScrollPlane() {
         targetAngle = dx > 0 ? "right" : "left";
       }
 
-      // Crossfade: hero fades out as we enter route, side views fade in
       const heroFade = sp < HERO_END - 0.5
         ? 1
         : sp < HERO_END + 0.5
           ? 1 - (sp - (HERO_END - 0.5))
           : 0;
-
       const sideOpacity = 1 - heroFade;
 
       if (heroImgRef.current) {
@@ -216,14 +293,15 @@ export function ScrollPlane() {
             ? String(sideOpacity * opacity)
             : "0";
       }
-      currentAngleRef.current = targetAngle;
 
-      // Subtle tilt based on route angle (images already have flight angle baked in)
-      const dy = sp > 0.1 ? interpolateSpline(waypoints, Math.min(sp + 0.05, waypoints.length - 1)).y - cur.y : 0;
-      const tilt = sp < HERO_END ? 0 : Math.max(-8, Math.min(8, (dy / 50)));
+      const dy = sp > 0.1
+        ? interpolateSpline(waypoints, Math.min(sp + 0.05, waypoints.length - 1)).y - cur.y
+        : 0;
+      const tilt = sp < HERO_END ? 0 : Math.max(-8, Math.min(8, dy / 50));
 
-      const plane = planeRef.current;
-      plane.style.transform = `translate(${screenX - halfW}px, ${screenY - halfH}px) scale(${cur.scale}) rotate(${tilt}deg)`;
+      planeRef.current.style.transform =
+        `translate(${screenX - halfW}px, ${screenY - halfH}px) scale(${cur.scale}) rotate(${tilt}deg)`;
+      planeRef.current.style.opacity = String(opacity);
 
       const routeStart = 3;
       const routeVisible = sp > routeStart - 0.5;
@@ -232,7 +310,6 @@ export function ScrollPlane() {
         if (!line) return;
         line.style.opacity = routeVisible ? "1" : "0";
       });
-
       codesRef.current.forEach((el) => {
         if (!el) return;
         el.style.opacity = routeVisible ? "1" : "0";
@@ -257,15 +334,11 @@ export function ScrollPlane() {
 
   return (
     <>
-      {/* Muted route overlay */}
+      {/* Muted route overlay — behind content (z-2) */}
       <div
         ref={routeRef}
         className="absolute left-0 right-0 pointer-events-none"
-        style={{
-          top: "100svh",
-          height: "3200px",
-          zIndex: 2,
-        }}
+        style={{ top: "100svh", height: "3200px", zIndex: 2 }}
       >
         <svg
           className="absolute inset-0 w-full h-full"
@@ -276,9 +349,7 @@ export function ScrollPlane() {
             return (
               <line
                 key={i}
-                ref={(el) => {
-                  linesRef.current[i] = el;
-                }}
+                ref={(el) => { linesRef.current[i] = el; }}
                 x1={`${from.x * 100}%`}
                 y1={`${from.y * 100}%`}
                 x2={`${to.x * 100}%`}
@@ -296,9 +367,7 @@ export function ScrollPlane() {
           return (
             <div
               key={gw.code}
-              ref={(el) => {
-                codesRef.current[i] = el;
-              }}
+              ref={(el) => { codesRef.current[i] = el; }}
               className="absolute font-mono font-medium"
               style={{
                 left: `${pos.x * 100}%`,
@@ -317,16 +386,17 @@ export function ScrollPlane() {
         })}
       </div>
 
-      {/* Plane (fixed overlay) — multi-angle real images */}
+      {/* Plane — z-5: visible in hero, behind content sections (z-10) */}
       <div
         ref={planeRef}
         className="fixed top-0 left-0 pointer-events-none"
         style={{
-          zIndex: 35,
+          zIndex: 5,
           willChange: "transform",
           width: PLANE_W,
           height: PLANE_H,
           filter: "drop-shadow(0 4px 24px rgba(0,0,0,0.3))",
+          opacity: 0,
         }}
       >
         <Image

@@ -400,12 +400,16 @@ export default function Home() {
       <Navigation />
       <ScrollPlane />
       <HeroSection />
-      <StatsSection />
-      <ServicesSection />
-      <WhySection />
-      <GatewaysSection />
-      <CTASection />
-      <Footer />
+      {/* Content sits above the scroll-plane (z-10 > z-5) so the plane
+          never covers text — it flies behind these sections. */}
+      <div className="relative" style={{ zIndex: 10 }}>
+        <StatsSection />
+        <ServicesSection />
+        <WhySection />
+        <GatewaysSection />
+        <CTASection />
+        <Footer />
+      </div>
       <FloatingCTA />
     </main>
   );

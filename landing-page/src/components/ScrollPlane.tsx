@@ -35,6 +35,53 @@ const GW_POSITIONS = [
   { x: 0.14, y: 0.86 },
 ];
 
+function catmullRom(
+  p0: number,
+  p1: number,
+  p2: number,
+  p3: number,
+  t: number
+): number {
+  return 0.5 * (
+    2 * p1 +
+    (-p0 + p2) * t +
+    (2 * p0 - 5 * p1 + 4 * p2 - p3) * t * t +
+    (-p0 + 3 * p1 - 3 * p2 + p3) * t * t * t
+  );
+}
+
+function interpolateSpline(waypoints: Waypoint[], progress: number) {
+  const n = waypoints.length;
+  const idx = Math.min(Math.floor(progress), n - 2);
+  const t = progress - idx;
+
+  const i0 = Math.max(0, idx - 1);
+  const i1 = idx;
+  const i2 = Math.min(n - 1, idx + 1);
+  const i3 = Math.min(n - 1, idx + 2);
+
+  return {
+    x: catmullRom(waypoints[i0].x, waypoints[i1].x, waypoints[i2].x, waypoints[i3].x, t),
+    y: catmullRom(waypoints[i0].y, waypoints[i1].y, waypoints[i2].y, waypoints[i3].y, t),
+    scale: catmullRom(waypoints[i0].scale, waypoints[i1].scale, waypoints[i2].scale, waypoints[i3].scale, t),
+    rotation: catmullRom(waypoints[i0].rotation, waypoints[i1].rotation, waypoints[i2].rotation, waypoints[i3].rotation, t),
+  };
+}
+
+function scrollToProgress(waypoints: Waypoint[], scrollY: number, viewportH: number): number {
+  const viewCenter = scrollY + viewportH * 0.4;
+
+  for (let i = 0; i < waypoints.length - 1; i++) {
+    const y1 = waypoints[i].y;
+    const y2 = waypoints[i + 1].y;
+    if (viewCenter <= y2 || i === waypoints.length - 2) {
+      const t = y2 === y1 ? 0 : Math.max(0, Math.min(1, (viewCenter - y1) / (y2 - y1)));
+      return i + t;
+    }
+  }
+  return waypoints.length - 1;
+}
+
 export function ScrollPlane() {
   const planeRef = useRef<HTMLDivElement>(null);
   const routeRef = useRef<HTMLDivElement>(null);
@@ -42,6 +89,8 @@ export function ScrollPlane() {
   const waypointsRef = useRef<Waypoint[]>([]);
   const linesRef = useRef<(SVGLineElement | null)[]>([]);
   const codesRef = useRef<(HTMLDivElement | null)[]>([]);
+  const smoothProgressRef = useRef(0);
+  const rafRef = useRef<number>(0);
 
   const measure = useCallback(() => {
     const w = window.innerWidth;
@@ -59,7 +108,8 @@ export function ScrollPlane() {
 
     const waypoints: Waypoint[] = [
       { x: 0.55, y: h * 0.25, scale: 2.2, rotation: -25 },
-      { x: 0.62, y: heroEnd - 80, scale: 1.2, rotation: -15 },
+      { x: 0.58, y: h * 0.55, scale: 1.6, rotation: -20 },
+      { x: 0.62, y: heroEnd - 80, scale: 1.0, rotation: -15 },
     ];
 
     GW_POSITIONS.forEach((pos, i) => {
@@ -92,69 +142,58 @@ export function ScrollPlane() {
   useEffect(() => {
     if (isMobile) return;
 
-    let ticking = false;
+    const LERP = 0.14;
 
-    const onScroll = () => {
-      if (ticking) return;
-      ticking = true;
-      requestAnimationFrame(() => {
-        ticking = false;
-        const sy = window.scrollY;
-        const waypoints = waypointsRef.current;
-        if (!waypoints.length || !planeRef.current) return;
+    const tick = () => {
+      rafRef.current = requestAnimationFrame(tick);
 
-        const totalScrollable =
-          document.documentElement.scrollHeight - window.innerHeight;
-        const scrollProgress = Math.min(1, sy / totalScrollable);
-        const wpProgress = scrollProgress * (waypoints.length - 1);
-        const wpIdx = Math.min(
-          Math.floor(wpProgress),
-          waypoints.length - 2
-        );
-        const wpFrac = wpProgress - wpIdx;
-        const eased = wpFrac * wpFrac * (3 - 2 * wpFrac);
+      const sy = window.scrollY;
+      const waypoints = waypointsRef.current;
+      if (!waypoints.length || !planeRef.current) return;
 
-        const from = waypoints[wpIdx];
-        const to = waypoints[wpIdx + 1];
-        const x = from.x + (to.x - from.x) * eased;
-        const y = from.y + (to.y - from.y) * eased;
-        const scale = from.scale + (to.scale - from.scale) * eased;
-        const rotation =
-          from.rotation + (to.rotation - from.rotation) * eased;
+      const targetProgress = scrollToProgress(waypoints, sy, window.innerHeight);
 
-        const screenY = y - sy;
-        const screenX = x * window.innerWidth;
+      smoothProgressRef.current +=
+        (targetProgress - smoothProgressRef.current) * LERP;
 
-        let opacity = 1;
-        if (scrollProgress > 0.9) {
-          opacity = Math.max(0, 1 - (scrollProgress - 0.9) / 0.1);
-        }
+      const sp = Math.max(0, Math.min(smoothProgressRef.current, waypoints.length - 1));
+      const cur = interpolateSpline(waypoints, sp);
 
-        const halfW = (PLANE_W * scale) / 2;
-        const halfH = (PLANE_H * scale) / 2;
+      const screenY = cur.y - sy;
+      const screenX = cur.x * window.innerWidth;
 
-        const plane = planeRef.current;
-        plane.style.transform = `translate(${screenX - halfW}px, ${screenY - halfH}px) scale(${scale}) rotate(${rotation}deg)`;
-        plane.style.opacity = String(opacity);
+      const totalScrollable =
+        document.documentElement.scrollHeight - window.innerHeight;
+      const scrollFraction = totalScrollable > 0 ? sy / totalScrollable : 0;
 
-        const routeStart = 2;
-        const routeVisible = wpProgress > routeStart - 0.5;
+      let opacity = 1;
+      if (scrollFraction > 0.92) {
+        opacity = Math.max(0, 1 - (scrollFraction - 0.92) / 0.08);
+      }
 
-        linesRef.current.forEach((line) => {
-          if (!line) return;
-          line.style.opacity = routeVisible ? "1" : "0";
-        });
+      const halfW = (PLANE_W * cur.scale) / 2;
+      const halfH = (PLANE_H * cur.scale) / 2;
 
-        codesRef.current.forEach((el) => {
-          if (!el) return;
-          el.style.opacity = routeVisible ? "1" : "0";
-        });
+      const plane = planeRef.current;
+      plane.style.transform = `translate(${screenX - halfW}px, ${screenY - halfH}px) scale(${cur.scale}) rotate(${cur.rotation}deg)`;
+      plane.style.opacity = String(opacity);
+
+      const routeStart = 3;
+      const routeVisible = sp > routeStart - 0.5;
+
+      linesRef.current.forEach((line) => {
+        if (!line) return;
+        line.style.opacity = routeVisible ? "1" : "0";
+      });
+
+      codesRef.current.forEach((el) => {
+        if (!el) return;
+        el.style.opacity = routeVisible ? "1" : "0";
       });
     };
 
-    window.addEventListener("scroll", onScroll, { passive: true });
-    onScroll();
-    return () => window.removeEventListener("scroll", onScroll);
+    rafRef.current = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(rafRef.current);
   }, [isMobile]);
 
   if (isMobile) return null;

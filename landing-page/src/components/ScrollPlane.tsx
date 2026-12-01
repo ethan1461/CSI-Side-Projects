@@ -24,14 +24,14 @@ interface Waypoint {
 }
 
 const GW_POSITIONS = [
-  { x: 0.82, y: 0.05 },
-  { x: 0.88, y: 0.14 },
-  { x: 0.74, y: 0.22 },
-  { x: 0.68, y: 0.35 },
-  { x: 0.48, y: 0.48 },
-  { x: 0.40, y: 0.60 },
-  { x: 0.20, y: 0.74 },
-  { x: 0.14, y: 0.86 },
+  { x: 0.92, y: 0.05 },
+  { x: 0.95, y: 0.15 },
+  { x: 0.93, y: 0.26 },
+  { x: 0.96, y: 0.38 },
+  { x: 0.95, y: 0.50 },
+  { x: 0.08, y: 0.63 },
+  { x: 0.05, y: 0.76 },
+  { x: 0.07, y: 0.88 },
 ];
 
 /* ── Entrance (landing) animation ────────────────────────── */
@@ -44,7 +44,7 @@ const ENTRANCE_PATH: PathPoint[] = [
   { x: 1.25, y: -0.15, scale: 0.4 },
   { x: 0.95, y: 0.08,  scale: 0.7 },
   { x: 0.78, y: 0.25,  scale: 1.0 },
-  { x: 0.68, y: 0.40,  scale: 1.3 },
+  { x: 0.68, y: 0.40,  scale: 1.6 },
 ];
 
 function easeOutCubic(t: number): number {
@@ -149,9 +149,9 @@ export function ScrollPlane() {
     const routeAbsHeight = routeRect ? routeRect.height : 2800;
 
     const waypoints: Waypoint[] = [
-      { x: 0.68, y: h * 0.40, scale: 1.3 },
-      { x: 0.74, y: h * 0.72, scale: 0.8 },
-      { x: 0.80, y: heroEnd - 20, scale: 0.5 },
+      { x: 0.68, y: h * 0.40, scale: 1.6 },
+      { x: 0.80, y: h * 0.72, scale: 0.8 },
+      { x: 0.88, y: heroEnd - 20, scale: 0.5 },
     ];
 
     GW_POSITIONS.forEach((pos) => {

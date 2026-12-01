@@ -120,7 +120,7 @@ function StatsSection() {
 
   return (
     <section className="bg-white section-pad">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12">
           {stats.map((stat, i) => (
             <Reveal key={stat.label} delay={i * 0.1}>
@@ -170,7 +170,7 @@ function ServicesSection() {
 
   return (
     <section className="bg-[#F5F2EC] section-pad">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <Reveal>
           <div className="max-w-2xl mb-16">
             <Eyebrow className="mb-4">What We Do</Eyebrow>
@@ -262,7 +262,7 @@ function WhySection() {
         }}
       />
 
-      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <Reveal>
           <div className="max-w-2xl mb-16">
             <Eyebrow className="text-[#E3B341] mb-4">Why CSI</Eyebrow>
@@ -299,7 +299,7 @@ function GatewaysSection() {
 
   return (
     <section className="bg-white section-pad">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <Reveal>
           <div className="max-w-2xl mb-12">
             <Eyebrow className="mb-4">Coverage</Eyebrow>
@@ -332,7 +332,7 @@ function GatewaysSection() {
 function CTASection() {
   return (
     <section className="bg-[#EEF3F6] section-pad">
-      <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <div className="relative z-10 max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <Reveal>
           <Eyebrow className="mb-4">Get Started</Eyebrow>
           <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl font-700 text-[#071A2E] tracking-[-0.03em] mb-4">
@@ -400,16 +400,12 @@ export default function Home() {
       <Navigation />
       <ScrollPlane />
       <HeroSection />
-      {/* Content sits above the scroll-plane (z-10 > z-5) so the plane
-          never covers text — it flies behind these sections. */}
-      <div className="relative" style={{ zIndex: 10 }}>
-        <StatsSection />
-        <ServicesSection />
-        <WhySection />
-        <GatewaysSection />
-        <CTASection />
-        <Footer />
-      </div>
+      <StatsSection />
+      <ServicesSection />
+      <WhySection />
+      <GatewaysSection />
+      <CTASection />
+      <Footer />
       <FloatingCTA />
     </main>
   );

@@ -30,7 +30,7 @@ function HeroSection() {
       {/* Grid motif */}
       <div className="absolute inset-0 opacity-[0.04] bg-grid pointer-events-none" />
 
-      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-32 lg:py-40 w-full">
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-32 lg:py-40 w-full">
         <div className="max-w-3xl">
           <div
             className={`transition-all duration-[800ms] ease-out ${

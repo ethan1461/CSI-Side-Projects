@@ -1,0 +1,20 @@
+{
+  "script": "scripts/rep_accounts.py",
+  "version": "1.0.0",
+  "generated_at": "2026-12-02T19:37:56",
+  "data_cut": "2026-12-02",
+  "rows_out": 1076,
+  "selection": "territory: stacy",
+  "sources": [
+    "at-risk",
+    "dormant",
+    "hubspot-company-import",
+    "one-and-done",
+    "seg1",
+    "seg2",
+    "seg4",
+    "stacy-call-sheet"
+  ],
+  "contains_person_level_data": false,
+  "note": "Business names only. No decedent, family or individual contact data."
+}

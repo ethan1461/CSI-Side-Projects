@@ -85,19 +85,36 @@ customer. The Task Force is looking for exactly that, and the rejection is silen
 
 # Proposal 1 — recommended, submit to Convention and Leadership
 
-### Session title
+### Session title — recommended
 
-**The Case You'll Handle Once in Your Career: A Working Framework for International
-Repatriation**
+**The Rare Case That Isn't Rare Anymore: International Repatriation When the Rules Keep
+Moving**
+
+*Alternates, in order of preference:*
+
+1. *Once a Career, Now Routine: A Working Framework for International Repatriation*
+2. *When Home Is Another Country: International Repatriation for the Director Who Does
+   Not Do It Often*
+3. *One Family, Two Governments, and a Flight That Has to Go: International Repatriation
+   in Practice*
 
 ### Topic area
 Compliance and Legal *(secondary fit: Consumer Care)*
 
 ### Session description — long version
 
-Most funeral directors will handle only a handful of international shipments in an entire
-career. Each one arrives the same way: a grieving family, a deadline nobody chose, and a
-set of requirements that no one in the building has seen before. The documents differ by
+International repatriation used to be the case a funeral director handled once or twice in
+a career. That is changing, and for two reasons at once. More of the families walking into
+American funeral homes have a home country somewhere else — so the case arrives more
+often, in more places, at homes that have never handled one. And at the same time the
+rules on the other end have become less stable, not more: consular requirements change
+without notice, carriers revise what they will accept and where they will fly, and routes
+that worked last year close.
+
+So the case is getting more common and less predictable at the same time.
+
+Each one still arrives the same way: a grieving family, a deadline nobody chose, and a set
+of requirements no one in the building has seen before. The documents differ by
 destination. The consulate's answer differs by which consulate you reach. And the
 information available online is frequently out of date in ways that are invisible until a
 case stalls.
@@ -118,9 +135,10 @@ wants a repeatable method rather than a phone number.
 
 ### Session description — short version
 
-Most directors handle only a few international cases in a career, and each one arrives
-with a grieving family, a hard deadline, and requirements nobody in the building has seen
-before. This session is a working framework: the documents that appear in nearly every
+International repatriation used to be a once-in-a-career case. It is arriving more often,
+at homes that have never handled one — and the rules on the receiving end are less stable
+than they were. Each case still comes with a grieving family, a hard deadline, and
+requirements nobody in the building has seen before. This session is a working framework: the documents that appear in nearly every
 case and the ones that change by country, who is responsible for producing each, the four
 failure points behind most delays, and a method for building a reliable checklist for a
 destination you have never shipped to. Built from documented requirements across 120
@@ -147,7 +165,27 @@ countries. No prior international experience assumed.
 | *New ideas, tools or strategies to enhance service and growth* | A repeatable method and a build-your-own checklist technique, not a reference list that dates |
 | *Specific business benefits and learning objectives clearly stated* | Four objectives, each an observable action |
 | *Credentials, depth of knowledge, professional experience* | 23 years, ~11,000 cases a year, 142 destinations since 2022, consular work in house |
-| *Contribution to overall program balance* | International compliance is underserved relative to how badly a single case can go wrong |
+| *Contribution to overall program balance* | International compliance is underserved relative to how badly a single case can go wrong, and the frequency is rising |
+
+### Backing the "why now" — do this before you submit
+
+The title and the opening both rest on two claims. Neither is invented, but **both should
+carry a source before this goes in front of the Task Force**, because a reviewer who
+doubts the premise stops reading:
+
+1. **The case is arriving more often.** The foreign-born share of the US population is at
+   or near its highest recorded level, which means more deaths in American funeral homes
+   where the family's home country is elsewhere. Census Bureau data supports this —
+   **pull the current figure and cite it** rather than asserting the trend.
+2. **The rules are less stable.** This one you can tell from experience rather than cite.
+   CSI held contracted rates with a major Gulf carrier in 2025 and lost them when regional
+   conflict changed the carrier's terms. That is a concrete, non-commercial illustration
+   of exactly the instability the session is about, and it is the kind of detail that
+   makes a Task Force believe the speaker has actually done the work.
+
+**Keep the framing demographic and operational, never political.** The session is about
+routes, documents and consulates. A reviewer should finish the description without being
+able to guess your politics.
 
 ---
 

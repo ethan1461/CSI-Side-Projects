@@ -156,11 +156,11 @@ the stem included. Paste the clause alone if the field wants only the completion
 > **1.** Identify the documents required in nearly every international case, the
 > categories that vary by destination, and the party responsible for producing each.
 >
-> **2.** Apply a pre-submission review that catches the four most common causes of
+> **2.** Conduct a pre-submission review that catches the four most common causes of
 > consular and carrier delay before a case stalls.
 >
 > **3.** Build a documentation checklist for an unfamiliar destination using official
-> sources, and determine whether a published requirement is current.
+> sources, and evaluate whether a published requirement is current.
 
 *22, 20 and 19 words respectively — 28, 26 and 25 with the stem.*
 
@@ -168,6 +168,11 @@ the stem included. Paste the clause alone if the field wants only the completion
 it is the least measurable of the four — a reviewer scoring "clear, measurable, achievable"
 would mark it lowest. That content stays in the session (section 5 of the outline) and in
 the description; it just is not one of the three things you promise to make measurable.
+
+**Every verb is on NFDA's own approved list** (the portal's "Action Verbs for Learning
+Objectives" page): *identify*, *conduct*, *build* and *evaluate*. An earlier draft used
+*apply* and *determine* — **neither appears on that list**, and *conduct* is one of the
+four verbs the form itself gives as an example. Free points; no reason not to take them.
 
 **Each objective maps to a section of the outline**, which is deliberate: 1 to section 2,
 2 to section 3, 3 to section 4. If a reviewer checks whether the hour delivers what the

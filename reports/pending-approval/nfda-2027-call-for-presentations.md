@@ -488,3 +488,86 @@ Business Operations is the weakest of the three for this content.
   on a public stage is their decision, not ours. If you want them in it, the clean route is
   a **Bergen co-presenter**: NFDA allows two, and a receiving-end partner presenting the
   destination half of the documentation chain is more credible than either firm alone.
+
+---
+
+# Brochure fields — short description, take-aways, 100-word bios
+
+Added 2026-12-03. These are the **brochure** versions, distinct from the long session
+description and the 250-word sketches above. If accepted, this is the copy a funeral
+director reads when deciding which concurrent session to sit in — so it is written to
+be chosen from a list, not to survive a review panel.
+
+## Short description — 5 sentences, 126 words
+
+> International repatriation is no longer the once-in-a-career case. It is arriving at
+> firms that have never handled one, at a time when consular requirements, carrier
+> acceptance rules and routes have grown less predictable rather than more. This session
+> gives funeral directors a repeatable method: the documents present in nearly every case
+> and who is responsible for each, the four failure points behind most delays and the
+> check that catches each one early, and language for the arrangement conference when a
+> destination's requirements are not yet confirmed. The closing section looks honestly at
+> what a firm can lean on, from handling the case in house to a shipping specialist, a
+> receiving partner at destination, and the systems between them. No prior international
+> experience is assumed.
+
+## Three take-aways
+
+NFDA's own criterion is *"tangible takeaways."* Each of these is a thing a director
+leaves the room holding, not a thing they learned — which is the distinction the word
+"tangible" is doing.
+
+> **1. A document map for international cases.** The documents present in nearly every
+> case, the categories that vary by destination, and the party responsible for producing
+> each — on one page, in the order they are needed.
+>
+> **2. A four-point pre-flight check.** The four failure points behind most delays, each
+> paired with its early warning signal and the check that prevents it. Run it on any case
+> before it leaves your firm.
+>
+> **3. The evaluation checklist the room builds together.** The questions worth asking
+> before you hand a family's case to anyone — what the fees actually cover, who answers
+> at two in the morning, how a document failure gets caught, what you are told and when.
+
+**The third one must be unbranded.** No logo, no URL, no company name. A takeaway with a
+vendor's mark on it converts an educational session into a leave-behind, which is the
+exact thing NFDA's non-commercial rule exists to stop.
+
+## Biography — Ethan Silvey (99 words)
+
+> Ethan Silvey is Chief Strategy Officer at Cargo Sales International, a Miami-based
+> specialist in human remains transportation. CSI moves approximately 11,000 loved ones a
+> year through eight U.S. gateways, handling consular documentation, apostilles and
+> customs in house with round-the-clock named-agent coverage. Since 2022 the company has
+> completed more than 26,000 international cases across 142 countries. Ethan leads its
+> go-to-market strategy and spends most of his working time with funeral directors,
+> making an unfamiliar logistics problem make sense to the person carrying a family
+> through it. He has presented to thousands of funeral directors across industry forums.
+
+## Biography — Cheryl Silvey (99 words)
+
+> Cheryl Silvey is Chief Executive Officer of Cargo Sales International, a Miami-based
+> specialist in human remains transportation serving funeral professionals for more than
+> two decades. She came to funeral service from the airline side: as general sales agent
+> for JetBlue Airways she built the carrier's cargo division from the ground up, the
+> commercial operation, the network and the procedures. Few people in funeral service
+> understand how air cargo is priced, routed and accepted, and almost nobody does
+> alongside two decades of handling human remains. Cheryl sets CSI's pricing and service
+> standards and stays directly involved in the hardest cases.
+
+### What 100 words forced out, and whether you want it back
+
+Both brochure bios are at 99 of 100, so anything added has to displace something.
+
+- **Ethan's named forums.** The 250-word version has a bracket for naming two or three
+  stages. There is no room for them here. The named stages matter more in the *reviewer's*
+  copy than the brochure, so leave this version as is.
+- **Cheryl's gateway and volume numbers.** Cut, because her JetBlue background is the
+  scarcer credential and the company facts already appear in Ethan's bio on the same page.
+  If only one biography runs, put the volume numbers back in hers.
+- **"More than two decades"** stays the formulation in both, per open question C10 — the
+  brain records 23, 24 and 26 as competing figures and the website says "+24 years."
+  **Settle this before submission.** It is the one number in these fields a reviewer can
+  check in thirty seconds.
+- **No group names** in either, per `CLAUDE.md §7.1`. Naming SCI, Dignity, Everstory or
+  Carriage in an NFDA submission is your approval to give, not mine to assume.

@@ -392,3 +392,97 @@ inside the biography. Both drafts are under 250 words **before** the bracketed a
 - **Woman-owned.** You removed "100% female owned" from the website, so I have not
   reintroduced it. For the **Professional Women's Conference** specifically it would be
   materially relevant to Cheryl's biography, and worth reconsidering for that event only.
+
+---
+
+# Form fields — paste-ready copy
+
+From the live submission form, 2026-12-03. The form confirms an **8-word title cap** and
+adds a **Program Outline** field that NFDA's public page never mentions. Both the
+description and the outline show live character and word counters with no stated maximum,
+so these are written to a sensible length rather than to a cap.
+
+## Topic
+
+**Compliance and Legal.**
+
+The form defaulted to Business Operations, which is almost certainly just the first item
+in the list. Compliance and Legal is the honest fit — the session is about consular
+requirements, customs acceptance and documentation, and a reviewer who opens it expecting
+operations content will mark it down for not delivering what the topic promised.
+
+If you would rather compete in a different pool, **Consumer Care** is the defensible
+second choice, because the through-line is what the family experiences when a case stalls.
+Business Operations is the weakest of the three for this content.
+
+## Session Description
+
+> International repatriation used to be the case a funeral director handled once or twice
+> in a career. It is arriving more often now, at firms that have never handled one — and
+> the requirements on the receiving end have grown less predictable, not more. Consular
+> rules change without notice, carriers revise what they will accept, and routes that
+> worked last year close.
+>
+> This session is a working method for those cases, built for the director who wants a
+> repeatable process rather than a phone number.
+>
+> You will learn which documents appear in nearly every international case and which ones
+> change by destination, and who is responsible for producing each. We will work through
+> the four failure points behind most delays — consular rejection, translation and
+> legalization gaps, carrier acceptance, and the hand-offs that quietly add days — and the
+> check that catches each one before a family has to be told something has gone wrong.
+>
+> You will then build a documentation checklist for a destination chosen by the room,
+> using the same sources and the same order of operations you would use back at the firm,
+> and learn how to recognize when a published requirement has gone stale.
+>
+> You will leave with an unbranded worksheet you can use on your next case, and a method
+> that does not expire when a country changes its rules.
+>
+> No prior international experience is assumed.
+
+*231 words.*
+
+## Program Outline
+
+> **Sixty minutes.**
+>
+> **1. Why this case is reaching your firm (5 minutes)**
+> The demographic shift in plain terms, and why consular requirements and carrier routes
+> have become less stable. What a firm's realistic exposure looks like now.
+>
+> **2. Anatomy of an international case (12 minutes)**
+> The documents present in nearly every case and the party responsible for each. The
+> categories that vary by destination. Where the United States side ends and the
+> destination country's requirements begin. A walk-through of one straightforward case
+> from first call to confirmed delivery.
+>
+> **3. The four failure points (15 minutes)**
+> Consular rejection and its three usual causes. Translation and legalization gaps.
+> Carrier acceptance — embalming, sealing and container requirements. Timing, and the
+> hand-offs that quietly add days. For each: the early signal, and the check that prevents
+> it.
+>
+> **4. Building a checklist for a country you have never shipped to (15 minutes)**
+> Which sources are authoritative and in what order. How to tell a current requirement
+> from a stale one. When to stop researching and call the consulate. **Group exercise:**
+> the room picks a destination and we build the list together.
+>
+> **5. Talking to the family before you have all the answers (8 minutes)**
+> What to commit to at the arrangement conference when requirements are unconfirmed.
+> Language for the delay conversation. What never to promise.
+>
+> **6. Questions (5 minutes)**
+
+*227 words.*
+
+### Notes on these three
+
+- **The group exercise is deliberate.** NFDA says it looks for *"engaging and interactive
+  presentations"* and *"tangible takeaways."* An hour of slides scores worse than an hour
+  with fifteen minutes of the room doing the work.
+- **The worksheet must be unbranded.** A takeaway with a CSI logo on it converts an
+  educational session into a leave-behind, which is the exact thing the non-commercial
+  rule exists to stop. Plain paper, no logo, no URL.
+- **Nothing in either field names a product, a service or the company.** CSI appears only
+  in the biography, which is where it belongs.

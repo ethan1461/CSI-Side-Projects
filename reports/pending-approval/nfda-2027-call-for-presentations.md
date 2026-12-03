@@ -87,16 +87,17 @@ customer. The Task Force is looking for exactly that, and the rejection is silen
 
 ### Session title — recommended
 
-**The Rare Case That Isn't Rare Anymore: International Repatriation When the Rules Keep
-Moving**
+**Repatriation: The Rare Case That Isn't Rare Anymore**
 
-*Alternates, in order of preference:*
+Eight words, which is the form's limit. "Repatriation" leads so the session is findable
+by a director scanning a program grid; the rest is the hook.
 
-1. *Once a Career, Now Routine: A Working Framework for International Repatriation*
-2. *When Home Is Another Country: International Repatriation for the Director Who Does
-   Not Do It Often*
-3. *One Family, Two Governments, and a Flight That Has to Go: International Repatriation
-   in Practice*
+*Alternates, both within eight words:*
+
+1. *The International Case You Can No Longer Improvise* — sharper on stakes, subject one
+   position later
+2. *Once a Career, Now Routine: International Repatriation* — clearest why-now, least
+   memorable
 
 ### Topic area
 Compliance and Legal *(secondary fit: Consumer Care)*

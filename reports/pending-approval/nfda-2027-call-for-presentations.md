@@ -341,19 +341,19 @@ inside the biography. Both drafts are under 250 words **before** the bracketed a
 > completed more than 26,000 international cases across 142 destination countries and
 > territories.
 >
-> Ethan leads CSI's international corridor strategy and its carrier relationships, and
-> directs the company's destination documentation research program, which now holds
-> verified requirements for 120 countries drawn from official consular and government
-> sources. He works directly with funeral directors and with the corporate groups that
-> serve them, and spends much of his time on the cases that do not follow the pattern —
-> conflict-affected routes, unfamiliar consulates, and destinations a funeral home may
-> encounter once in a decade.
+> Ethan leads the company's go-to-market strategy and spends most of his working time with
+> funeral directors — learning how their businesses actually run, and telling the stories
+> that make an unfamiliar logistics problem make sense to the person carrying a family
+> through it. He looks constantly for places where this profession can be served better,
+> whether that is a process, a route or a tool, and he has presented to thousands of
+> funeral directors across industry forums.
 >
-> **[Prior background: education, earlier career, and the year he joined CSI]**
+> **[Optional, and worth adding: two or three forums by name — a reviewer weighs a named
+> stage more heavily than "industry forums"]**
 >
-> **[Speaking experience: prior presentations, panels, webinars or association talks]**
+> **[Optional: education and earlier career, if you want them in]**
 
-*207 words before the brackets.*
+*167 words before the brackets. NFDA's limit is 250.*
 
 ## Cheryl Silvey — Chief Executive Officer
 
@@ -367,18 +367,21 @@ inside the biography. Both drafts are under 250 words **before** the bracketed a
 > year. Since 2022 CSI has completed more than 26,000 international cases across 142
 > destination countries and territories.
 >
-> Cheryl holds the enterprise relationships with several of the largest funeral home
-> groups in North America and sets the company's pricing and service standards. She
-> remains directly involved in the operational decisions that determine how a difficult
-> case is handled — an unusual thing for a chief executive, and one reason the company's
-> longest customer relationships have lasted as long as they have.
+> Cheryl came to funeral service from the airline side of the business. As general sales
+> agent for JetBlue Airways she built the carrier's cargo division from the ground up —
+> the commercial operation, the network and the procedures behind it. She brought that
+> knowledge with her: an understanding of how air cargo is priced, routed and accepted
+> that very few people in funeral service have, and almost nobody has alongside two
+> decades of handling human remains specifically.
 >
-> **[Years leading CSI, and whether she founded the company or joined it — plus what she
-> did before]**
+> She has spent the years since applying it to a commodity that allows no margin for
+> error. She sets the company's pricing and service standards and remains directly
+> involved in the operational decisions on the hardest cases — unusual for a chief
+> executive, and a large part of why the company's longest relationships have lasted.
 >
-> **[Speaking experience: prior presentations, panels, webinars or association talks]**
+> **[Optional: speaking experience, and the year she joined or founded CSI]**
 
-*179 words before the brackets.*
+*212 words before the brackets. NFDA's limit is 250.*
 
 ### Two optional additions, both your call
 

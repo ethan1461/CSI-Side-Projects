@@ -145,19 +145,33 @@ failure points behind most delays, and a method for building a reliable checklis
 destination you have never shipped to. Built from documented requirements across 120
 countries. No prior international experience assumed.
 
-### Learning objectives
+### Learning objectives — final, as the form takes them
 
-1. **Identify** the core documents required in nearly every international case and the
-   categories that vary by destination country, and **name the party responsible** for
-   producing each one.
-2. **Apply** a pre-submission review that catches the four most common causes of consular
-   and customs delay before a case is filed, rather than after a family has been told of a
-   problem.
-3. **Build** a destination-specific documentation checklist for an unfamiliar country
-   using official consular and government sources, and **evaluate** whether a published
-   requirement is current.
-4. **Set** accurate expectations with a family at the arrangement conference when the
-   destination's requirements are not yet confirmed, without over-promising a timeline.
+The form requires exactly three, caps each at **30 words**, and asks you to complete
+*"Upon completion, participants will be able to…"* with an action verb.
+
+Each is written to fit **whether or not the stem counts** — the longest is 28 words with
+the stem included. Paste the clause alone if the field wants only the completion.
+
+> **1.** Identify the documents required in nearly every international case, the
+> categories that vary by destination, and the party responsible for producing each.
+>
+> **2.** Apply a pre-submission review that catches the four most common causes of
+> consular and carrier delay before a case stalls.
+>
+> **3.** Build a documentation checklist for an unfamiliar destination using official
+> sources, and determine whether a published requirement is current.
+
+*22, 20 and 19 words respectively — 28, 26 and 25 with the stem.*
+
+**The fourth objective is cut.** An earlier draft had a family-expectations objective, and
+it is the least measurable of the four — a reviewer scoring "clear, measurable, achievable"
+would mark it lowest. That content stays in the session (section 5 of the outline) and in
+the description; it just is not one of the three things you promise to make measurable.
+
+**Each objective maps to a section of the outline**, which is deliberate: 1 to section 2,
+2 to section 3, 3 to section 4. If a reviewer checks whether the hour delivers what the
+objectives promise, the mapping is visible.
 
 ### Why this fits NFDA's stated criteria
 

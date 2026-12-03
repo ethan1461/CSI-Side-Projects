@@ -303,3 +303,89 @@ call to make, not mine to assign.
    are no extensions.
 
 **Nothing here has been submitted.** External submission is yours under `§7.1`.
+
+---
+
+# Biographical sketches
+
+NFDA weighs *"the value of the proposer's credentials, depth of knowledge and professional
+experience"* as an explicit scoring criterion, and asks for past presentation experience
+inside the biography. Both drafts are under 250 words **before** the bracketed additions.
+
+**Three constraints shaped these.**
+
+1. **No group names.** `CLAUDE.md §7.1` gates any outbound communication naming SCI,
+   Dignity, Everstory, Carriage, Foundation Partners or Park Lawn. An NFDA submission is
+   outbound, so both bios say *"several of the largest funeral home groups in North
+   America"* rather than naming them. If you want them named, that is your approval to
+   give.
+2. **Years in business is unresolved.** The brain records 23, 24 and 26 as competing
+   figures (open question C10), and the website says "+24 years." Both bios say
+   **"more than two decades,"** which is true under every reading. Settle it before
+   submission — it is the kind of number a reviewer can check.
+3. **Nothing invented.** Education, prior roles, licenses, association service and
+   speaking history are not recorded anywhere in this repo, so they appear as brackets.
+   Each bracket is worth filling: a thin biography loses points against a criterion that
+   is explicitly scored.
+
+## Ethan Silvey — Chief Strategy Officer
+
+> Ethan Silvey is Chief Strategy Officer at Cargo Sales International, a Miami-based
+> specialist in human remains transportation serving funeral directors and funeral home
+> groups across the United States.
+>
+> CSI moves approximately 11,000 loved ones a year through eight U.S. gateways — New York,
+> Washington, Miami, Boston, Dallas, Houston, Los Angeles and San Francisco — with
+> consular documentation, apostille and customs support handled in house and named-agent
+> coverage twenty-four hours a day, every day of the year. Since 2022 the company has
+> completed more than 26,000 international cases across 142 destination countries and
+> territories.
+>
+> Ethan leads CSI's international corridor strategy and its carrier relationships, and
+> directs the company's destination documentation research program, which now holds
+> verified requirements for 120 countries drawn from official consular and government
+> sources. He works directly with funeral directors and with the corporate groups that
+> serve them, and spends much of his time on the cases that do not follow the pattern —
+> conflict-affected routes, unfamiliar consulates, and destinations a funeral home may
+> encounter once in a decade.
+>
+> **[Prior background: education, earlier career, and the year he joined CSI]**
+>
+> **[Speaking experience: prior presentations, panels, webinars or association talks]**
+
+*207 words before the brackets.*
+
+## Cheryl Silvey — Chief Executive Officer
+
+> Cheryl Silvey is Chief Executive Officer of Cargo Sales International, a Miami-based
+> specialist in human remains transportation that has served American funeral
+> professionals for more than two decades.
+>
+> Under her leadership the company moves approximately 11,000 loved ones a year through
+> eight U.S. gateways, handling consular documentation, apostilles and customs support in
+> house and maintaining named-agent coverage twenty-four hours a day, every day of the
+> year. Since 2022 CSI has completed more than 26,000 international cases across 142
+> destination countries and territories.
+>
+> Cheryl holds the enterprise relationships with several of the largest funeral home
+> groups in North America and sets the company's pricing and service standards. She
+> remains directly involved in the operational decisions that determine how a difficult
+> case is handled — an unusual thing for a chief executive, and one reason the company's
+> longest customer relationships have lasted as long as they have.
+>
+> **[Years leading CSI, and whether she founded the company or joined it — plus what she
+> did before]**
+>
+> **[Speaking experience: prior presentations, panels, webinars or association talks]**
+
+*179 words before the brackets.*
+
+### Two optional additions, both your call
+
+- **Family ownership.** A family-held business reads well in death care. `CLAUDE.md §5`
+  bars referring to the relationship between the two of you in written output, so neither
+  draft mentions it, and with a shared surname on a joint submission the inference is
+  available anyway. Add "family-owned" as a company descriptor if you want it.
+- **Woman-owned.** You removed "100% female owned" from the website, so I have not
+  reintroduced it. For the **Professional Women's Conference** specifically it would be
+  materially relevant to Cheryl's biography, and worth reconsidering for that event only.

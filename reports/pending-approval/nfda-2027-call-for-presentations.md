@@ -150,62 +150,31 @@ countries. No prior international experience assumed.
 The form requires exactly three, caps each at **30 words**, and asks you to complete
 *"Upon completion, participants will be able to…"* with an action verb.
 
-Each is written to fit **whether or not the stem counts** — the longest is 28 words with
-the stem included. Paste the clause alone if the field wants only the completion.
-
 > **1.** Identify the documents required in nearly every international case, the
 > categories that vary by destination, and the party responsible for producing each.
 >
-> **2.** Conduct a pre-submission review that catches the four most common causes of
-> consular and carrier delay before a case stalls.
+> **2.** Describe to a family what is known, what is not, and what you can commit to when
+> a destination's requirements are unconfirmed.
 >
-> **3.** Build a documentation checklist for an unfamiliar destination using official
-> sources, and evaluate whether a published requirement is current.
+> **3.** Evaluate the partners and systems available for international casework against
+> the capabilities that most determine whether a case runs smoothly.
 
-*22, 20 and 19 words respectively — 28, 26 and 25 with the stem.*
+*22, 22 and 20 words — 29, 29 and 27 with the stem, so each fits whether or not the stem
+counts against the limit.*
 
-**The fourth objective is cut.** An earlier draft had a family-expectations objective, and
-it is the least measurable of the four — a reviewer scoring "clear, measurable, achievable"
-would mark it lowest. That content stays in the session (section 5 of the outline) and in
-the description; it just is not one of the three things you promise to make measurable.
+**All three verbs are on NFDA's approved list:** *identify*, *describe*, *evaluate*. An
+earlier draft used *apply* and *determine*, neither of which appears on it.
 
-**Every verb is on NFDA's own approved list** (the portal's "Action Verbs for Learning
-Objectives" page): *identify*, *conduct*, *build* and *evaluate*. An earlier draft used
-*apply* and *determine* — **neither appears on that list**, and *conduct* is one of the
-four verbs the form itself gives as an example. Free points; no reason not to take them.
+**What changed.** The three now cover the three threads you asked for: working the case,
+carrying the family through it, and judging the tools. The pre-submission review and the
+build-your-own-checklist content did not disappear — they are sections 3 and 5 of the
+outline. They are simply no longer two of the three things you promise to make measurable.
 
-**Each objective maps to a section of the outline**, which is deliberate: 1 to section 2,
-2 to section 3, 3 to section 4. If a reviewer checks whether the hour delivers what the
-objectives promise, the mapping is visible.
-
-### Why this fits NFDA's stated criteria
-
-| Their criterion | How this meets it |
-|---|---|
-| *New ideas, tools or strategies to enhance service and growth* | A repeatable method and a build-your-own checklist technique, not a reference list that dates |
-| *Specific business benefits and learning objectives clearly stated* | Four objectives, each an observable action |
-| *Credentials, depth of knowledge, professional experience* | 23 years, ~11,000 cases a year, 142 destinations since 2022, consular work in house |
-| *Contribution to overall program balance* | International compliance is underserved relative to how badly a single case can go wrong, and the frequency is rising |
-
-### Backing the "why now" — do this before you submit
-
-The title and the opening both rest on two claims. Neither is invented, but **both should
-carry a source before this goes in front of the Task Force**, because a reviewer who
-doubts the premise stops reading:
-
-1. **The case is arriving more often.** The foreign-born share of the US population is at
-   or near its highest recorded level, which means more deaths in American funeral homes
-   where the family's home country is elsewhere. Census Bureau data supports this —
-   **pull the current figure and cite it** rather than asserting the trend.
-2. **The rules are less stable.** This one you can tell from experience rather than cite.
-   CSI held contracted rates with a major Gulf carrier in 2025 and lost them when regional
-   conflict changed the carrier's terms. That is a concrete, non-commercial illustration
-   of exactly the instability the session is about, and it is the kind of detail that
-   makes a Task Force believe the speaker has actually done the work.
-
-**Keep the framing demographic and operational, never political.** The session is about
-routes, documents and consulates. A reviewer should finish the description without being
-able to guess your politics.
+**Objective 3 is the one doing the commercial work, and it does it within the rules.** A
+room that leaves able to evaluate a shipping partner against real criteria has been taught
+something. It is also a room holding a checklist CSI scores well against. That is the
+permitted version of the ask, and it lands harder than a mention would — a speaker who did
+not sell gets believed, and the hallway afterward is where the business is.
 
 ---
 
@@ -445,22 +414,25 @@ Business Operations is the weakest of the three for this content.
 > This session is a working method for those cases, built for the director who wants a
 > repeatable process rather than a phone number.
 >
-> You will learn which documents appear in nearly every international case and which ones
-> change by destination, and who is responsible for producing each. We will work through
-> the four failure points behind most delays — consular rejection, translation and
-> legalization gaps, carrier acceptance, and the hand-offs that quietly add days — and the
-> check that catches each one before a family has to be told something has gone wrong.
+> You will learn which documents appear in nearly every international case, which ones
+> change by destination, and who is responsible for producing each — then work through the
+> four failure points behind most delays, and the check that catches each one before
+> anyone has to deliver bad news.
 >
-> You will then build a documentation checklist for a destination chosen by the room,
-> using the same sources and the same order of operations you would use back at the firm,
-> and learn how to recognize when a published requirement has gone stale.
+> We will spend real time on the conversation itself: what to tell a family at the
+> arrangement conference when the destination's requirements are not yet confirmed, how to
+> commit to a next contact rather than an outcome, and how to deliver a change of plan in
+> a way that keeps their trust rather than spending it.
 >
-> You will leave with an unbranded worksheet you can use on your next case, and a method
-> that does not expire when a country changes its rules.
+> Finally, we will look honestly at what a firm can lean on. Handling the case in house, a
+> shipping specialist, a receiving partner at destination, and the systems that now sit
+> between them — what each actually does, where each breaks down, and the questions worth
+> asking before you hand a family's case to anyone. The room will build that evaluation
+> checklist together and take it home.
 >
 > No prior international experience is assumed.
 
-*231 words.*
+*259 words.*
 
 ## Program Outline
 
@@ -470,30 +442,33 @@ Business Operations is the weakest of the three for this content.
 > The demographic shift in plain terms, and why consular requirements and carrier routes
 > have become less stable. What a firm's realistic exposure looks like now.
 >
-> **2. Anatomy of an international case (12 minutes)**
+> **2. Anatomy of an international case (10 minutes)**
 > The documents present in nearly every case and the party responsible for each. The
 > categories that vary by destination. Where the United States side ends and the
-> destination country's requirements begin. A walk-through of one straightforward case
-> from first call to confirmed delivery.
+> destination country's requirements begin.
 >
-> **3. The four failure points (15 minutes)**
+> **3. The four failure points (12 minutes)**
 > Consular rejection and its three usual causes. Translation and legalization gaps.
 > Carrier acceptance — embalming, sealing and container requirements. Timing, and the
 > hand-offs that quietly add days. For each: the early signal, and the check that prevents
 > it.
 >
-> **4. Building a checklist for a country you have never shipped to (15 minutes)**
-> Which sources are authoritative and in what order. How to tell a current requirement
-> from a stale one. When to stop researching and call the consulate. **Group exercise:**
-> the room picks a destination and we build the list together.
+> **4. Carrying the family through it (12 minutes)**
+> What to say at the arrangement conference when requirements are not yet confirmed. Why
+> waiting until you have a solution usually costs more trust than the delay itself.
+> Committing to a next contact rather than an outcome. What never to promise. Language for
+> the call nobody wants to make.
 >
-> **5. Talking to the family before you have all the answers (8 minutes)**
-> What to commit to at the arrangement conference when requirements are unconfirmed.
-> Language for the delay conversation. What never to promise.
+> **5. What you can lean on, and how to judge it (13 minutes)**
+> The realistic options: in house, a shipping specialist, a receiving partner at
+> destination, and the systems between them. What each does well and where each breaks
+> down. The questions worth asking before handing over a case — what the fees actually
+> cover, who answers at two in the morning, how a document failure gets caught, what you
+> are told and when. **Group exercise:** the room builds the evaluation checklist together.
 >
-> **6. Questions (5 minutes)**
+> **6. Questions (8 minutes)**
 
-*227 words.*
+*263 words.*
 
 ### Notes on these three
 
@@ -503,5 +478,13 @@ Business Operations is the weakest of the three for this content.
 - **The worksheet must be unbranded.** A takeaway with a CSI logo on it converts an
   educational session into a leave-behind, which is the exact thing the non-commercial
   rule exists to stop. Plain paper, no logo, no URL.
-- **Nothing in either field names a product, a service or the company.** CSI appears only
-  in the biography, which is where it belongs.
+- **Nothing in any field names a product, a service or the company.** CSI appears only in
+  the biography — the one channel NFDA permits.
+- **Section 5 is vendor-neutral on purpose.** It names categories of option, never a
+  company, and it includes handling the case in house as a legitimate choice. A reviewer
+  should not be able to tell from it which option the speaker sells. That is both the rule
+  and the reason it works.
+- **Bergen is not named**, and should not be without their agreement — putting a partner
+  on a public stage is their decision, not ours. If you want them in it, the clean route is
+  a **Bergen co-presenter**: NFDA allows two, and a receiving-end partner presenting the
+  destination half of the documentation chain is more credible than either firm alone.

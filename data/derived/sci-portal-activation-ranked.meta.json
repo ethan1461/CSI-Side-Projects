@@ -1,0 +1,11 @@
+{
+  "script": "scripts/sci_portal_activation.py",
+  "script_version": "1.0.0",
+  "source_file": "data/derived/sci-location-trajectory.csv",
+  "source_rows": 248,
+  "output_rows": 138,
+  "total_2026_bookings": 1053,
+  "run_timestamp": "2026-12-04T15:58:29.595342+00:00",
+  "contains_pii": false,
+  "notes": "Locations with zero 2026 bookings excluded. cumulative_share_2026 is the running share of 2026-to-cut SCI bookings covered by ranks 1..n. in_portal_pilot from reports/sci-portal-pilot-evidence.md."
+}

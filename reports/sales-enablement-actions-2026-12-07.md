@@ -150,13 +150,16 @@ at five a week. Every one onboarded before mobile exists is a location whose dir
 once from a phone and go back to calling. The API has no deadline attached to it; mobile now has
 one, set by SCI's rollout.
 
-**A fourth candidate not on Ethan's list, and it belongs there.** The published rate book cannot
-distinguish cremated remains from caskets, so **the portal cannot quote a cremated-remains
-shipment** — the exact capability SCI wants on their homepage. Counting is now solved; quoting is
-not. This may be smaller than a Change Order, since the booking flow already captures shipment
-type as a required field and the gap is mapping. **Put it in front of Kyri and Alex before
-ranking the three above**, because if it is a mapping fix inside support hours it should not be
-competing with them at all.
+**A fourth item, and it is now an action on Kyri and Alex rather than a question Ethan asks
+first.** The published rate book cannot distinguish cremated remains from caskets, so **the
+portal cannot quote a cremated-remains shipment** — the exact capability SCI wants on their
+homepage. Counting is solved; quoting is not.
+
+**The ask to them:** make the portal able to quote cremated remains, and tell CSI whether that is
+a support fix or a Change Order. CSI's read is that it may well be the former — the booking flow
+already captures shipment type as a required field, so the gap looks like mapping rather than
+missing capability. They classify; CSI states its read. If it lands inside support hours it
+should not be ranked against the three above at all.
 
 **On stating CSI's read (`§9.6`).** Say which CSI believes is a defect versus new work, and let
 them classify. Do not drop an item for being probably chargeable. Rank it low and send it.
@@ -212,7 +215,7 @@ Ethan+Donald: change-order ranking ──► mobile ──► SCI 5-a-week rollo
 
 1. **Donald: cards.** Everything in items 1, 3 and 5 waits on this.
 2. **Kyri and Alex: the confirmation-email line.** One sentence, one link, partners excluded.
-3. **Ethan: ask Kyri and Alex whether the cremate rate-type mapping is a support fix.** One
-   email. It may remove an item from the Change Order list entirely.
+3. **Kyri and Alex: cremate quoting.** Assigned to them as an action, with CSI's read that it
+   is probably a mapping fix. It may remove an item from the Change Order list entirely.
 4. **Ethan: book the Otto/Stacy/Susej call** — before Otto travels to Lafayette.
 5. **Ethan: print-ready brochure file to Stacy.** Today task, not February.

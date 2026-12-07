@@ -25,9 +25,12 @@ and CSI does not control the final wording. A claim CSI cannot keep does not pro
 — it produces a family in Phoenix waiting at home for a delivery that is sitting at an airport.
 Three guards are built into the draft for that reason:
 
-1. **No volume figure.** SCI asked how many cremated remains CSI moves a year. CSI cannot count
-   them (`§2` of the call record). The draft has a bracket, not a number. **Do not let anyone
-   fill that bracket with an estimate** — it would go on a public page.
+1. **The volume figure is now real, and it is the ERP count.** 198 shipments, 1 Dec 2025 to 30
+   Nov 2026, from `Cremate Shipments – Dec 2025 to Nov 2026.xlsx` (Kyri, 4 Dec), method
+   documented in the file. The draft says "nearly 200", which is right: the file notes ~200
+   bookings carry no usable type, so 198 is a floor. **Do not use 225.** Averaging the ERP count
+   against Donald's under-$500 QuickBooks proxy gives a number traceable to neither source, on a
+   public homepage (`§7.3`). His proxy landing nearby is corroboration, not an input.
 2. **Door-to-door is written as a joint hand-off,** not a CSI doorstep delivery. Pickup runs at
    MIA, IAH and LAX only. The SCI location completes the last mile, which is what SCI themselves
    proposed on the call and is a better story besides.
@@ -36,9 +39,11 @@ Three guards are built into the draft for that reason:
    "No added costs" is not, and it would be the sentence a family quotes back.
 
 **The gap Ethan should decide on before sending.** SCI's bullet list asks to advertise
-*real-time quotes without a phone call*. The portal cannot price a cremated-remains shipment
-today, because `shipment_rate_type` is blank across the rate book and cremated remains are
-indistinguishable from caskets (call record `§2`). Two options:
+*real-time quotes without a phone call*. The portal still cannot price a cremated-remains
+shipment, because `shipment_rate_type` is blank across the published rate book. Note the
+diagnosis has narrowed since 4 December: the booking flow *does* capture shipment type as a
+required field (Donald, 4 Dec) — the failure is the mapping between booking types and analytics
+types, plus the blank published rate rows. Counting is fixed; quoting is not. Two options:
 
 - **Send now**, with the quoting bullet written as it appears in the draft — a quote in the
   portal without a phone call, with no claim that it is instant for every shipment type. True
@@ -75,6 +80,9 @@ destination requires.
 
 ### Where this matters most: sending someone home
 
+*Of the cremated remains Cargo Sales moved in the last twelve months, 96% crossed a border.
+This section is not a preference; it is where the work actually is.*
+
 A family in Miami wanting to return their mother to Manila, Warsaw or Port-au-Prince faces a
 different problem from a domestic shipment. Destination countries set their own rules, and they
 change. Some require a certificate of cremation alongside the death certificate. Some require
@@ -110,9 +118,9 @@ SCI's Signature dedication already gives a family a moment worth remembering —
 light, the music, at the funeral home. Today that experience ends at your door. With CSI it can
 reach the family's home, and it can happen at the destination too, not only in the origin city.
 
-**[Volume figure to be added: cremated-remains shipments CSI handled in the last 12 months.
-CSI is confirming this number from source records and will supply it before publication rather
-than estimate it.]**
+**Last twelve months: nearly 200 cremated remains shipments, to 51 countries through 89
+airports. Ninety-six percent of them international. Germany, Colombia, the United Kingdom,
+Mexico and Ecuador are the five largest destinations.**
 
 **Contact:** Ethan Silvey, Chief Strategy Officer, Cargo Sales International.
 
@@ -125,10 +133,11 @@ than estimate it.]**
 - **Tone (`§7.4`).** Written on the assumption a grieving family eventually reads a version of
   it. "Loved ones," "families," "sending someone home." No urgency language, nothing about
   convenience in a sentence about a death.
-- **The bracket is deliberate and visible.** It tells SCI the number is coming and that CSI
-  will not guess at it, which reads as discipline rather than a gap. If the number arrives before
-  Ethan sends, drop it in. If SCI pushes for a figure, the honest line is that CSI is
-  re-instrumenting to report it precisely and will not publish an estimate on their homepage.
+- **The volume figures landed on 4 December** and are now in the draft. If SCI's team asks for
+  more precision, the honest line is that the count is conservative: shipments CSI can positively
+  type as cremated remains, with roughly 200 untyped bookings in the period excluded rather than
+  apportioned. "Nearly 200" understates rather than overstates, which is the right direction for
+  a number on someone else's homepage.
 - **"More than two decades"** rather than a year count — the same unresolved question as the
   NFDA submission (brain open question C10: 23, 24 and 26 all appear; website says "+24").
 - **What is deliberately absent:** any rate, any savings figure, any competitive comparison

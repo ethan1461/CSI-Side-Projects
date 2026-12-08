@@ -111,8 +111,8 @@ Not all of these are worth doing. Ranked by what they cost against what they ret
 
 | | Option | Read |
 |---|---|---|
-| **1** | **Establish whether CSI's United and American contracts are network-wide or gateway-specific** | **Do this first and it costs one email.** CSI holds contracted rates with four US domestic majors, and United and American both hub at ORD. If those rates travel with the carrier rather than the gateway, the constraint is ground handling and tender, not price — a completely different and much cheaper problem. Nobody has established which it is. Ask Cheryl |
-| **2** | **A handling and tender partner at ORD** — an existing TSA-compliant agent who can accept and tender on CSI's behalf | The realistic route to ORD without standing up a station. Costs a partner margin but needs no headcount. Worth scoping only if (1) says the rates travel |
+| **1** | ~~Establish whether the UA/AA contracts are network-wide~~ **ANSWERED 2026-12-08: network-wide** | **This changes the problem.** CSI's United and American rates work out of ORD the same as anywhere else. **Chicago is not a pricing problem; it is a handling problem.** CSI has nobody at ORD who can accept, screen and tender a shipment. That is a much cheaper thing to fix than a rate disadvantage |
+| **2** | **A handling and tender partner at ORD** — an existing TSA-compliant agent who can accept and tender on CSI's behalf | **Now the live path, and the whole of it.** With network-wide rates already in hand, an ORD handler is the single thing standing between CSI and competing on every ORD lane United or American serves. Needs no headcount and no station. Asked of Vadim, Susej and Kim, 8 Dec |
 | **3** | **Trucking at ORD** | Solves pickup, not the core problem. Trucking does not make CSI competitive against a direct LOT tender; it makes CSI's existing disadvantage slightly smaller |
 | **4** | **"Manipulate rates on United/AA to be competitive"** | **Be careful here.** Pricing below a defensible floor to match a direct-tender price on lanes CSI serves at a structural disadvantage is buying volume at negative contribution. `§7.6` — pricing goes to Ethan and Donald with modeled impact, and the model needs CSI's actual cost, which for international carriers still does not exist (`§4.3`) |
 
@@ -151,14 +151,33 @@ Three ways through, and Ethan and Donald have to pick one:
    no-booking-fee claim becomes true for this product too. This is the honest fix and it belongs
    with the carrier-relationship work already flagged as a P0 (`reports/carrier-relationship-p0-iag-emirates-2026-12-01.md`).
    It takes months, not weeks.
-3. **Price the fee as a stated service charge** — visible, explained, and defensible as the cost
-   of handling, documentation and support. A family who sees "$X service" and decides it is worth
-   it is a different situation entirely from one who discovers it.
+3. ~~Price the fee as a stated service charge~~ — **rejected by Ethan, 2026-12-08**, on the
+   grounds that a visible service charge contradicts CSI's whole value proposition. His
+   direction: *"I would rather price it as a cost that we have to incur, not a stated service
+   charge… we should find a way to defend it as a cost that we have to eat anyway."*
 
-**Recommendation: 1 now, 2 in parallel, and 3 as the eventual answer.** Option 1 lets the
-campaign proceed this month without a false claim. Option 2 is the only thing that makes the
-claim true. Option 3 is where a consumer-facing product has to end up, and is a conversation with
-Donald and Cheryl rather than a marketing decision.
+   **That framing is available but it is not free, and it has one precondition.** A pass-through
+   cost is defensible only where it is one. The most likely candidate is the **carrier minimum
+   charge per airway bill**: an urn falls under every weight break, so the carrier almost
+   certainly bills a flat minimum regardless of weight, and CSI absorbs it. If that is most of
+   the gap, Ethan's framing is simply true and should be used. **But CSI cannot currently
+   demonstrate it,** because cost to serve has never been measured (`§4.3`) and nobody has
+   written down what the carrier actually bills on an ashes AWB. Question 4 in the 8 December
+   email puts exactly this to the desk.
+
+   **The risk to name:** if the gap turns out to be larger than the carrier minimum plus real
+   handling, calling it a cost CSI incurs is a claim CSI cannot support — and it would be made to
+   consumers on a partner's website. The honest sequence is measure first, then frame. Vadim owns
+   hours per booking; Donald owns what an hour costs; neither has been asked.
+
+**Revised recommendation after Ethan's 8 December direction: 1 now, 2 as the priority, and 3
+replaced by the cost-substantiation work above.** Option 1 lets the campaign proceed this month
+without a false claim. **Option 2 — a contracted cremated-remains rate — is now the main effort**,
+because it is the only thing that makes the claim true again and it dissolves the framing problem
+entirely rather than managing it. Asked of Vadim, Susej, Kim and Cheryl on 8 December.
+
+If a carrier rate proves unobtainable, the fallback is Ethan's framing — but only once the
+carrier minimum and the handling cost are on paper.
 
 **What should not happen is the campaign going out with "no booking fee" on it while this is
 unresolved.** That is the one outcome that is worse than any of the three.
@@ -170,7 +189,9 @@ unresolved.** That is the one outcome that is worse than any of the three.
 | # | Action | Owner |
 |---|---|---|
 | 1 | Decide between options 1, 2 and 3 above before the one-pager goes to SCI | Ethan + Donald + Cheryl |
-| 2 | Establish whether UA/AA contracted rates are network-wide or gateway-specific — one email | Ethan → Cheryl |
+| 2 | ~~Establish whether UA/AA rates are network-wide~~ **DONE — network-wide.** Follow-on: find a handling and tender agent at ORD | Ethan / Vadim |
+| 2b | Ask carriers for a contracted cremated-remains rate — Lufthansa, Avianca, IAG, Aeromexico first, following the destination concentration | Cheryl, with Vadim |
+| 2c | Establish the carrier minimum charge on an ashes AWB, and handling hours per booking | Vadim (hours), Donald (cost per hour) |
 | 3 | Answer Vadim on the Rowland last-mile price. If it is $700–1,000, the white-glove product needs repricing or rescoping before it is promoted | Ethan |
 | 4 | Brief Otto on where not to compete in Chicago, before he travels | Ethan |
 | 5 | Add a cremated-remains rate to the carrier-relationship P0 scope | pricing / Ethan |

@@ -12,8 +12,8 @@ communications team as the basis for a Dignity Memorial homepage banner and camp
 
 **What it claims.** That CSI can move cremated remains domestically and internationally, handle
 the consulate and customs documentation, let a Dignity location book, quote, manage and track it
-in one place, and charge no booking fee. Every one of those is true today **except real-time
-quoting for cremated remains specifically** — see the gap below.
+in one place. **The "no booking fee" claim has been withdrawn for cremated remains** — see the
+blocker below. Real-time quoting for cremated remains is also not available yet.
 
 **What it costs.** Nothing to send. If the campaign runs, the cost is portal onboarding and
 training time at the activated locations, plus the 1.5–3.5% developer revenue share on
@@ -34,9 +34,11 @@ Three guards are built into the draft for that reason:
 2. **Door-to-door is written as a joint hand-off,** not a CSI doorstep delivery. Pickup runs at
    MIA, IAH and LAX only. The SCI location completes the last mile, which is what SCI themselves
    proposed on the call and is a better story besides.
-3. **"No booking fee," never "no added costs."** CSI charges for pickup, consulate support and
-   other secondary services. The no-booking-fee claim is CSI's strongest and it is exactly true.
-   "No added costs" is not, and it would be the sentence a family quotes back.
+3. **"No booking fee" is WITHDRAWN for cremated remains.** Vadim, 8 Dec: CSI holds no
+   contracted cremated-remains rate, so a fee is added, and on some lanes it exceeds the airline
+   charge (his example: AA $200, funeral home invoiced over $400). The claim remains true and
+   usable for **standard remains**. Never "free" or "no added costs" in either case. See
+   `reports/cremated-remains-fee-and-ord-economics-2026-12-08.md`.
 
 **The gap Ethan should decide on before sending.** SCI's bullet list asks to advertise
 *real-time quotes without a phone call*. The portal still cannot price a cremated-remains
@@ -106,11 +108,13 @@ the case to us.
   so a funeral professional is present when a family receives their loved one, wherever the
   destination is.
 
-### No booking fee
+### [SECTION PULLED 2026-12-08 — DO NOT REINSTATE WITHOUT A DECISION]
 
-A Dignity location pays the same air rate it would pay calling the airline directly. Routing,
-documentation, tracking and the portal are included. CSI does not add a booking fee, and never
-has.
+This section claimed a Dignity location pays the same air rate it would pay calling the airline
+directly. **That is not true for cremated remains** (Vadim, 8 Dec). It is true for standard
+remains. Ethan, Donald and Cheryl have a pricing decision to make before anything replaces it —
+three options are set out in
+`reports/cremated-remains-fee-and-ord-economics-2026-12-08.md`.
 
 ### What this makes possible
 

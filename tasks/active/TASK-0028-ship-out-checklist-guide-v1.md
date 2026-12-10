@@ -4,7 +4,7 @@
 **Created:** 2026-12-10 by pm-orchestrator
 **Due:** 2026-12-16
 **Priority:** CRITICAL
-**Status:** IN PROGRESS
+**Status:** IN REVIEW
 **Program:** Brand Awareness 2027 (`programs/brand-2027/DOSSIER.md`, card T2.1)
 
 ## Objective
@@ -32,5 +32,6 @@ G2 (Susej and Vadim) on every claim; then G1.
 
 ## Log
 - 2026-12-10 — Opened from the dossier and started the same day.
+- 2026-12-10 — v1 delivered: about 740 words, 24 claims tagged G2-01 to G2-24, claims ledger included. PM QA passed against dossier §0 (no rates, fee line, competitors, door-to-door or customs claim; "loved one" throughout). The footer ZIP 33166 is pending Ethan (he said 33327; see DECISIONS.md). Germany urn rule conflicts with SCI one-pager v2; flagged to Ethan.
 
 ## Outcome

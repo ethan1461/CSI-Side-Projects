@@ -4,7 +4,7 @@
 **Created:** 2026-12-10 by pm-orchestrator
 **Due:** 2026-12-16
 **Priority:** CRITICAL
-**Status:** IN PROGRESS
+**Status:** IN REVIEW
 **Program:** Brand Awareness 2027 (`programs/brand-2027/DOSSIER.md`, card T2.2)
 
 ## Objective
@@ -32,5 +32,6 @@ G1: Ethan sends.
 
 ## Log
 - 2026-12-10 — Opened from the dossier and started the same day.
+- 2026-12-10 — 24-question questionnaire written. Outlook draft created in Ethan's Drafts, unsent: "Quick fact-check: ship-out checklist for funeral directors (reply by Dec 23)", to Susej and Vadim, cc Ethan. Waiting for Ethan to send (G1).
 
 ## Outcome

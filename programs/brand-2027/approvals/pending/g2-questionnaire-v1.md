@@ -101,4 +101,9 @@ Chief Strategy Officer, Cargo Sales International
 
 ## Draft record
 
-DRAFT_RECORD_PLACEHOLDER
+- **Created:** 2026-12-10, in Ethan's Outlook Drafts. **Not sent.** Ethan sends (G1).
+- **Subject:** Quick fact-check: ship-out checklist for funeral directors (reply by Dec 23)
+- **To:** susej@cargosalesintl.com, vadim@cargosalesintl.com · **Cc:** ethan@cargosalesintl.com
+- **Draft id:** `AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AtyU57K3ZFUmCgoXghA2DswACvW75agAA`
+- **Format:** HTML. Questions appear as numbered paragraphs (1 to 24) so replies can go inline; the card text follows with `[Qn]` markers. The Outlook allowlist rejected numbered-list attributes, so the numbering is typed.
+- **Before sending:** if the guide changes, update the card text in the draft too. The draft carries no Outlook signature (Graph drafts don't), so the typed signature block stays.

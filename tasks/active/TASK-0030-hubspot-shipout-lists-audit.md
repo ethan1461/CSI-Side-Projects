@@ -4,7 +4,7 @@
 **Created:** 2026-12-10 by pm-orchestrator
 **Due:** 2026-12-18
 **Priority:** CRITICAL
-**Status:** IN PROGRESS
+**Status:** BLOCKED — HubSpot connector lacks list-write permission
 **Program:** Brand Awareness 2027 (`programs/brand-2027/DOSSIER.md`, card T2.3)
 
 ## Objective
@@ -32,5 +32,6 @@ None for lists. No sends, no enrolment. NFDA attendee list excluded until G4.
 
 ## Log
 - 2026-12-10 — Opened from the dossier and started the same day.
+- 2026-12-10 — Audit done; lists defined and sized (ALL ~1,388, CUSTOMERS ~174, PROSPECTS ~1,214, TIER1 placeholder). The create was refused by the connector ("requires additional permissions"); not retried. 83% of contacts with email have no company link, so customers are undercounted. 172 hard bounces. No marketing contacts and no visible marketing seat. Domain authentication can't be checked from here.
 
 ## Outcome

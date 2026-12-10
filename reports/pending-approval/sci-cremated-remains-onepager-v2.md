@@ -134,7 +134,11 @@ up can be onboarded in a day, and we are glad to run a training session for your
   customer discovers it is how you get believed about the recovery.
 - **No price, no fee, no comparison.** Not one number about cost appears, which is deliberate
   while the fee question is open (`reports/cremated-remains-fee-and-ord-economics-2026-12-08.md`).
-- **No instant-quote claim.** The portal cannot quote ashes yet. Nothing here says it can.
+- **No instant-quote claim**, and that is the right call either way. I had written elsewhere
+  that the portal *cannot* quote cremated remains; **that was an inference and it is unverified**
+  — see the correction in `reports/calls/2026-12-03-sci-cremated-remains-and-portal.md`. Whether
+  the portal does instant quoting at all is itself an open question. Since the draft never
+  promises a quote, nothing here needs changing whichever way the test comes out.
 - **No named partner.** Rowland is not named — that is their decision to make, not ours — and the
   last-mile pricing question is unresolved, with four families so far saying it was too
   expensive. "A growing number of countries" is honest and does not promise a price.

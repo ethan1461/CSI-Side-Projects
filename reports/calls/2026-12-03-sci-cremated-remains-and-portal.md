@@ -74,6 +74,19 @@ been delivered. It has been sitting in the queue as an analyst's request.
 re-ranked accordingly on Monday's engineering ask. The ask is narrow: populate one enum on
 shipment records, and report its distinct values.
 
+> **[CORRECTION 2026-12-10 — this claim is an inference, not a verified fact.]**
+> What is verified is narrower: `shipment_rate_type` is blank on all 6,919 published rate rows
+> and contracted rates are all typed `Casket` (`reports/carrier-margin-resolved.md`). That the
+> **portal** therefore cannot quote cremated remains was my inference and nobody has tested it.
+> Three things could make it wrong: the portal may price on lane and chargeable weight without
+> reading commodity type at all; Donald confirmed the booking flow does capture shipment type as
+> a required field; and Alex wrote on 25 Nov *"I don't see why we couldn't quote"* on domestic
+> lanes given chargeable weight. Worse, **whether the portal does instant quoting at all is
+> itself an open question** — brain open-question 10 and
+> `reports/sci-footprint-strategy-2026-12.md` both record that which pilot features are live is
+> unconfirmed. **Verify before repeating: log into the portal and attempt one cremated-remains
+> quote.** Two minutes settles it.
+
 **The consequence nobody has drawn yet.** SCI wants funeral directors to get a real-time quote
 for a cremated-remains shipment in the portal, without calling. **The portal cannot price a
 shipment type the rate book cannot distinguish.** If cremated remains and caskets share one

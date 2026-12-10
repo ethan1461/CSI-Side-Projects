@@ -98,23 +98,40 @@ record on that route, drawn from 26,682 international shipments across 142 desti
 2022. Dominican Republic 4,529 shipments. Mexico 4,169. Guatemala 2,804. El Salvador 2,611. **No
 competitor can produce that, because they do not have the data.**
 
-**Deliberately, only 143 of the 233 are set to be indexed**, and the sitemap contains exactly
-those. The other 90 carry `noindex,follow`. A page earns indexing only if it has something of its
-own to say — real shipment history or a researched document checklist. Mass near-identical
-location pages are the doorway-page pattern, and we would rather not risk the whole domain to
-publish 90 thin ones. **Please do not "fix" the noindex tags** — if more should be indexed, that
-is a content decision upstream.
+**136 destination pages are set to index and 91 are not.** The 91 have no shipment history
+yet, so they carry `noindex,follow` — still linked from the continent pages so a visitor asking
+about Mongolia gets a real answer, but kept out of the index. With the six continent pages and
+the index, **the sitemap holds 143 URLs**.
+
+A page earns indexing only if it has something of its own to say — real shipment history or a
+researched document checklist. Mass near-identical location pages are the doorway-page pattern,
+and we would rather not risk the whole domain to publish 91 thin ones. **Please do not "fix" the
+noindex tags** — if more should be indexed, that is a content decision upstream.
 
 **What we would like from you on these:** whether the URL structure, internal linking, schema and
 sitemap are right; what else they need to rank; and how they should sequence against the new
 site launch.
 
-## 8. The competitor to beat
+## 8. Our industry report, and what we have not done with it
+
+We publish an annual industry report. The 2026 edition, **"Death Is Rising"**, runs twelve pages
+on mortality trends, repatriation demand, cremation dynamics and the regulatory environment
+through 2045, built on CDC, NFDA and Census data.
+
+**Two things to know about it.** It is the standard we want our published content to meet — use
+it to calibrate tone, depth and how we handle data. And **we have barely used it**: it exists as
+a PDF and nothing more.
+
+Our instinct is that a report like this is what earns citations and backlinks, and that it may
+matter more for AI search than anything else we own, because assistants cite sources and this is
+one. We do not know how to exploit that. **Tell us what you would do with it.**
+
+## 9. The competitor to beat
 
 **internationalremainsshipping.com.** They are the benchmark. We want to understand where they
 beat us, on what, and what it would take to pass them. If others belong on that list, add them.
 
-## 9. What we cannot tell you, and are working on
+## 10. What we cannot tell you, and are working on
 
 We cannot currently tell you how many enquiries organic search has produced, or how many became
 bookings. That measurement does not exist yet and it is our gap, not yours. We are building it.

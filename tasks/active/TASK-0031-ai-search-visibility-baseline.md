@@ -4,7 +4,7 @@
 **Created:** 2026-12-10 by pm-orchestrator
 **Due:** 2026-12-18
 **Priority:** HIGH
-**Status:** IN PROGRESS
+**Status:** IN REVIEW
 **Program:** Brand Awareness 2027 (`programs/brand-2027/DOSSIER.md`, card T3.1)
 
 ## Objective
@@ -32,5 +32,6 @@ None. Research only.
 
 ## Log
 - 2026-12-10 — Opened from the dossier and started the same day.
+- 2026-12-10 — Baseline: CSI's own site appears in 0 of 20 questions, and in 2 of 20 indirectly via the SFD byline. EWA, Inman, ILS and IRS each 0 of 20. ChatGPT, Gemini and Perplexity not accessed. HubSpot AEO read refused (missing aeo-standalone-access scope). Live site nav lists "customs clearance" and "pickup and delivery" pages that conflict with dossier §0. Flagged.
 
 ## Outcome

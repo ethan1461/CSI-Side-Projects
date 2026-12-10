@@ -4,7 +4,7 @@
 **Created:** 2026-12-10 by pm-orchestrator
 **Due:** 2026-12-18
 **Priority:** HIGH
-**Status:** IN PROGRESS
+**Status:** IN REVIEW
 **Program:** Brand Awareness 2027 (`programs/brand-2027/DOSSIER.md`, card T1.2)
 
 ## Objective
@@ -32,5 +32,6 @@ None to research. Any commitment is G1 (T1.4).
 
 ## Log
 - 2026-12-10 — Opened from the dossier and started the same day.
+- 2026-12-10 — Delivered from the 2027 kit (dated Nov 30, 2026). March space deadline Jan 5, before the Jan 6 G1. The Buyers' Top Choice bundle is not listed for 2027. The Bulletin is now $650 per issue, bimonthly. À la carte total about $15,140 against $11,446 budgeted. Ethan needs to decide by about Dec 30.
 
 ## Outcome

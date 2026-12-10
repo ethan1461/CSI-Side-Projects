@@ -4,7 +4,7 @@
 **Created:** 2026-12-10 by pm-orchestrator
 **Due:** 2026-12-14
 **Priority:** HIGH
-**Status:** IN PROGRESS
+**Status:** IN PROGRESS — sent, awaiting reply
 **Program:** Brand Awareness 2027 (`programs/brand-2027/DOSSIER.md`, card T1.1)
 
 ## Objective
@@ -32,5 +32,6 @@ G1: Ethan sends. Agents never send.
 
 ## Log
 - 2026-12-10 — Opened from the dossier and started the same day.
+- 2026-12-10 — Ethan sent the email to Anthony Kaniuk (Sent Items, 2026-12-10 04:09 UTC = Dec 9, 11:09 p.m. ET). Next: watch for a reply and log 2027 prices and deadlines. Chase on Dec 16 if no reply (holiday week follows).
 
 ## Outcome

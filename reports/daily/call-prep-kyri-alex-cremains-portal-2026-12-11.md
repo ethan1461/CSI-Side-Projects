@@ -1,146 +1,188 @@
-# Call prep — Kyri and Alex on the SCI cremains program and the portal
+# Call prep — Kyri and Alex on the cremains program and the portal
 
 **Date:** 2026-12-11 · **For:** Ethan
 
 ---
 
-## Open with this, because it is the one that is already promised
+## The frame for the whole call
 
-**The one-pager going to Pam says this, in writing:**
+**Do not open with a feature list. Open with this:**
 
-> *"One record, visible throughout, so a location is never calling to ask where something is."*
->
-> *"The Miami location, the Seattle location and Cargo Sales are all looking at the same
-> record."*
+> *"The cremains program with SCI is the best portal adoption opportunity we have ever had, and
+> I want to treat it that way rather than as a list of requests. Every one of these asks exists
+> because it either gets a location onto the portal or keeps them there."*
 
-**That requires two different Dignity locations to see the same shipment — one that created it
-and one that did not.** The receiving location has to know it is coming, when it lands, and
-that it is theirs to complete.
+**Why that framing is the right one, and not just a nicer wrapper:**
 
-**Nobody has asked whether the portal can do that.** It is the single biggest product
-implication of this program and it is already in a document a partner is about to read.
+CSI's problem has never been that the portal is bad. It is that **four locations use it.** The
+pilot produced 13 bookings in sixty days. SCI is now talking about onboarding five locations a
+week, and putting a banner on the Dignity Memorial homepage.
 
-**The ask:** can a shipment be visible to a second location that did not book it? If not, what
-would it take? Until that exists, the Seattle location finds out by phone, and the sentence
-above is not true.
+**This program forces portal usage in a way nothing else has.** A cremains case under this
+service cannot be done well over the phone — two locations, a family address, a hand-off at the
+other end, and a family asking where their mother is. That is a software problem by nature, and
+the firms that run it in the portal will keep running everything else there too.
 
----
-
-## The five asks, in order
-
-### 1. Can the portal quote a cremains shipment today? Yes or no.
-
-**Thirty seconds of their time and it settles something I have been treating as a blocker.**
-
-I have been saying the portal cannot price cremated remains, because `shipment_rate_type` is
-blank across the published rate book. **That was my inference and I have not verified it.** The
-portal may price on lane and chargeable weight without reading commodity type at all.
-
-Ask them to try one. If it quotes, the item drops down the priority list and I will correct the
-record. If it does not, it stays where it is.
-
-### 2. Two fields on a cremains booking
-
-- **Destination** — and specifically, **can it be a residential address?** Today the portal
-  presumably expects a funeral home. The whole point of this program is delivery to a family's
-  home, so a booking has to be able to carry one.
-- **Point of contact at the destination** — a name and a reachable number.
-
-Small, and they said as much. Worth confirming they are still small now that the destination may
-be a house rather than a business.
-
-### 3. Mobile is now the number one change order
-
-The priority order, revised:
-
-| | | |
-|---|---|---|
-| **1** | **Mobile-compatible portal** | SCI's explicit ask, and the onboarding calendar forces the timing |
-| **2** | **Margin recommendation at carrier selection** | **New — see below** |
-| **3** | **API integration with other software providers** | |
-| **4** | **Rowland Brothers integration and tracking** | Was 2 |
-
-**On the new number two, because it is new to them.** The ask is that when an agent is choosing a
-carrier, the system shows which option carries the best margin. `carrier-selection-lane-evidence.md`
-already found cheaper carriers available and not chosen on specific lanes — PHX–ORD and FLL–ORD
-among them — with Vadim estimating *"tens of thousands in profits yearly."*
-
-**That is margin CSI is already entitled to, on volume it already has.** No new customers
-required, which makes it the highest-return item on the list.
-
-**One precondition to state up front rather than discover in build:** CSI holds contracted cost
-data for four US domestic carriers only. **It will work domestically and be blind
-internationally** until the carrier-rate work lands. Scope it that way deliberately.
-
-### 4. Who put the ashes rates in the system?
-
-**Vadim cannot account for them.** His words: *"I don't know what rates for ashes you have put in
-system or where you would have gotten them… I definitely did not give you any of these rates."*
-And separately: *"I did not see any rates in there for United at all."*
-
-**There are rates live in the OMS that the COO does not recognize, and someone is quoting from
-them.** This is not an accusation — it is a provenance question and it needs an answer before a
-cremains program scales on top of it.
-
-### 5. The confirmation-email signup link — where is it?
-
-One sentence under the flight details in the shipment confirmation, with a portal signup link.
-Three conditions, all stated before: **suppress for partner-routed customers** (National
-Mortuary, Bergen, International Mortuary), **suppress for firms already on the portal**, and
-**instrument it** so clicks and signups can be counted.
-
-**Why it matters more than it sounds:** CSI confirms roughly 11,000 shipments a year. It is the
-cheapest adoption lever in the business and it reaches the person who books at the moment they
-have just had a good experience.
+**One thing to have in your back pocket, not to lead with.** Kyri and Alex earn a revenue share
+on portal-originated bookings. Adoption is directly in their interest too. You should not need
+to say that out loud — but if the conversation gets stuck on scope, *"every one of these makes
+the portal the default channel rather than the backup"* is a true sentence and they will do the
+arithmetic themselves.
 
 ---
 
-## Talking points — the why, if they ask
+## The asks, each with why it matters and why it drives adoption
 
-**What the program is.** SCI puts a banner on the Dignity Memorial homepage offering families
-door-to-door delivery of cremated remains. **Domestically it is a joint service:** CSI flies it,
-a Dignity location at the destination completes the last mile and hands it to the family in
-person. **Internationally CSI handles it end to end**, case by case.
+### 1. Two locations, one shipment
 
-**Why the portal is central rather than incidental.** The thing that makes this different from a
-parcel service is that a funeral professional is present at both ends and nobody loses sight of
-the shipment in between. **That promise is a software promise.** If the two locations cannot see
-the same record, the service is a phone tree with better marketing.
+**The ask.** Can a shipment be visible to a second location that did not book it? The receiving
+Dignity location needs to see it is coming, when it lands, and that it is theirs to complete.
 
-**The timing pressure.** SCI wants locations onboarded at five a week. Every location brought on
-before mobile exists is a firm whose directors try the portal once from a phone and go back to
-calling. **We only get one first impression per location.**
+**Why it matters now.** The one-pager going to Pam says, in writing: *"The Miami location, the
+Seattle location and Cargo Sales are all looking at the same record."* **That is already
+promised.** If the portal cannot do it, either the platform changes or the sentence does, and I
+would rather change the platform.
 
-**The scale risk, honestly.** Vadim's read on volume if this works: *"we would be stretched paper
-thin with current staff."* That is a desk problem rather than a platform problem, but it is a
-reason the portal needs to absorb load rather than add steps.
+**Why it is the strongest adoption mechanic in the whole program.** Every booking under this
+service pulls a *second* location into the portal. Miami books it; **Seattle has to log in to do
+their job.** One shipment, two users. Do that across a network of 4,400 locations and the portal
+spreads by being needed rather than by being sold. **No training session produces adoption like
+a colleague sending you something you have to log in to collect.**
+
+### 2. Can the portal quote a cremains shipment today?
+
+**The ask.** Thirty seconds — try one and tell me yes or no.
+
+**Why it matters now.** I have been telling people the portal cannot price cremated remains,
+because the shipment-type field is blank across the published rate book. **That was my inference
+and I never verified it.** It may price fine on lane and weight. If it does, I will correct the
+record and this drops down the list.
+
+**Why it drives adoption.** Tracking is what funeral directors use most; **quoting is what makes
+them sign up.** A director pulls a price while the family is still sitting with them — that is
+the moment the portal justifies itself. If cremains cannot be quoted, every cremains case starts
+with a phone call, and the phone call is exactly the habit this program is meant to replace.
+
+### 3. A residential destination, and a point of contact
+
+**The ask.** Can a booking carry a **family's home address** as the destination, plus a contact
+name and number there?
+
+**Why it matters now.** The entire premise of this service is delivery to a family's door. The
+portal presumably expects a funeral home in that field. If it does, the flagship use case cannot
+be entered.
+
+**Why it drives adoption.** Every booking a director cannot complete in the portal teaches them
+the portal does not handle their real work. **One failed attempt costs more adoption than ten
+successful ones buy** — they go back to the phone and they stay there. The field has to accept
+the thing the campaign is advertising.
+
+### 4. Mobile — now the number one change order
+
+**The ask.** Mobile-compatible portal, first in the queue.
+
+**Why it matters now.** SCI asked for it explicitly, and the onboarding calendar sets the
+deadline rather than us.
+
+**Why it drives adoption, and why the sequencing is not negotiable.** We are about to bring on
+locations at five a week. **A director who tries the portal once from a phone and finds it
+awkward goes back to calling, and does not try again.** We get one first impression per
+location. Onboarding fifty locations before mobile exists does not build a user base — it burns
+fifty first impressions.
+
+### 5. Margin recommendation at carrier selection
+
+**The ask.** When an agent is choosing a carrier, show which option carries the best margin.
+New number two in the change-order queue.
+
+**Why it matters now.** `carrier-selection-lane-evidence.md` found cheaper carriers available and
+not chosen on specific lanes — PHX–ORD and FLL–ORD among them. Vadim's own estimate was *"tens
+of thousands in profits yearly."* **That is margin CSI is already entitled to, on volume it
+already has.** No new customers required, which is why it ranks above the API.
+
+**Be honest that this one is not an adoption item.** It is internal, it serves agents rather than
+customers, and it earns its place on return rather than on usage. Saying so makes the other four
+arguments more credible.
+
+**One precondition, said now rather than discovered in build:** CSI holds contracted cost data
+for four US domestic carriers. **It will work domestically and be blind internationally** until
+the carrier-rate work lands.
+
+### 6. Where did the ashes rates in the system come from?
+
+**The ask.** Provenance. Who loaded them, and from what source?
+
+**Why it matters now.** Vadim cannot account for them: *"I definitely did not give you any of
+these rates… I don't know where these came from."* And there are **no United rates at all.**
+Someone is quoting from them today.
+
+**Why it drives adoption, which is the part that makes this urgent rather than tidy.** If the
+portal quotes from rates nobody can vouch for, **the first wrong quote in front of a Dignity
+location ends portal trust at that location permanently.** A director who gets burned once by a
+self-serve price never self-serves again. Adoption depends on the number being right far more
+than on the interface being pretty.
+
+### 7. The signup link in the shipment confirmation
+
+**The ask.** One sentence and a link under the flight details. Suppress for partner-routed
+customers — National Mortuary, Bergen, International Mortuary. Suppress for firms already on the
+portal. And instrument it so clicks and signups can be counted.
+
+**Why it matters now.** It is built once and runs forever.
+
+**Why it drives adoption — it is the purest adoption item on the list.** CSI sends roughly
+**11,000 confirmations a year.** That is 11,000 touches, at zero marginal cost, reaching the
+exact person who books, at the moment they have just had a good experience with us. Otto and
+Stacy between them will not generate a tenth of that reach. **If one thing on this call ships
+this month, it should be this one.**
 
 ---
 
-## Two things to raise that are not asks
+## The long-run argument, if they ask where this is going
 
-**The training cap.** The FreightFlow agreement caps Training Services at **five hours a month
-or fifty a year**. Between the agent walkthrough and hosting training for five SCI locations a
-week, that budget gets spent early. **Decide on this call whether Kyri and Alex run those
-sessions or whether they train CSI once and CSI runs them.** Better decided now than discovered
-in March.
+**Say it plainly, because it is the actual strategy:**
 
-**The revenue share, for Donald rather than for them.** A portal *signup* link means bookings
-that follow are portal-originated and carry the developer revenue share of 1.5–3.5%. Unlike the
-tracking-only link discussed in November, this one does create a share. It is still worth doing —
-the channel is worth more than the share — but it should be a decision rather than an accrual
-surprise.
+> *"Right now the portal is something four locations use. What I want is for it to be how our
+> customers work with us by default — and the cremains program is the first thing we have had
+> that makes that happen on its own rather than because we asked."*
+
+**The mechanism, in three steps:**
+
+1. **The program forces a second user per shipment.** Receiving locations have to log in. The
+   user base grows as a by-product of the service running, not as a by-product of selling.
+2. **Every confirmation email becomes an invitation.** 11,000 a year, to the right person, at
+   the right moment.
+3. **Once a location books one thing in the portal, they book everything there.** Cremains is the
+   cheapest, lowest-stakes case to start with — which makes it the ideal first booking. Nobody
+   learns a new system on their hardest case.
+
+**And the thing that undoes all of it:** a location whose first portal experience is a quote that
+cannot be produced, a field that will not accept a home address, or a page that does not work on
+a phone. **Adoption is decided in the first week per location, and we are about to have a lot of
+first weeks.**
+
+---
+
+## Two to settle that are not asks
+
+**The training cap.** The agreement caps Training Services at **five hours a month or fifty a
+year.** Between the agent walkthrough and training five SCI locations a week, that is spent
+early. **Decide on this call:** do Kyri and Alex run those sessions, or do they train CSI once
+and CSI runs them? The second scales and the first does not.
+
+**The revenue share — for Donald, not for them.** A signup link means bookings that follow are
+portal-originated and carry the 1.5–3.5% developer share. Worth doing, but Donald should see it
+as a decision rather than meet it in an accrual.
 
 ---
 
 ## What a good outcome looks like
 
-1. A yes or no on whether the portal quotes cremains today.
-2. A view on two-location visibility, even if it is only *"that is a change order and here is
-   roughly what size."*
-3. Agreement that mobile is first, and a rough date.
-4. An answer, or a commitment to find one, on where the ashes rates came from.
+1. Yes or no on cremains quoting today.
+2. A view on two-location visibility, even if it is only *"change order, roughly this size."*
+3. Mobile confirmed first, with a rough date.
+4. An answer, or a commitment to find one, on the ashes rates.
 5. The training decision made.
+6. The confirmation-email link given a ship date.
 
-**What does not need to happen on this call:** scoping the margin engine properly, or settling
-the Rowland integration. Those are Monday's list.
+**Not needed today:** scoping the margin engine, or Rowland. Those are Monday's.

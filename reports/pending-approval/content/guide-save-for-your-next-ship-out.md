@@ -118,22 +118,12 @@ a country with that rule is a conversation nobody wants to have twice.
 
 ## 05 — The conversation with the family
 
-This is the part no checklist covers, and the questions are always the same ones.
+The questions are always the same ones, and the answers are easier when they are given early rather than in response to a complaint.
 
 **"How fast can you get her there?"**
 Domestically, usually a same-day flight once it is booked. Internationally, a day or two
 depending on the destination and the connections. **Give a date, not a range** — and commit to a
 next contact rather than to an outcome you do not yet control.
-
-**"Will she still be viewable?"**
-The honest answer depends on embalming, the time elapsed, and what the receiving firm is
-prepared to do. **Do not answer this one from hope.** Speak to the receiving funeral home first
-and let them tell you what they can offer, then relay it.
-
-**"Should she be dressed here or there?"**
-A question for the receiving firm, not for you alone. Ask them before the family asks you. In
-many cases dressing at destination is the better answer, and the family would rather hear that
-as a plan than as a change.
 
 **"Which funeral home do I pay? Why do I have to pay two?"**
 Because two firms are doing two different jobs — yours is preparing and sending, theirs is
@@ -218,7 +208,6 @@ Keep this part. The rest is context.
 **Before you hang up with the family**
 - [ ] A date given, not a range
 - [ ] Who they pay, and why there are two firms
-- [ ] Viewing and dressing settled with the receiving firm
 - [ ] A specific next contact time
 
 ---

@@ -150,6 +150,14 @@ at five a week. Every one onboarded before mobile exists is a location whose dir
 once from a phone and go back to calling. The API has no deadline attached to it; mobile now has
 one, set by SCI's rollout.
 
+> **[RESOLVED 2026-12-11 — Kyri and Alex confirmed the portal CAN quote a cremains shipment
+> today.]** My claim that it could not was an inference from the blank `shipment_rate_type`
+> column, stated as fact across several documents, and it was wrong. The rate-book defect is
+> real and still matters for margin analysis and for telling cremains from casketed in
+> reporting — but it does not stop the portal quoting. **The item drops off the blocker list**
+> and SCI's real-time-quote bullet is deliverable. The text below is left in place so the
+> error is visible rather than quietly removed.
+
 > **[CORRECTION 2026-12-10 — this claim is an inference, not a verified fact.]**
 > What is verified is narrower: `shipment_rate_type` is blank on all 6,919 published rate rows
 > and contracted rates are all typed `Casket` (`reports/carrier-margin-resolved.md`). That the

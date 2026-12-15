@@ -106,11 +106,11 @@ also do not want him double dipping."* She is aligned with Donald, so this reply
 > is our contractor negotiating them. I'd keep the channel open and take those conversations
 > myself.
 >
-> Last thing — the SCI email I was about to send had a question in it about building the
-> integration into their system. I'm softening that before it goes so we're not inviting a yes
-> while this is unresolved.
->
 > Ethan
+
+**Note added 2026-12-15:** revision 1 closed with a line saying the SCI email was being softened
+before it went. **The Pam email has now been sent**, so that line is removed from the Outlook
+draft. See "One thing to confirm" below.
 
 ---
 
@@ -163,3 +163,28 @@ first.
 
 **Still outstanding from 3 December:** Donald asked you for a signed copy of the confidentiality
 agreement Kyri signed, for the file. If that has not gone, add a line; if it has, ignore.
+
+---
+
+## One thing to confirm before sending (added 2026-12-15)
+
+**The Pam email went out. What state was that API bullet in?**
+
+The draft I prepared carried the softened wording — *"We can work with your team to build out
+internal views in the SCI system and communicate with Cargo Sales via API to create bookings and
+receive tracking information and quotes"* — which removes the offer to sell CSI engineering
+services but still asks SCI whether they want a native build. I suggested appending *"though we
+wouldn't take it on in the near term"* and left the decision with Ethan; I do not know which
+version was sent.
+
+**If the question went out in any form, it belongs in this reply as one line.** Donald asked
+yesterday to back-burner the API work; finding out later that SCI was asked about a native
+integration the same week is the kind of thing that costs more to explain after the fact than
+before. Suggested wording:
+
+> One flag — the SCI email went out yesterday and it does ask whether they'd want this built
+> natively into their system down the road. No commitment attached and nothing happens unless
+> they raise it, but you should know the question is out there given what you said about the
+> timing.
+
+**If the bullet was dropped before sending, nothing is needed** and this section can be ignored.

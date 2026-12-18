@@ -323,9 +323,9 @@ function TeamSection() {
           <Reveal>
             <div className="relative aspect-[4/3] overflow-hidden">
               <img
-                src="/images/team/tradeshow-team.jpg"
-                alt="CSI team at an industry trade show"
-                className="w-full h-full object-cover"
+                src="/images/team/booth.jpg"
+                alt="CSI team members at the booth"
+                className="w-full h-full object-cover object-top"
               />
             </div>
           </Reveal>
@@ -333,8 +333,8 @@ function TeamSection() {
             <div className="relative aspect-[4/3] overflow-hidden">
               <img
                 src="/images/team/team-dinner.jpg"
-                alt="CSI team"
-                className="w-full h-full object-cover"
+                alt="CSI team dinner"
+                className="w-full h-full object-cover object-top"
               />
             </div>
           </Reveal>
@@ -345,7 +345,7 @@ function TeamSection() {
             <img
               src="/images/team/tradeshow-wide.jpg"
               alt="CSI booth at industry convention"
-              className="w-full h-auto object-cover max-h-[400px]"
+              className="w-full h-auto object-cover object-top max-h-[400px]"
             />
           </div>
         </Reveal>

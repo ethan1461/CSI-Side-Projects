@@ -11,14 +11,14 @@ const ENTRANCE_DURATION = 2200;
 
 const LANDED_X = 0.68;
 const LANDED_Y = 0.40;
-const LANDED_SCALE = 2.4;
+const LANDED_SCALE = 3.36;
 
 interface PathPoint { x: number; y: number; scale: number }
 
 const ENTRANCE_PATH: PathPoint[] = [
-  { x: -0.10, y: -0.10, scale: 0.3 },
-  { x: 0.18, y: 0.12,  scale: 0.65 },
-  { x: 0.42, y: 0.30,  scale: 1.1 },
+  { x: -0.10, y: -0.10, scale: 0.4 },
+  { x: 0.18, y: 0.12,  scale: 0.9 },
+  { x: 0.42, y: 0.30,  scale: 1.5 },
   { x: LANDED_X, y: LANDED_Y, scale: LANDED_SCALE },
 ];
 

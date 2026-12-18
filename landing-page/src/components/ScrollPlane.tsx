@@ -9,16 +9,16 @@ const PLANE_H = 75;
 const ENTRANCE_DELAY = 400;
 const ENTRANCE_DURATION = 2200;
 
-const LANDED_X = 0.68;
-const LANDED_Y = 0.40;
-const LANDED_SCALE = 3.36;
+const LANDED_X = 0.65;
+const LANDED_Y = 0.52;
+const LANDED_SCALE = 2.35;
 
 interface PathPoint { x: number; y: number; scale: number }
 
 const ENTRANCE_PATH: PathPoint[] = [
-  { x: -0.10, y: -0.10, scale: 0.4 },
-  { x: 0.18, y: 0.12,  scale: 0.9 },
-  { x: 0.42, y: 0.30,  scale: 1.5 },
+  { x: -0.10, y: -0.10, scale: 0.3 },
+  { x: 0.18, y: 0.12,  scale: 0.6 },
+  { x: 0.42, y: 0.32,  scale: 1.1 },
   { x: LANDED_X, y: LANDED_Y, scale: LANDED_SCALE },
 ];
 

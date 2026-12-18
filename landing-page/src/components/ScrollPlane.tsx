@@ -11,7 +11,7 @@ const ENTRANCE_DURATION = 2200;
 
 const LANDED_X = 0.68;
 const LANDED_Y = 0.40;
-const LANDED_SCALE = 1.6;
+const LANDED_SCALE = 2.4;
 
 interface PathPoint { x: number; y: number; scale: number }
 

@@ -11,6 +11,7 @@ import {
   Eyebrow,
 } from "@/components/shared";
 import { ScrollPlane } from "@/components/ScrollPlane";
+import { WorldMapSection as WorldMap } from "@/components/WorldMap";
 
 function HeroSection() {
   const [mounted, setMounted] = useState(false);
@@ -145,25 +146,25 @@ function ServicesSection() {
     {
       title: "Domestic Shipping",
       description:
-        "Airport-to-airport and door-to-door within the United States. Multiple routing options on every booking.",
+        "Airport-to-airport and door-to-door within the United States. We coordinate every leg — from first call to funeral home delivery — with multiple routing options on every booking so your families are never waiting.",
       link: "/services/domestic",
     },
     {
       title: "International Repatriation",
       description:
-        "Consulates, translations, customs, regulations — we handle it all so you don't have to be the expert.",
+        "Consulates, translations, customs, regulations — every country has different rules, and we know them all. We handle the entire chain so you never have to become an international shipping expert.",
       link: "/services/international",
     },
     {
       title: "Consular Paperwork",
       description:
-        "Translations, apostilles, and legalization. Every document, every border, one call.",
+        "Translations, apostilles, legalization, death certificate authentication — every document, every border, one call. We work directly with consulates and embassies worldwide to keep your cases moving.",
       link: "/services",
     },
     {
       title: "Customs Clearance",
       description:
-        "Expert navigation of international regulations and customs procedures at all 8 U.S. gateways.",
+        "Expert navigation of international regulations and customs procedures at all 8 U.S. gateways. We pre-clear documentation before the flight lands so there are no delays at the border.",
       link: "/services",
     },
   ];
@@ -172,12 +173,12 @@ function ServicesSection() {
     <section className="bg-[#F5F2EC] section-pad">
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <Reveal>
-          <div className="max-w-2xl mb-16">
+          <div className="max-w-3xl mb-16">
             <Eyebrow className="mb-4">What We Do</Eyebrow>
-            <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl font-700 text-[#071A2E] tracking-[-0.03em] mb-4">
+            <h2 className="font-display text-4xl sm:text-5xl lg:text-6xl font-700 text-[#071A2E] tracking-[-0.03em] mb-5">
               We handle the logistics.
             </h2>
-            <p className="font-serif italic text-lg text-[#5A646E]">
+            <p className="font-serif italic text-xl sm:text-2xl text-[#5A646E]">
               You focus on the families.
             </p>
           </div>
@@ -188,14 +189,14 @@ function ServicesSection() {
             <Reveal key={service.title} delay={i * 0.1}>
               <Link
                 href={service.link}
-                className="group block bg-white p-8 lg:p-10 hover:shadow-lg transition-all duration-300 border border-transparent hover:border-[#0088B3]/10"
+                className="group flex flex-col bg-white p-8 lg:p-10 hover:shadow-lg transition-all duration-300 border border-transparent hover:border-[#0088B3]/10 min-h-[220px]"
               >
                 <div className="flex items-start justify-between mb-4">
-                  <h3 className="font-display text-xl font-700 text-[#071A2E] tracking-[-0.02em] group-hover:text-[#0088B3] transition-colors">
+                  <h3 className="font-display text-2xl font-700 text-[#071A2E] tracking-[-0.02em] group-hover:text-[#0088B3] transition-colors">
                     {service.title}
                   </h3>
                   <svg
-                    className="w-5 h-5 text-[#0088B3] opacity-0 group-hover:opacity-100 transition-all duration-300 translate-x-0 group-hover:translate-x-1"
+                    className="w-5 h-5 text-[#0088B3] opacity-0 group-hover:opacity-100 transition-all duration-300 translate-x-0 group-hover:translate-x-1 flex-shrink-0 mt-1.5"
                     viewBox="0 0 24 24"
                     fill="none"
                     stroke="currentColor"
@@ -205,7 +206,7 @@ function ServicesSection() {
                     <polyline points="12 5 19 12 12 19" />
                   </svg>
                 </div>
-                <p className="text-[#5A646E] text-sm leading-relaxed">
+                <p className="text-[#5A646E] text-base leading-relaxed">
                   {service.description}
                 </p>
               </Link>
@@ -217,7 +218,7 @@ function ServicesSection() {
           <div className="mt-10 text-center">
             <Link
               href="/services"
-              className="inline-flex items-center gap-2 text-sm font-semibold text-[#0088B3] hover:text-[#007BC0] transition-colors"
+              className="inline-flex items-center gap-2 text-base font-semibold text-[#0088B3] hover:text-[#007BC0] transition-colors"
             >
               View all services
               <svg className="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
@@ -236,19 +237,27 @@ function WhySection() {
   const points = [
     {
       title: "Not a call center",
-      description: "A live, trained person answers every call — day or night, weekends and holidays included.",
+      description: "When a family calls you at 2 AM, you need someone who picks up — not a voicemail tree. A live, trained shipping coordinator answers every call, day or night, weekends and holidays included. You get the same team every time, people who know your preferences and your cases.",
     },
     {
       title: "$0 booking fees",
-      description: "No fees, no markups, no surcharges. We earn our keep from the airlines, not from you.",
+      description: "No booking fees, no markups, no surcharges, no hidden costs. We earn our keep from the airlines, not from you. That means your families pay less and you keep more of your margin. No other shipping company in this industry can say that.",
     },
     {
       title: "100% female owned",
-      description: "Founded in 2000 and still independently owned. We answer to our funeral home partners, not investors.",
+      description: "Founded in 2000 and still independently owned. We are not a corporate call center that churns through staff. Our team stays because they care about this work. We answer to our funeral home partners, not investors or shareholders.",
     },
     {
       title: "One call does it all",
-      description: "Routing, documents, customs, consulates, pick-ups, deliveries. You make one call. We do the rest.",
+      description: "Routing, documents, customs, consulates, pick-ups, deliveries, flight monitoring, proof of delivery — you make one call. We do the rest. No bouncing between vendors, no chasing paperwork, no wondering where the case is.",
+    },
+    {
+      title: "We know what you're going through",
+      description: "We've shipped over 150,000 cases in 26 years. We understand the urgency, the sensitivity, and the trust families place in you. We treat every case with the same care you would — because your reputation is on the line, and we take that seriously.",
+    },
+    {
+      title: "Real-time flight monitoring",
+      description: "Every shipment is tracked from pick-up to delivery. You get proactive updates — not just when something goes wrong, but every step of the way. If a flight is delayed or rerouted, we're already working on the solution before you even know there's a problem.",
     },
   ];
 
@@ -264,25 +273,25 @@ function WhySection() {
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <Reveal>
-          <div className="max-w-2xl mb-16">
+          <div className="max-w-3xl mb-16">
             <Eyebrow className="text-[#E3B341] mb-4">Why CSI</Eyebrow>
-            <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl font-700 text-white tracking-[-0.03em] mb-4">
+            <h2 className="font-display text-4xl sm:text-5xl lg:text-6xl font-700 text-white tracking-[-0.03em] mb-5">
               Built for funeral directors.
             </h2>
-            <p className="font-serif italic text-lg text-[#8FD3E8]/80">
-              We exist so you never have to become a shipping expert.
+            <p className="font-serif italic text-xl sm:text-2xl text-[#8FD3E8]/80 max-w-2xl">
+              You became a funeral director to serve families — not to navigate airline cargo systems, consulate hours, and customs regulations. That is what we are here for.
             </p>
           </div>
         </Reveal>
 
-        <div className="grid md:grid-cols-2 gap-6">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
           {points.map((point, i) => (
-            <Reveal key={point.title} delay={i * 0.1}>
-              <div className="p-8 border border-white/8 hover:border-white/15 transition-colors">
-                <h3 className="font-display text-lg font-700 text-white tracking-[-0.02em] mb-3">
+            <Reveal key={point.title} delay={i * 0.08}>
+              <div className="p-8 border border-white/8 hover:border-white/15 transition-colors h-full">
+                <h3 className="font-display text-xl font-700 text-white tracking-[-0.02em] mb-4">
                   {point.title}
                 </h3>
-                <p className="text-sm text-white/50 leading-relaxed">
+                <p className="text-base text-white/55 leading-relaxed">
                   {point.description}
                 </p>
               </div>
@@ -294,36 +303,85 @@ function WhySection() {
   );
 }
 
-function GatewaysSection() {
-  const gateways = ["JFK", "IAD", "MIA", "BOS", "DFW", "IAH", "LAX", "SFO"];
-
+function TeamSection() {
   return (
     <section className="bg-white section-pad">
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <Reveal>
-          <div className="max-w-2xl mb-12">
-            <Eyebrow className="mb-4">Coverage</Eyebrow>
-            <h2 className="font-display text-3xl sm:text-4xl font-700 text-[#071A2E] tracking-[-0.03em] mb-4">
-              8 U.S. gateways. Global reach.
+          <div className="max-w-3xl mb-16">
+            <Eyebrow className="mb-4">About Us</Eyebrow>
+            <h2 className="font-display text-4xl sm:text-5xl lg:text-6xl font-700 text-[#071A2E] tracking-[-0.03em] mb-5">
+              The people behind every shipment.
             </h2>
-            <p className="text-[#5A646E]">
-              Direct handling at the airports that move the most human remains in and out of the country.
+            <p className="font-serif italic text-xl text-[#5A646E] max-w-2xl">
+              Not a faceless corporation. A team that answers when you call.
             </p>
           </div>
         </Reveal>
 
+        <div className="grid md:grid-cols-2 gap-6 mb-12">
+          <Reveal>
+            <div className="relative aspect-[4/3] overflow-hidden">
+              <img
+                src="/images/team/tradeshow-team.jpg"
+                alt="CSI team at an industry trade show"
+                className="w-full h-full object-cover"
+              />
+            </div>
+          </Reveal>
+          <Reveal delay={0.1}>
+            <div className="relative aspect-[4/3] overflow-hidden">
+              <img
+                src="/images/team/team-dinner.jpg"
+                alt="CSI team"
+                className="w-full h-full object-cover"
+              />
+            </div>
+          </Reveal>
+        </div>
+
         <Reveal delay={0.2}>
-          <div className="flex flex-wrap gap-3">
-            {gateways.map((code) => (
-              <div
-                key={code}
-                className="font-mono text-sm tracking-[0.08em] text-[#071A2E] border border-[#EEF3F6] px-5 py-3 hover:border-[#0088B3]/30 hover:text-[#0088B3] transition-colors"
-              >
-                {code}
-              </div>
-            ))}
+          <div className="relative overflow-hidden mb-12">
+            <img
+              src="/images/team/tradeshow-wide.jpg"
+              alt="CSI booth at industry convention"
+              className="w-full h-auto object-cover max-h-[400px]"
+            />
           </div>
         </Reveal>
+
+        <div className="grid md:grid-cols-3 gap-8">
+          <Reveal>
+            <div>
+              <h3 className="font-display text-xl font-700 text-[#071A2E] tracking-[-0.02em] mb-3">
+                26 years in the business
+              </h3>
+              <p className="text-base text-[#5A646E] leading-relaxed">
+                Founded in 2000, CSI has shipped over 150,000 cases across six continents. We have seen every situation, every complication, and every customs regulation — so you do not have to figure it out yourself.
+              </p>
+            </div>
+          </Reveal>
+          <Reveal delay={0.1}>
+            <div>
+              <h3 className="font-display text-xl font-700 text-[#071A2E] tracking-[-0.02em] mb-3">
+                Industry leaders
+              </h3>
+              <p className="text-base text-[#5A646E] leading-relaxed">
+                You will find us at NFDA, ICCFA, and state association conferences every year. We are not just a vendor — we are part of the funeral service community, and we are invested in making your job easier.
+              </p>
+            </div>
+          </Reveal>
+          <Reveal delay={0.2}>
+            <div>
+              <h3 className="font-display text-xl font-700 text-[#071A2E] tracking-[-0.02em] mb-3">
+                Based in Miami, serving the world
+              </h3>
+              <p className="text-base text-[#5A646E] leading-relaxed">
+                Our headquarters in Doral, Florida puts us at the crossroads of international air cargo. With direct handling at 8 U.S. gateway airports, we move cases faster than anyone else in the industry.
+              </p>
+            </div>
+          </Reveal>
+        </div>
       </div>
     </section>
   );
@@ -403,7 +461,8 @@ export default function Home() {
       <StatsSection />
       <ServicesSection />
       <WhySection />
-      <GatewaysSection />
+      <WorldMap />
+      <TeamSection />
       <CTASection />
       <Footer />
       <FloatingCTA />

@@ -34,12 +34,71 @@ there is no fee. Trade show booths and travel are budgeted separately.
 to.** That is the decision: whether to let it spend what it was approved for, hold it where it
 is, or cut it.
 
-**One caveat worth stating plainly.** We can measure cost per *lead*. We still cannot measure
-cost per *booking*, because nothing yet connects a web enquiry to a shipment. Until that exists,
-any number here is a cost, not a return.
+### Is it paying for itself?
 
-**Recommendation:** hold at current spend. Do not raise it until a booking can be traced back to
-a click.
+**We cannot calculate a true return, because nothing yet connects a click to a booking.** What
+we can do is work the question backwards and ask what the campaign *would have to achieve* to
+break even. That number is knowable, and the people in this room can judge whether it is
+realistic.
+
+**The arithmetic**
+
+| | | Source |
+|---|---|---|
+| Cost per lead | **$34.08** | Google Ads console |
+| Average revenue per booking | **$1,346** | 2026 year-to-date yield |
+| Gross margin, blended | **~38%** | 35% domestic / 41% international, mix assumed even |
+| **Contribution per booking** | **~$511** | |
+
+**Break-even is a 6.7% conversion rate.**
+
+**If roughly 7 out of every 100 enquiries become a booking, the campaign pays for itself.
+Everything above that is profit.**
+
+**What the full $36,500 budget would produce**
+
+| If this share of leads books | Bookings | Revenue | Return on ad spend | Contribution after ad spend |
+|---|---|---|---|---|
+| 5% | 54 | $72,684 | 2.0× | **−$8,900** |
+| **6.7% — break-even** | 72 | $96,912 | 2.7× | **$0** |
+| 10% | 107 | $144,022 | 3.9× | **+$18,200** |
+| 20% | 214 | $288,044 | 7.9× | **+$72,900** |
+| 33% | 353 | $475,138 | 13.0× | **+$144,100** |
+
+**So the question for the room is simpler than it looked:** do we believe more than seven in a
+hundred people who enquire end up shipping with us? Vadim, Kim and Susej can answer that from
+experience today, and that answer is worth more than another quarter of data.
+
+**One thing the table leaves out, in CSI's favor.** It counts one booking per lead. A funeral
+home that ships with us once tends to keep shipping — retention among the Dignity locations
+runs at 98%, and 248 of them have shipped at least once. If a home won this way ships even
+twice a year for three years, the first booking is a sixth of what that lead was worth. **The
+real return is probably well above the table. We just cannot prove it yet.**
+
+**Three caveats, stated plainly**
+
+- **Margin is rate-card.** It excludes cost to serve, which is real and not yet measured. So
+  $511 is a ceiling, not a certainty.
+- **We have not checked what the account counts as a "conversion."** If it is a form submission
+  or a real phone call, the figures hold. If it is something looser, the true cost per enquiry
+  is higher. **This is an hour's work to confirm and it should be done before any increase.**
+- **No lead has ever been traced to a booking.** Everything above is arithmetic, not evidence.
+
+### What it would take to answer this properly
+
+Three things, none of them large:
+
+1. **A tracking phone number on the ads** that forwards to the desk, so calls from Google are
+   counted separately.
+2. **A dedicated landing page** whose form tags the source into HubSpot.
+3. **The booking agents asking "how did you find us"** and logging the answer.
+
+**That is days of work, not months**, and it is the difference between having this same
+conversation next December and having a real number.
+
+**Recommendation:** hold at current spend and build the measurement. Raise to the full $36,500
+once a booking can be traced to a click — on these figures the case for raising it is strong,
+but it should be made on evidence rather than on arithmetic.
 
 ---
 

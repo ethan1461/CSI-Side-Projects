@@ -100,9 +100,114 @@ project where authenticity is the product.
 
 ---
 
+---
+
+# The sharpened brief — ease, not reach
+
+**Ethan, 22 December:** the routes are right, but the point is not how many places CSI goes. The
+point is **everything CSI takes off the funeral director's desk** — the paperwork, the quotes,
+the airlines, the consulates. *"We are experts in this field. Funeral directors shouldn't have
+to be."* The reaction to aim for: **"holy shit, it could really be that easy."**
+
+That changes the structure, and it resolves something that was unanswered.
+
+## The ease only lands if you first show the weight
+
+**Relief needs something to be relieved of.** A video that opens calm and stays calm shows ease
+but never makes anyone *feel* it. The "holy shit" comes from contrast — you have to show the
+mess before you take it away.
+
+**So the fast cutting finally has a job.** In the reference reel the speed is style. Here it is
+**the burden itself**:
+
+> Documents stacking. A consulate form. A second form in another language. An apostille. A
+> death certificate. Airline codes flicking past — AA, DL, UA, IB, EK. Cut-off times. A phone
+> ringing. A time zone clock. Another form. Faster. Overlapping. Too much.
+
+That is roughly twelve seconds of accelerating pressure, and **it is exactly the sequence that
+reference reel's transitions were built for.** The energy he liked is not decoration — it is
+the problem being depicted.
+
+**Then the turn.** Everything stops. One clean frame. One line:
+
+> **We do all of that.**
+
+**Then the payoff, calm and wide.** The route draws itself across the map — Miami to Bogotá,
+JFK to Santo Domingo, LAX to Manila — and resolves. One number appears. One person answers a
+phone. Done.
+
+**The structure in one line:** chaos, stop, route, rest. The whole argument is in the pacing.
+
+## The script largely already exists
+
+Worth noticing: **this is the banner, in motion.** The front panel already carries the entire
+argument, in order —
+
+- *Anywhere. Anytime. Anyhow.*
+- *We handle the logistics. You focus on the families.*
+- $0 booking fees · 24/7 real humans · 100K+ cases shipped
+- No added or hidden fees · consulates, translations, apostilles · worldwide route coverage ·
+  eight gateways
+
+Which means the copy is settled, the brand is settled, and there is **real coherence on offer**
+— the banner Otto and Stacy stand beside at NFDA says the same words in the same order as the
+ad running on Facebook and the opener of the ICCFA webinar. That is worth more than any single
+execution.
+
+**And the closing line is already written.** *"We are experts in this field. Funeral directors
+shouldn't have to be."* That is the strongest sentence in this whole brief and it should be the
+last thing on screen.
+
+## What this adds to the vendor requirement
+
+The burden sequence is the hard part. It needs a studio that can make **rapid-fire typography
+and document motion feel oppressive and then release** — which is editorial craft and sound
+design, not rendering. When reviewing reels, that is the thing to look for: **can they build
+tension and then break it?** Plenty of studios can animate a map. Far fewer can make twelve
+seconds feel like too much on purpose.
+
+---
+
 ## Vendor shortlist
 
-Research is running on alternatives to Eyes On — motion studios in the $5–15k band, productized
-services, top-tier freelancers, and specifically anyone with death-care, healthcare or other
-sensitive-industry experience, which is worth paying a premium for. Shortlist follows when it
-lands.
+**Full research: `reports/brand-video-vendor-shortlist-2026-12-22.md`.** Summary and the
+approach-first recommendation are there. One thing from it belongs here, because it is a
+scheduling problem rather than a vendor problem.
+
+---
+
+# ⚠️ The video will not make the ICCFA webinar
+
+**Studio turnaround in this tier runs 4–12 weeks.** CC Animation publishes 4–10 weeks at its
+fastest tier; Demo Duck publishes 8–12. A studio commissioned in late December, across the
+holidays, lands in February at the earliest.
+
+**The ICCFA webinar records in mid-January and airs 18 February.** For the video to open it, it
+has to be finished before the recording — roughly **three weeks from now, including Christmas
+and New Year.** No studio on the shortlist can do that, and a freelancer who says they can is
+telling you something about the quality.
+
+**So pick one:**
+
+| Option | What it means |
+|---|---|
+| **Open the ICCFA webinar without it** *(recommended)* | The session stands on its own — it is education, not advertising, and a slick opener is arguably the wrong register for a CE session anyway. The video then debuts on the Facebook ads and the NFDA webinars later in the year. |
+| **Make something simple in-house for ICCFA** | A clean title card and a quiet route animation. Hours, not weeks. Not the hero video, and does not burn the hero video's impact on an audience that will see it again. |
+| **Compress and risk it** | Commission now at speed, accept two revision rounds and a nervous January. Not worth it for a video that has a whole year to run. |
+
+**My view: the hero video is a 2027 asset, not a February one.** It is going into paid media
+and three NFDA webinars across the year. Rushing it to hit one webinar opener in eight weeks
+trades the thing you actually want — *"holy shit, it could really be that easy"* — for a date
+that does not need it.
+
+**What that frees up:** commission properly in January, storyboard review in early February,
+delivery March, and it runs for the rest of the year with the Facebook budget behind it.
+
+---
+
+## One more constraint on timing, from the budget conversation
+
+**Commissioning the video is safe now. Putting ad money behind it is not**, until a click can be
+traced to a booking. The measurement work — a tracking number, a tagged landing page, agents
+asking "how did you find us" — should land before the Facebook placements run, not after. That
+is the same rule that paused Arranger Training, and it applies here for the same reason.

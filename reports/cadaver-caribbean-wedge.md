@@ -113,3 +113,66 @@ sourcing the specimens themselves. CSI moves things; it does not supply donors.
 
 **Steps 1 and 4 are in flight.** The emails follow as soon as they land — I am not sending
 anything to these five until we know whether we would be calling a partner's customer.
+
+---
+
+# Research findings — 2026-12-22
+
+The sourcing and contact research is back. **Four of the five are live cadaver operations. One
+is not.**
+
+## Ross is probably not a prospect
+
+**Ross appears to run a digital-only anatomy lab.** Their own campus tour describes *"Sectra
+virtual dissection tables," "five digital anatomy tables"* and a 3D4Medical application on nine
+70-inch touch screens — and never mentions human cadavers. Their student guide says first-years
+*"dissect"* **life-size digital cadavers**. Ross relocated from Dominica to Barbados in 2019 and
+seems to have rebuilt without a wet lab.
+
+No page states this positively either way, so it is strongly implied rather than confirmed.
+**One phone call settles it.** Demoted to D in the sheet pending that call.
+
+## The other four are confirmed, and one contact stands out
+
+| School | Status | Best contact |
+|---|---|---|
+| **St. George's**, Grenada | Confirmed | **Nelson Troy Davis**, Lab Director, Human Anatomy Lab — `ndavis3@sgu.edu` |
+| **AUC**, St. Maarten | Confirmed — own blog cites cadaveric dissection | Mark Abbott PhD — `markabbott@aucmed.edu` |
+| **Saba** | Confirmed — *"well-stocked with human cadavers"* | No staff emails published. `info@saba.edu` |
+| **UMHS**, St. Kitts | Confirmed — 11,000 sq ft anatomy building, ~20 dissection platforms | No staff emails published anywhere |
+
+**Davis at St. George's is the single best contact across all 36 targets.** His own faculty
+profile says he *"helps manage the lab's day-to-day operations, which include caring for and
+coordinating dozens of donor bodies."* That is precisely the person who knows the logistics.
+**An email to him is drafted and in Outlook.**
+
+**Volume, where it can be derived.** Saba publishes 40–60 students per class, eight or fewer per
+cadaver, three cohorts a year — roughly **15–24 cadavers a year [DERIVED, not published]**.
+UMHS publishes a 6:1 gross and 4:1 neuro ratio across three intakes. These are small numbers per
+school. The case rests on recurrence and margin, not volume.
+
+## On the channel-conflict question I raised
+
+**No school publishes where it obtains cadavers.** I checked all five. That silence is consistent
+across the sector, so the question could not be answered from public sources.
+
+**But one hard document is worth knowing about.** A UK Human Tissue Authority inspection report
+(licence 12482, 2014) records that the University of Northumbria stored prosected cadavers
+*"on behalf of St Georges International School of Medicine which is based in Grenada"*, that
+*"cadavers and prosected specimens all originate from outside of the UK"*, and refers to
+specimens *"no longer intended to be transported to Grenada."*
+
+**That is hard evidence that anatomical material moves across borders in the SGU system.** It is
+from 2014, it concerns SGU's UK first-year site rather than Grenada directly, and it may be
+stale. Do not overstate it.
+
+**How this resolves the conflict risk:** the drafted email **asks how donors reach the lab today
+rather than pitching a replacement.** That is safe whoever the incumbent is, and it answers the
+sourcing question directly. If the answer is "Science Care ships them," CSI has learned something
+valuable and redirects the call to Science Care.
+
+## The gap that remains
+
+**No import permit, customs procedure or health-ministry rule for anatomical specimens could be
+found for Grenada, St. Kitts, Sint Maarten, Saba or Barbados.** Those authorities publish import
+requirements; nobody has pulled them. That is compliance work and it blocks a quote, not a call.

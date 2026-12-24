@@ -1,0 +1,575 @@
+# Cargo Sales International — 2026 debrief and 2027 plan
+
+**For Cheryl, Donald, and every function owner · 24 December 2026**
+
+Every target in this document is a proposal, not a decision. The last section lists what needs
+confirming in January and who confirms it.
+
+---
+
+## The short version
+
+**2026 was the year we built the engine. It was not yet the year we grew.**
+
+We will finish the year at roughly **11,000 shipments and $14.8M** — shipments level with 2025,
+revenue up about 4%, and effectively all of that increase coming from charging more per
+shipment rather than moving more of them. We are getting better at the business we already
+have. We are not yet winning materially more of it.
+
+Alongside that, we did things this year that CSI has never done: we hired a real sales team, we
+put a customer portal in front of a national funeral group, we took back control of our own web
+domain and cloud accounts, we became a registered federal contractor, and we were invited to
+teach the profession from an industry stage.
+
+**2027 has one job: turn what we built into more shipments.** The proposed target is
+**11,400 shipments and $15.6M** — up about 4% and 5%. In 2025 we grew 1% and 2%. This is a real
+step up, and it needs no new office, no new service line, and no new headcount beyond what is
+already in place.
+
+**The hardest part is not winning customers. It is keeping them.** We added 394 new shippers
+this year and 288 of them shipped exactly once. At this point last year, 47% of new shippers had
+come back for a second shipment. This year it is 27%. Separately, 349 of the 777 funeral homes
+that shipped with us in 2023 have shipped nothing at all in 2026 — enough lost volume to cancel
+out **54%** of everything the business won.
+
+That single fact reshapes the plan. If we win customers at 2026's rate and lose them at 2026's
+rate, the growth target does not arrive. **Keeping customers is not a supporting objective this
+year. It is the plan.**
+
+---
+
+## Part 1 — What we did in 2026
+
+### The wins worth naming
+
+**We built a sales team.** Otto Briede and Stacy Cotty joined in October, trained in Doral, wrote
+territory plans, and started weekly reporting. Until this year, growth depended entirely on word
+of mouth and trade shows. We now have people whose job is to go and get it.
+
+**The customer portal went live with a national group.** Pilot locations have placed **21
+bookings** since 15 September. Five of the first seven people who booked came back and booked
+again. An arranger at one Las Vegas location told us scheduling dropped from about 15 minutes to
+five or less. That is the product working exactly as intended.
+
+**Our largest enterprise relationship got materially broader.** 138 locations shipped with us
+this year, against 62 in 2022. Volume is tracking close to last year's record of roughly 1,100
+shipments. We now have 4,439 locations mapped, which means we know precisely where the
+remaining opportunity sits.
+
+**We earned a first shipment from a second national group.** On 11 December a Cameroon case came
+in at 3:30 p.m. and had a confirmed flight by 5:30 p.m. That is the proof point we needed, and
+it came from the hardest kind of shipment we do.
+
+**Revenue per shipment rose to about $1,355, up roughly 3%, with no loss of volume.** We proved
+we have pricing power. We have not yet pulled that lever deliberately.
+
+**Cremated remains became a real line of work.** At least 198 recorded shipments to 51 countries
+in the twelve months to November, and the pace grew through the year. Our largest enterprise
+customer has now asked us to explore a door-to-door service.
+
+**We took back control of our own systems.** The web domain was weeks from expiring in an
+account nobody at CSI could reach. It is now in our hands and renewed through 2032, and we have
+administrator access to our cloud account. This was an existential-grade problem that no longer
+exists.
+
+**We opened doors that were closed.** Federal contractor registration went active in September.
+Repatriation firms in Germany, the UK, Japan and Korea answered our partnership outreach. ICCFA
+invited us to present on international repatriation on 18 February. We engaged an outside search
+firm and got a professional read on our web presence for the first time.
+
+**We started measuring ourselves honestly.** A year ago we could not have written this document.
+We now have a reconciled view of revenue and shipments back to 2022, known margin on our
+domestic contracted lanes, and a dashboard the leadership team reads.
+
+### What we started and have not finished
+
+These are not failures. They are the carry-over that makes 2027 work.
+
+| Started in 2026 | Where it stands |
+|---|---|
+| Customer portal | Live, proven, tiny — 0.7% of fourth-quarter shipments |
+| Marketing measurement | Still cannot connect a single advertising dollar to a single booking |
+| Margin by lane and service | Known for four domestic carriers; unknown for 93% of the published lane book |
+| Sales pipeline in the CRM | One open deal recorded. The pipeline is in people's heads |
+| New website and 233 destination pages | Built, reviewed, not launched |
+| Cost to serve | Not measured. We do not know what a booking costs us in staff time |
+
+---
+
+## Part 2 — Where we actually stand
+
+**We are a stable, profitable, well-run business that has held its volume and raised its yield,
+and has not added net customers who stay.**
+
+| | 2024 | 2025 | 2026 (estimated) |
+|---|---|---|---|
+| Shipments | 10,867 | 10,985 | about 11,000 |
+| Revenue | $14.14M | $14.42M | about $14.8M |
+| Revenue per shipment | $1,301 | $1,312 | about $1,355 |
+
+Through 22 December we had 10,868 shipments and $14.72M in revenue by ship date. Hitting a $15M
+calendar-year number would require about $279,000 in the final nine days, which is 6% above what
+the same nine days produced last year. **Treat $15M as possible but unlikely, and treat the
+year as roughly $14.8M.** Gross margin runs in the **34–36%** range on the lanes where we know
+our cost.
+
+### Six facts that shape the 2027 plan
+
+**1. New customers are not sticking.** 27% of this year's new shippers have shipped more than
+once, against 47% at this point last year. Duplicate records in the CRM inflate the new-shipper
+count, so the true gap may be somewhat narrower — but the direction is not in doubt.
+
+**2. Churn is cancelling out most of what we win.** 349 of the 777 funeral homes that shipped in
+2023 have shipped nothing in 2026. That lost volume offsets 54% of everything we newly won.
+**This is the single most important number in this document** and it is the reason the growth
+target is hard.
+
+**3. Our largest enterprise account is about 10% of shipments and it is concentrated.** Ten
+locations carry 58% of that volume. We have shipped for 248 of the 4,439 locations we have
+mapped — which is both a concentration risk and the clearest growth runway we own.
+
+**4. The portal works and is tiny.** Twenty-one bookings is proof of concept, not a channel.
+Seventeen of them came from two locations. One pilot location went back to the old web form on
+22 December and we do not yet know why.
+
+**5. We still cannot connect a marketing dollar to a booking.** Nothing ties a click, a call or
+a form to a shipment. The CRM holds one open deal, so the sales pipeline is not visible there
+either. We are spending real money into a measurement vacuum.
+
+**6. We do not know our true margin by lane, customer type or service.** Airline cost is the
+largest component of what we bill, and staff time is not measured per booking at all. Until both
+are known, we cannot say which growth is worth having.
+
+### The question we cannot answer
+
+Growth slowed starting in 2023, and **nothing in the data explains why.** It is not seasonality,
+it is not a lost major account, and it is not price. Each candidate explanation has been checked
+and none holds.
+
+This matters more than any single initiative below, because a plan built on the wrong diagnosis
+spends a year proving it. Three of the 2027 initiatives — asking lapsed homes why they left,
+recording how every new caller found us, and getting margin by lane — exist substantially to
+answer it. **If we learn nothing else in 2027, we should learn this.**
+
+---
+
+## Part 3 — 2027 company objectives
+
+Four objectives. Growth comes first. The other three exist to make it possible and to make it
+last.
+
+### Objective 1 — Return to real growth
+
+| Key result | 2026 baseline | 2027 target | Stretch |
+|---|---|---|---|
+| 1.1 Shipments | about 11,000 | **11,400** | 11,900 |
+| 1.2 Revenue | about $14.8M | **$15.6M** | $16.4M |
+| 1.3 Revenue from accounts opened or won back by sales | new measure | **$500,000** | $1.5M |
+
+The target assumes revenue per shipment holds at roughly $1,368 — **about 1% above 2026.** This
+is deliberate. 2026 grew on yield. 2027 is being asked to grow on volume, with yield only
+holding. We are not planning another pricing year on top of this one.
+
+### Objective 2 — Keep and deepen the customers we win
+
+| Key result | 2026 baseline | 2027 target |
+|---|---|---|
+| 2.1 New shippers that ship at least twice in the year | 27% | **40%** |
+| 2.2 Enterprise group locations shipping with us | 138 | **180** |
+| 2.3 Enterprise group shipments | about 1,100 | **1,250** |
+
+### Objective 3 — Make the portal the easiest way to ship
+
+| Key result | 2026 baseline | 2027 target |
+|---|---|---|
+| 3.1 Portal bookings a month, by Q4 | about 7 | **50** |
+| 3.2 Funeral homes that booked in the portal in the last 90 days | 4 pilot locations | **75** |
+| 3.3 Portal users who book a second time | 5 of 7 | **70% or better** |
+
+### Objective 4 — Know our numbers and own our systems
+
+| Key result | 2026 baseline | 2027 target |
+|---|---|---|
+| 4.1 Margin known by lane, customer type and service | not available | **31 March** |
+| 4.2 First bookings with a recorded lead source | not tracked | **90% by 30 June** |
+| 4.3 Critical systems where CSI holds top-level access and a tested backup | partial | **100% by 30 June** |
+
+---
+
+## Part 4 — Does the growth actually add up?
+
+This is the arithmetic the plan rests on, and it is worth looking at closely because it is
+tighter than it first appears.
+
+**What the plan adds**
+
+| Source | Shipments |
+|---|---|
+| Sales-led new and won-back accounts ($500,000 at current yield) | about 370 |
+| Enterprise group growth | about 150 |
+| **Gross additions** | **about 520** |
+
+**What the plan needs:** +400 net shipments.
+
+On the face of it, 520 against 400 looks comfortable — a cushion of 120 shipments of churn.
+**It is not comfortable.** In 2026, lost volume cancelled out 54% of what we won. Applied to 520
+gross additions, that rate leaves us with:
+
+> 520 × (1 − 0.54) = **about 239 net shipments.** Roughly 60% of the target.
+
+**[Estimate]** — Method: the 54% offset is measured over the 2023-to-2026 lapse window and
+applied here as if it were an annual rate. It is directional, not precise. It is the only
+retention figure we have, and until the follow-up work in Objective 2 produces a cleaner one, it
+is the number to plan against.
+
+Turn it around and the plan becomes legible:
+
+- **At 2026's churn rate**, hitting 11,400 requires about **870 gross additions**, not 520.
+- **At the planned 520 gross additions**, churn must fall to offsetting about **23%** of what we
+  win — less than half of 2026's rate.
+
+**Either sales doubles its number, or retention roughly halves its losses.** The second is
+cheaper, faster, and nobody is currently doing it. That is why Objective 2 carries equal weight
+with Objective 1, and why the single highest-value new activity in this plan is the one nobody
+has ever done at CSI: **calling a funeral home after its first shipment.**
+
+**On the stretch.** $1.5M from sales-led accounts assumes both salespeople deliver against a
+hypothetical scenario previously modeled for one of them. For the newer territory it implies
+roughly 750 shipments at about $1,000 each, from a standing start, in year one. Treat it as a
+ceiling to aim at, not a forecast to plan on.
+
+---
+
+## Part 5 — Function objectives and initiatives
+
+Each function has one objective, a few measurable results, and the initiatives it should
+champion. The last column shows which company result it feeds.
+
+---
+
+### Sales — Otto and Stacy
+
+**Objective: open accounts that keep shipping.**
+
+| Key result | Target | Feeds |
+|---|---|---|
+| New accounts with a paid shipment | 90 (Otto 60, Stacy 30) | 1.1, 1.3 |
+| Dormant accounts won back | 36 (Otto 24, Stacy 12) | 1.1, 1.3 |
+| New accounts that ship again within 90 days | 40% | 2.1 |
+| Active opportunities logged in the CRM with a next step | 100% by 31 January | 4.2 |
+
+Otto's numbers come from his 2027 regional plan, where the 24 win-backs still need leadership
+approval. The second territory's plan carries no account count, so those figures are proposals
+and need accepting or revising.
+
+**Initiatives to champion**
+
+- **Second-shipment follow-up.** Contact every new shipper within 48 hours of arrival, then at
+  30, 60 and 90 days. Start with the 288 homes that shipped once in 2026. **This is the single
+  most important new activity in the plan.**
+- **Ask why they left.** We have never systematically asked. Log the reason for 50 lapsed homes
+  by 31 March and share the pattern with the whole leadership team — it is the best shot we have
+  at the unanswered question in Part 2.
+- **Focused territories.** Otto starts with Texas and the Great Lakes; Stacy with Las Vegas, then
+  Utah and Colorado.
+- **Lead with the savings guide.** Use the ship-out savings guide as the opening conversation
+  rather than a capabilities pitch. It gives a cold call a reason to exist.
+- **Shows with meetings already booked.** Choose events by who will be there, book meetings
+  before travel, and follow up within three business days.
+- **Record how every account was sourced,** so that by mid-year we can say which channel produced
+  which revenue.
+
+---
+
+### Enterprise accounts and partnerships — Ethan and Cheryl
+
+**Objective: become the first call inside the large groups, and do more business with the
+partners who already trust us.**
+
+| Key result | Target | Feeds |
+|---|---|---|
+| Enterprise group locations trained and live on the portal | 30 by 31 March, 60 by year-end | 2.2, 3.2 |
+| New enterprise group locations shipping | 42 more than 2026 | 2.2, 2.3 |
+| Second enterprise group in a defined trial | 1 by 30 September | 1.1 |
+| One new structured way of doing business with each of our three largest partners | 3 by 30 September | 1.1 |
+
+**Initiatives to champion**
+
+- **Enterprise rollout in small batches.** Up to five locations a week, with a check-in after
+  each location's first booking. Speed here destroys quality.
+- **Convert the Cameroon case into a trial.** Use it to ask the second national group for a
+  one-region trial. Agree internally who leads each group before anyone calls corporate.
+- **Cremated remains pilot with the enterprise group.** Domestic first, and only once they answer
+  who handles final delivery and how it is priced.
+- **Deepen the partner relationships deliberately.** Our three largest partner-customers are both
+  allies and significant volume. Their rates reflect that partnership by design and are not to be
+  treated as leakage. The work for 2027 is finding new ways to trade with them, not re-pricing
+  the ways we already do. **Any change to partner pricing goes to Ethan and Donald, never into a
+  general rate review.**
+- **International repatriation partners.** Keep the German, UK, Japanese and Korean conversations
+  warm; invest properly in the first one that sends a referral.
+
+---
+
+### Marketing — Ethan
+
+**Objective: be the name directors find and remember, and prove what works.**
+
+| Key result | Target | Feeds |
+|---|---|---|
+| Quote requests from new, identified funeral homes | baseline in Q1, then +25% by Q4 | 1.1 |
+| Paid activity with its own tracked link or phone number | 100% from January | 4.2 |
+| Cost per new shipping account | known by 30 June | 4.2 |
+| Published customer stories | 6 | 1.3 |
+
+**Initiatives to champion**
+
+- **Tracking before more spending.** Hold advertising near $16,000 a year until a click can be
+  traced to a booking. On the arithmetic, the campaign breaks even if roughly **7 in 100**
+  enquiries become a booking — but that is arithmetic, not evidence, and we should not raise the
+  budget on arithmetic. Three pieces of work close the gap: a tracked phone number on the ads, a
+  landing page that tags its source, and the booking desk asking every caller how they found us.
+  **Days of work, not months.**
+- **Launch the new website safely.** Working target is end of January. Do not switch until every
+  old page has a redirect. Then release the 233 destination pages, after fixing the page titles
+  and descriptions and stripping the internal research notes that are still sitting inside at
+  least one of them.
+- **Get listed where directors look.** We are absent from at least one major association's
+  directory of mortuary shipping companies, which lists 19 of our competitors and is cited by AI
+  search tools when directors ask who ships remains. Fixing this costs nothing.
+- **Teach the profession.** Deliver the ICCFA webinar on 18 February and the three webinars
+  committed to for the year, and keep pressing the continuing-education curriculum proposal.
+- **Ship-out savings guide.** Email it to our funeral home contacts, then mail a printed version
+  to the top 400 prospects.
+- **One brand film.** Vendor calls are booked for 5 January. The brief is route breadth plus
+  ease: show everything we take care of so a director watching it concludes it really can be that
+  simple. Treat it as a 2027 asset — studio turnaround is 4 to 12 weeks and it will not be ready
+  for February.
+- **Use what we already have.** Turn the Las Vegas arranger's feedback and the Cameroon case into
+  sales material, with permission.
+
+---
+
+### Operations — Vadim, Kim and Susej
+
+**Objective: carry more volume at the same standard of care.**
+
+| Key result | Target | Feeds |
+|---|---|---|
+| Booking accuracy | 98% | 2.1 |
+| Bookings turned around on time | 95% | 2.1 |
+| Active funeral home records with a real contact email | 100% by 31 March (314 used an internal address in November) | 2.1, 4.2 |
+| Shipments with no shipping funeral home recorded | under 5 (58 at mid-year) | 4.1 |
+
+The 98% and 95% standards date from March 2026 and **we have not confirmed the system can
+measure them.** Agree the definition and an automatic report by 31 March before anyone is
+measured against them.
+
+**Initiatives to champion**
+
+- **Ask every new caller how they found us,** and record it in the booking. This one habit
+  unlocks Objective 4.2 and most of marketing's plan.
+- **Offer the portal in every confirmation** to eligible homes — one line, one link.
+- **Log every rebooking.** Record the airline, the cause, the staff time and the cost, so we can
+  finally see what cancellations cost us.
+- **Write down what the experts know.** One-page guides for our ten busiest destinations, so
+  knowledge is not held in two people's heads.
+- **Standard work for cremated remains,** so the fastest-growing line of work is not run case by
+  case from memory.
+- **Confirm the operational facts behind donated-body transport** — handling, documentation,
+  packaging — so the first enquiries can be answered properly.
+- **Measure the on-call load** by person and by hour in Q1, then decide on rotation or added
+  cover.
+- **Feed the engineering list every week.** The booking desk hits the system's edges all day;
+  that input belongs in the weekly request to our developers, not in a corridor.
+
+---
+
+### Finance — Donald
+
+**Objective: show where we make money, so we can aim growth there.**
+
+| Key result | Target | Feeds |
+|---|---|---|
+| Margin by lane, customer type and service | first version by 31 March | 4.1 |
+| Profit on a new account in its first year, after commission | known by 30 April | 1.3 |
+| One-page company scorecard | by the 10th of each month | all |
+| Lanes below our minimum margin with a decision made | 100% by 30 June | 1.2 |
+
+**Initiatives to champion**
+
+- **Time study.** Sample two weeks of bookings to estimate staff time for domestic, international
+  and cremated remains. Operations owns how long a booking takes; Finance owns what an hour
+  costs. Neither half is useful alone.
+- **Airline rates.** Use our volume to renegotiate the lanes that matter most, and secure a proper
+  cremated remains rate — we are carrying a growing line of business on rates that were never
+  designed for it.
+- **Clean the rate tables.** Replace out-of-date rates and fill in missing international airline
+  costs, starting with the carriers we use most. **We have no cost side at all for 93% of our
+  published lanes.**
+- **One 2027 budget by 31 January.** Sales, shows, marketing and technology in a single approved
+  plan with a mid-year release point.
+- **Resolve the development revenue-share question** before it becomes a dispute, so we know what
+  a new customer arriving through an integration actually costs us.
+
+---
+
+### Technology — Ethan, with our development and search partners
+
+**Objective: build what customers will use, on systems we control.**
+
+| Key result | Target | Feeds |
+|---|---|---|
+| Mobile-friendly portal | live by 30 June | 3.1, 3.2 |
+| Exact domestic quotes and delay alerts | live by 31 March | 3.1, 3.3 |
+| Written record of every system, owner, access and backup | complete by 28 February | 4.3 |
+| Successful backup restore and confirmed control of source code | by 31 March | 4.3 |
+
+**Initiatives to champion**
+
+- **Fix the leaks before adding users.** Call the pilot location that went back to the web form,
+  find out why, and correct it before the next batch of locations is onboarded. Onboarding into a
+  known defect is how a pilot dies.
+- **Document upload.** Release only after counsel completes the privacy policy and terms.
+- **Security partner.** Choose an outside firm by 31 March to review access, backups and vendor
+  contracts.
+- **Close the continuity gap.** Our development agreement contains **no source-code escrow**, and
+  the knowledge sits with two people. By 30 June, have a written answer to how the portal and
+  booking system would run if either became unavailable — and get escrow or an equivalent in
+  place.
+
+---
+
+### People and leadership — Cheryl
+
+**Objective: give a small team clear ownership and room to do it well.**
+
+| Key result | Target | Feeds |
+|---|---|---|
+| Key results with one named owner | 100% by 31 January | all |
+| Quarterly reviews of this plan held | 4 of 4 | all |
+| Critical roles with a trained backup | 100% by 30 June | 4.3 |
+
+**Initiatives to champion**
+
+- **Settle sales reporting.** Confirm who Otto and Stacy report to after the mid-January trial
+  period.
+- **Check in with every team member each quarter** on workload, on-call and what is getting in
+  the way. We run 24/7/365 with a small team; this is a retention question, not a courtesy.
+- **Share knowledge on purpose.** Pair senior staff with a backup for airline relationships and
+  complex consular cases.
+
+---
+
+## Part 6 — What the year costs
+
+Marketing and events are the only discretionary spend decided so far. **Approved in the December
+executive sync:**
+
+| Item | 2027 cost |
+|---|---|
+| Advertising, held at current run rate | $16,000 |
+| Three association webinars | $10,000 |
+| Social advertising, four weeks exclusive | $1,000 |
+| Industry convention party, CSI's share, capped | up to $35,000 |
+| **Total committed** | **about $62,000** |
+
+**Declined for now:** the $12,500 arranger-training sponsorship. It is the most on-strategy item
+on offer and worth revisiting if the embedded curriculum material survives beyond the sponsorship
+year — we are still waiting on that answer.
+
+**Still open:** a $1,345 podcast episode that was well received but was not in the approved four.
+
+Two dates constrain this: **the party venue contract closes at the end of February**, and the
+convention guide deadline is 1 March. Everything else is flexible.
+
+**Not in this number:** trade show booths and travel, the two sales salaries and commissions,
+development costs, and the brand film. Those belong in the single 2027 budget Finance is
+assembling for 31 January, and this document should not be read as a complete financial plan
+until that exists.
+
+**For context:** an extra $750,000 to $800,000 of revenue is meaningful, but most of it goes to
+the airlines. What remains has to cover two salespeople, marketing and technology work. **That
+leaves room for a few focused bets, not many.**
+
+---
+
+## Part 7 — Sequence
+
+| Quarter | Focus | What must be true to move on |
+|---|---|---|
+| **Q1** | Measure, fix, follow up | Lead source is being recorded, margin is known, 30 enterprise locations are live, second-shipment follow-up is running |
+| **Q2** | Push sales and the portal | At least 40 new accounts opened, new shippers repeating at a better rate than 2026 |
+| **Q3** | Put money behind what works | Cost per new account is known, mobile portal is in use |
+| **Q4** | Lock in repeat business and plan 2028 | 50 portal bookings a month, 2028 targets built on real margin data |
+
+### Bets we keep small until they earn more
+
+- **Donated-body and anatomical transport.** First outreach has gone out and a group of Caribbean
+  medical schools looks like the most promising opening. It stays a small bet until operations
+  confirms the handling facts and we have import permit rules for the relevant jurisdictions —
+  **we cannot responsibly quote this work until we do.** Decide by 30 June.
+- **Federal contracts.** Subcontract work only. We have no federal track record and our
+  small-business status is unresolved.
+- **New gateway pickup in Chicago.** Decide after we see margin by lane.
+- **Expanded technology tooling.** Several promising tools were evaluated in December. None gets
+  budget until the measurement work in Objective 4 is done — we are not adding systems to a
+  business that cannot yet read the ones it has.
+
+### What we are deliberately not doing in 2027
+
+- Moving our largest independent customers to the portal before smaller homes prove it.
+- Raising advertising spend before we can trace results.
+- Starting software integrations before the portal basics are done and terms are agreed.
+- **Acquiring another company or opening an office.** The acquisition groundwork done this year
+  is not wasted — the margin work, the monthly scorecard and the systems documentation in
+  Objective 4 are precisely what any future transaction or capital conversation would require.
+  We are building the readiness and declining the distraction.
+
+---
+
+## Part 8 — What could knock us off course
+
+| Risk | Early sign | Response |
+|---|---|---|
+| Sales opens accounts that ship once | Second-shipment rate below 30% at the end of Q2 | Shift time from new accounts to follow-up |
+| Too much dependence on one enterprise group | A top-ten location drops by a quarter | Leadership call within a week |
+| Portal stalls | Fewer than 15 bookings in March | Pause onboarding and fix the cause |
+| Team overload | Accuracy or turnaround slips two months running | Slow onboarding before service suffers |
+| Vendor disruption | Access, backup or source code cannot be verified by 31 March | Bring in the security partner early |
+| Yield gives back | Revenue per shipment falls below $1,340 for two months | Finance and Ethan review before any discounting spreads |
+
+---
+
+## Part 9 — To confirm in January
+
+| | Who | What |
+|---|---|---|
+| ☐ | **Cheryl and Donald** | Approve the 11,400 shipment and $15.6M targets |
+| ☐ | **Donald** | Confirm final 2026 revenue, and the sales targets for Otto and Stacy |
+| ☐ | **Donald** | One approved 2027 budget by 31 January, including the $62,000 already committed |
+| ☐ | **Vadim, Kim and Susej** | Confirm the operations targets are fair and can actually be measured |
+| ☐ | **Otto and Stacy** | Accept or revise their account and win-back numbers |
+| ☐ | **Ethan** | Confirm portal delivery dates with our development partner, and settle the escrow question |
+| ☐ | **Cheryl** | Name one owner for every key result |
+| ☐ | **Cheryl and Donald** | Decide on the party venue before the end of February |
+
+---
+
+## Sources
+
+- Company health dashboard and booking system data, built 28 November 2026; state-of-business
+  review, 23 December 2026 — shipments, revenue, yield, shipper counts and retention
+- Enterprise group review, 3 December 2026, and the 7 December follow-up — account and portal
+  figures
+- 2027 marketing budget review, 18 December 2026, and the December executive sync decision
+- Otto's 2027 regional business plan (8 December) and the second territory's year-one action plan
+  (30 November)
+- Mid-year report 2026 and booking agent scorecards (March 2026)
+- Published lane and rate exports, 2 November 2026 — margin coverage
+- Outside search firm review, 18 December 2026 — website and destination pages
+- Development agreement review — continuity and escrow
+- CRM deal count, 23 December 2026
+
+**Figures marked [Estimate] carry their method inline.** Anything not sourced above is not in
+this document.

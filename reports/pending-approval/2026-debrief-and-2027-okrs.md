@@ -1,9 +1,77 @@
 # Cargo Sales International — 2026 debrief and 2027 plan
 
-**For Cheryl, Donald, and every function owner · 24 December 2026**
+**For Cheryl, Donald, and every function owner · 29 December 2026**
 
 Every target in this document is a proposal, not a decision. The last section lists what needs
 confirming in January and who confirms it.
+
+---
+
+## The six priorities for 2027
+
+Everything in this document ladders up to these. They are ordered, and the order matters —
+priorities 2 and 3 are the ones that decide whether the rest is achievable.
+
+**1. Hire additional agents to fill operational gaps (i.e., TSA compliance), optimize agent
+capacity, and enable better customer experience.**
+
+- Measure the on-call load by person and by hour in Q1, so we size the team against real numbers
+  rather than how busy it feels
+- Name the specific gaps we are hiring into — TSA compliance, consular depth, overnight coverage
+  — so every hire closes something we can point to
+- Put a fully-loaded cost on an added agent alongside the cost-to-serve work, so the hire can be
+  weighed against the volume it lets us carry
+
+**2. Build a structured second-shipment follow-up program to convert one-time shippers into
+repeat accounts (i.e., the 288 homes that shipped once in 2026), recover lapsed volume, and
+close the gap between what we win and what we keep.**
+
+- Contact every new shipper within 48 hours of arrival, then at 30, 60 and 90 days — and give
+  the cadence to a named owner whose target is repeat rate, not new logos
+- Call 50 lapsed funeral homes by 31 March, log why they stopped, and share the pattern with the
+  full leadership team
+- Weight the sales targets so a second shipment counts, not just a first one
+
+**3. Build the margin and attribution picture to know which growth is worth having (i.e., margin
+by lane, customer type and service), justify marketing spend with evidence instead of
+arithmetic, and price deliberately rather than by habit.**
+
+- Deliver the first margin-by-lane view by 31 March and fill in the missing airline cost side,
+  starting with the carriers we use most — 93% of the published lane book has no cost side today
+- Run a two-week time study on staff hours per booking: Operations owns how long a booking
+  takes, Finance owns what an hour costs
+- Put a tracked phone number and a source-tagged landing page behind every paid campaign, and
+  have the desk ask every caller how they found us
+
+**4. Make the customer portal the default way funeral homes ship with us to remove booking
+friction (i.e., 15 minutes down to under 5), build retention through habit, and create the one
+advantage a competitor cannot copy by hiring salespeople.**
+
+- Call the pilot location that went back to the web form on 22 December and fix the cause before
+  onboarding anyone else
+- Ship exact domestic quoting and delay alerts by 31 March, and the mobile version by 30 June
+- Onboard locations five a week, with a check-in after each location's first booking
+
+**5. Convert the enterprise and partner runway we already have access to by expanding inside the
+large groups (i.e., 248 locations shipping out of 4,439 mapped), standing up a second national
+group, and finding new ways to trade with our three largest partners.**
+
+- Train and go live with 30 enterprise locations by 31 March and 60 by year-end
+- Use the December Cameroon case to ask the second national group for a one-region trial by
+  30 September
+- Agree one new structured arrangement with each of the three partner-customers — new business
+  together, not a re-pricing of what we already do
+
+**6. Get the new sales team to full productivity in its first complete year to open accounts
+that keep shipping (i.e., 90 new and 36 won back), establish real territory coverage, and make
+the pipeline visible for the first time.**
+
+- Settle the reporting line after the mid-January trial period, and accept or revise the account
+  and win-back numbers
+- Lead with the ship-out savings guide rather than a capabilities pitch, and book show meetings
+  before anyone travels
+- Log every active opportunity with a next step by 31 January — one open deal in the system is
+  not a pipeline
 
 ---
 
@@ -378,8 +446,11 @@ measured against them.
   case from memory.
 - **Confirm the operational facts behind donated-body transport** — handling, documentation,
   packaging — so the first enquiries can be answered properly.
-- **Measure the on-call load** by person and by hour in Q1, then decide on rotation or added
-  cover.
+- **Size the team properly — priority 1 for the year.** Measure the on-call load by person and
+  by hour in Q1, name the specific gaps we are hiring into (TSA compliance, consular depth,
+  overnight coverage), and decide on rotation or added cover against those numbers rather than
+  against how busy the desk feels. Finance sizes the fully-loaded cost of an added agent so the
+  hire can be weighed against the volume it lets us carry.
 - **Feed the engineering list every week.** The booking desk hits the system's edges all day;
   that input belongs in the weekly request to our developers, not in a corridor.
 

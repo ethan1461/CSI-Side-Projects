@@ -274,7 +274,7 @@ holding. We are not planning another pricing year on top of this one.
 
 | Key result | 2026 baseline | 2027 target |
 |---|---|---|
-| 2.1 Revenue lost to shrinking accounts | $1,984,485 | **under $1.70M** |
+| 2.1 Revenue lost to shrinking accounts, **excluding impaired accounts** | $1,651,730 | **under $1.32M** |
 | 2.2 Revenue lost to lapsed accounts | $626,123 | **under $560,000** |
 | 2.3 Enterprise group locations shipping with us | 138 | **180** |
 | 2.4 Enterprise group shipments | about 1,100 | **1,250** |
@@ -283,6 +283,12 @@ holding. We are not planning another pricing year on top of this one.
 2.1 and 2.2 together are the 20% reduction in losses modeled in Part 4. They are measurable
 every month from the sales-by-customer view Finance already produces, which means **this is the
 first objective in CSI's history that can be tracked without building anything.**
+
+**2.1 deliberately excludes impaired accounts** — currently the Ortiz group, and any other
+account where the client itself is failing rather than choosing a competitor. Ortiz alone could
+blow this target regardless of how well the team performs, and a target that can be missed for
+reasons nobody can influence teaches people to ignore targets. Donald maintains the impaired
+list and it is reviewed quarterly, so it cannot become a place to hide ordinary losses.
 
 2.5 is deliberately a measurement before a target. The old repeat-rate figure mixed partner
 referrals with genuine customers, and setting a number against a metric we cannot yet compute
@@ -326,21 +332,49 @@ comes from the accounting system's sales-by-customer view, and the bridge reconc
 
 > **Losses cancelled out 85.9% of gains.** We won $3M of business and kept $427K.
 
+### One large account is not coming back, and the plan has to say so
+
+**The Ortiz group's decline is structural and should be planned as permanent.** The client
+itself is impaired: its principal has died, and the business has been under sustained legal and
+regulatory pressure — a 2024 New York City consumer-protection lawsuit seeking restitution and
+penalties, roughly 100 private suits, 82 city violations cited last year, and an open State
+Department of Health investigation that is seeking fines and has raised potential license
+revocation. Several of the allegations concern mishandled international repatriations, which is
+precisely the service CSI provides them.
+
+This is not a lane problem, a service problem, or a competitive loss. **No amount of sales
+effort recovers it**, and effort spent trying is the most expensive thing CSI could do in 2027.
+
+| | 2025 | 2026 | Change |
+|---|---|---|---|
+| Ortiz group | $1,470,284 | $1,137,528 | **−$332,755 (−22.6%)** |
+
+**Plan on a further decline.** A 30% step down in 2027 is roughly **−$350,000** `[ESTIMATE]`,
+and that is before any other account moves. Treat anything better as upside.
+
+**Open question for Cheryl and Donald:** public reporting lists *Rivera* among the Ortiz group's
+trade names. If the Rivera accounts belong to that group, CSI's impaired exposure is roughly
+$1.3M rather than $1.1M and the 2027 headwind is larger again. **This needs answering before
+the target is signed off.**
+
 ### What 2027 needs
 
-The target of $15.6M is **+$736,578** on 2026. There are only two levers, and the table shows
-what each one has to do:
+The target of $15.6M is **+$736,578** on 2026. Ortiz contributed $332,755 of 2026's shrinkage,
+so the rest of the book netted **+$759,784** last year. The table below holds Ortiz out, because
+mixing a dying account into a performance target makes the target meaningless:
 
-| If losses in 2027 are… | Gross gains needed | Against 2026's $3.04M |
+| If non-Ortiz losses in 2027 are… | Gross gains needed | Against 2026's $3.04M |
 |---|---|---|
-| Unchanged ($2.61M) | **$3,347,186** | **+10.2%** |
-| Down 10% ($2.35M) | **$3,086,125** | +1.6% |
-| Down 20% ($2.09M) | **$2,825,064** | **−7.0%** |
+| Unchanged ($2.28M) | **$3,364,431** | **+10.8%** |
+| Down 10% ($2.05M) | **$3,136,646** | +3.3% |
+| Down 20% ($1.82M) | **$2,908,860** | **−4.2%** |
 
-**Read the bottom row carefully.** If we reduce what we lose by a fifth, we hit $15.6M while
-winning *less* new business than we won in 2026. If we change nothing about losses, sales and
-the enterprise accounts together have to find another 10% on top of a year that already
-included hiring two salespeople and launching the portal.
+*All three rows assume Ortiz declines a further $350,000.*
+
+**Read the bottom row.** If we reduce what we lose across the rest of the book by a fifth, we
+absorb the Ortiz collapse and still hit $15.6M while winning *less* new business than in 2026.
+If we change nothing about losses, sales and the enterprise accounts have to find another 11%
+on top of a year that already included hiring two salespeople and launching the portal.
 
 **That is the whole argument for where to put the effort.** Both levers are legitimate. One of
 them is much cheaper, and nobody is currently pulling it.
@@ -351,11 +385,19 @@ The instinct is to think about accounts that left. The money says otherwise:
 
 - **Accounts that left: $626,123** across 161 accounts.
 - **Accounts that stayed and shrank: $1,984,485** across 236 accounts — **more than three
-  times as much.**
+  times as much.** Of that, $332,755 is the Ortiz group and is not recoverable, leaving
+  **$1,651,730 across 235 accounts that are still live customers.**
 
-Every dollar in the second line belongs to a funeral home that still answers the phone to us.
+Every dollar in that last figure belongs to a funeral home that still answers the phone to us.
 That is the most recoverable money in the business, and reaching it does not require winning
 anybody new.
+
+**One caveat on the second-largest decline.** W.H. Bacon (−$128,619) is a different case from
+Ortiz: the working explanation is a contraction in the population it serves, driven by
+immigration enforcement in its corridors, rather than anything about the client's own business
+or CSI's service. If that holds it is also largely outside our control — but unlike Ortiz it is
+**not yet established**, and it is testable: Bacon volume by destination country, 2023 through
+2026. Run that before assuming either way.
 
 ### On the volume target
 

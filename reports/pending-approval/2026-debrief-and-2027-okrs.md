@@ -7,31 +7,31 @@ confirming in January and who confirms it.
 
 ---
 
-> ## ⚠ CORRECTION — 29 December 2026
->
-> **The new-shipper and churn figures in this document are wrong and are withdrawn.** Cheryl
-> challenged the 394 new shippers on 28 December and Donald identified the mechanism; both were
-> right. The count treats partner-routed bookings — shipments CSI books for International
-> Mortuary Shipping, National Mortuary Shipping and Bergen under the originating home's name but
-> invoices to the partner — as newly won CSI customers. They are not.
->
-> This was measured and corrected on 18 November, but the canonical metric was never updated, so
-> the dashboard kept computing the old way.
->
-> | Stated here | Corrected |
-> |---|---|
-> | 394 new shippers | **~272** `[ESTIMATE]`, probably lower. Donald's accounting-system figure is 200 |
-> | 288 of 394 shipped once (73%) | One-and-done is roughly **40–58%** |
-> | 349 of 777 homes lapsed since 2023 | **~215–280** `[ESTIMATE]` |
-> | Churn offsets 54% of newly-won volume | **Withdrawn.** The bridge arithmetic in Part 4 does not stand |
->
-> **What survives:** the plateau, the concentration, the yield-led growth, the large-account
-> decline, and the finding that newly won homes stay small. **What changes:** this is an
-> account-development problem — we win homes and they never grow — more than a retention leak.
-> Priority 2 is restated on that basis.
->
-> Full working: `reports/new-shipper-count-reconciliation-2026-12-29.md`. The targets in Part 3
-> are to be re-derived before this document is reissued.
+## Revised 29 December 2026 — read this first
+
+**An earlier version of this document counted new customers on the wrong basis, and the
+customer-level figures in it were wrong.** Cheryl challenged the count of 394 new shippers;
+Donald named the mechanism. Both were right. The figure treated partner-routed bookings —
+shipments CSI books for International Mortuary Shipping, National Mortuary Shipping and Bergen
+under the originating home's name but invoices to the partner — as newly won CSI customers.
+They are the partner's customers, not ours.
+
+| Previously stated | Corrected |
+|---|---|
+| 394 new shippers | **~272** `[ESTIMATE]`. On the accounting system's basis, **200** |
+| 288 of 394 shipped once (73%) | One-and-done is roughly **40–58%** |
+| 349 of 777 homes lapsed since 2023 | **~215–280** `[ESTIMATE]` |
+| Churn offsets 54% of newly-won volume | Replaced. Measured on revenue, the real figure is **85.9%** — see Part 4 |
+
+**This document now works in revenue on the accounting system's basis**, which is the grain
+Finance reports monthly and the one all three principals trust. The volume targets are
+unaffected: a booking is a booking regardless of who is invoiced.
+
+**What survives:** the plateau, the concentration, the yield-led growth, the large-account
+decline, and the finding that newly won accounts stay small. **What changes:** the problem is
+account development — we win accounts and they never grow — rather than a retention leak.
+
+Working: `reports/new-shipper-count-reconciliation-2026-12-29.md`.
 
 ---
 
@@ -50,15 +50,16 @@ capacity, and enable better customer experience.**
 - Put a fully-loaded cost on an added agent alongside the cost-to-serve work, so the hire can be
   weighed against the volume it lets us carry
 
-**2. Grow the accounts we win instead of leaving them small (i.e., a newly won home places
-fewer than two bookings in its first year), and build the account-development habit we have
+**2. Stop the bleed from accounts that are still customers (i.e., 236 shrinking accounts gave
+back $1.98M in 2026), recover a fifth of it, and build the account-development habit we have
 never had.**
 
+- Work the shrinking accounts first. They gave back three times what lapsed accounts did, they
+  still answer the phone, and nobody owns them. A 20% reduction here alone gets us most of the
+  way to the 2027 target
 - Contact every newly won home within 48 hours of its first shipment, then at 30, 60 and 90
-  days — and give the cadence to a named owner whose target is second and third shipments,
-  not new logos
-- Work the 244 accounts that grew in 2026 and added $2.17M between them. This is the largest
-  controllable pool in the business and nobody owns it today
+  days — give the cadence to a named owner whose target is second and third shipments, not
+  new logos
 - Report genuine new accounts separately from partner-routed referrals, every time, so we
   never plan against a number that mixes the two again
 
@@ -124,15 +125,16 @@ teach the profession from an industry stage.
 step up, and it needs no new office, no new service line, and no new headcount beyond what is
 already in place.
 
-**The hardest part is not winning customers. It is keeping them.** We added 394 new shippers
-this year and 288 of them shipped exactly once. At this point last year, 47% of new shippers had
-come back for a second shipment. This year it is 27%. Separately, 349 of the 777 funeral homes
-that shipped with us in 2023 have shipped nothing at all in 2026 — enough lost volume to cancel
-out **54%** of everything the business won.
+**The hardest part is not winning business. It is holding on to the business we already have.**
+In 2026 we added $869,885 from new customers and $2,167,752 from accounts that grew — $3.04M of
+gains. Against that, shrinking accounts gave back $1,984,485 and lapsed accounts removed
+$626,123, which is $2.61M of losses.
 
-That single fact reshapes the plan. If we win customers at 2026's rate and lose them at 2026's
-rate, the growth target does not arrive. **Keeping customers is not a supporting objective this
-year. It is the plan.**
+**Losses cancelled out 85.9% of everything we won.** That is the single most important number
+in this document. We ran hard enough to add $3M of business and kept $427K of it.
+
+The plan does not arrive by winning more. It arrives by losing less. **Growing the accounts we
+already have is not a supporting objective this year. It is the plan.**
 
 ---
 
@@ -213,14 +215,14 @@ our cost.
 
 ### Six facts that shape the 2027 plan
 
-**1. New customers are not sticking.** 27% of this year's new shippers have shipped more than
-once, against 47% at this point last year. Duplicate records in the CRM inflate the new-shipper
-count, so the true gap may be somewhat narrower — but the direction is not in doubt.
+**1. Losses cancel out most of what we win.** $3.04M of gains against $2.61M of losses — an
+**85.9% offset**, measured on invoiced revenue. **This is the single most important number in
+this document** and it is the reason the growth target is hard.
 
-**2. Churn is cancelling out most of what we win.** 349 of the 777 funeral homes that shipped in
-2023 have shipped nothing in 2026. That lost volume offsets 54% of everything we newly won.
-**This is the single most important number in this document** and it is the reason the growth
-target is hard.
+**2. The damage is in shrinking accounts, not lost ones.** Accounts that left took $626,123.
+Accounts that stayed and shrank took $1,984,485 — more than three times as much. We talk about
+churn; the money is walking out of accounts that are still customers. 236 accounts shrank while
+244 grew, so the existing book is split almost down the middle.
 
 **3. Our largest enterprise account is about 10% of shipments and it is concentrated.** Ten
 locations carry 58% of that volume. We have shipped for 248 of the 4,439 locations we have
@@ -268,13 +270,23 @@ The target assumes revenue per shipment holds at roughly $1,368 — **about 1% a
 is deliberate. 2026 grew on yield. 2027 is being asked to grow on volume, with yield only
 holding. We are not planning another pricing year on top of this one.
 
-### Objective 2 — Keep and deepen the customers we win
+### Objective 2 — Lose less of what we already have
 
 | Key result | 2026 baseline | 2027 target |
 |---|---|---|
-| 2.1 New shippers that ship at least twice in the year | 27% | **40%** |
-| 2.2 Enterprise group locations shipping with us | 138 | **180** |
-| 2.3 Enterprise group shipments | about 1,100 | **1,250** |
+| 2.1 Revenue lost to shrinking accounts | $1,984,485 | **under $1.70M** |
+| 2.2 Revenue lost to lapsed accounts | $626,123 | **under $560,000** |
+| 2.3 Enterprise group locations shipping with us | 138 | **180** |
+| 2.4 Enterprise group shipments | about 1,100 | **1,250** |
+| 2.5 Repeat rate on genuinely new accounts | not measurable today | **baseline by 31 March**, target set then |
+
+2.1 and 2.2 together are the 20% reduction in losses modeled in Part 4. They are measurable
+every month from the sales-by-customer view Finance already produces, which means **this is the
+first objective in CSI's history that can be tracked without building anything.**
+
+2.5 is deliberately a measurement before a target. The old repeat-rate figure mixed partner
+referrals with genuine customers, and setting a number against a metric we cannot yet compute
+cleanly is how the last one went wrong.
 
 ### Objective 3 — Make the portal the easiest way to ship
 
@@ -296,45 +308,68 @@ holding. We are not planning another pricing year on top of this one.
 
 ## Part 4 — Does the growth actually add up?
 
-This is the arithmetic the plan rests on, and it is worth looking at closely because it is
-tighter than it first appears.
+This is the arithmetic the plan rests on. It is measured, not modeled — every figure below
+comes from the accounting system's sales-by-customer view, and the bridge reconciles to zero.
 
-**What the plan adds**
+### What 2026 actually did
 
-| Source | Shipments |
-|---|---|
-| Sales-led new and won-back accounts ($500,000 at current yield) | about 370 |
-| Enterprise group growth | about 150 |
-| **Gross additions** | **about 520** |
+| | Accounts | Amount |
+|---|---|---|
+| 2025 revenue (same period) | 642 | $14,436,392 |
+| **+** New customers | 200 | **+$869,885** |
+| **+** Growth at existing accounts | 244 | **+$2,167,752** |
+| **−** Decline at existing accounts | 236 | **−$1,984,485** |
+| **−** Lost accounts | 161 | **−$626,123** |
+| **2026 revenue** | **681** | **$14,863,422** |
 
-**What the plan needs:** +400 net shipments.
+**Gross gains $3,037,637. Gross losses $2,610,608. Net $427,029.**
 
-On the face of it, 520 against 400 looks comfortable — a cushion of 120 shipments of churn.
-**It is not comfortable.** In 2026, lost volume cancelled out 54% of what we won. Applied to 520
-gross additions, that rate leaves us with:
+> **Losses cancelled out 85.9% of gains.** We won $3M of business and kept $427K.
 
-> 520 × (1 − 0.54) = **about 239 net shipments.** Roughly 60% of the target.
+### What 2027 needs
 
-**[Estimate]** — Method: the 54% offset is measured over the 2023-to-2026 lapse window and
-applied here as if it were an annual rate. It is directional, not precise. It is the only
-retention figure we have, and until the follow-up work in Objective 2 produces a cleaner one, it
-is the number to plan against.
+The target of $15.6M is **+$736,578** on 2026. There are only two levers, and the table shows
+what each one has to do:
 
-Turn it around and the plan becomes legible:
+| If losses in 2027 are… | Gross gains needed | Against 2026's $3.04M |
+|---|---|---|
+| Unchanged ($2.61M) | **$3,347,186** | **+10.2%** |
+| Down 10% ($2.35M) | **$3,086,125** | +1.6% |
+| Down 20% ($2.09M) | **$2,825,064** | **−7.0%** |
 
-- **At 2026's churn rate**, hitting 11,400 requires about **870 gross additions**, not 520.
-- **At the planned 520 gross additions**, churn must fall to offsetting about **23%** of what we
-  win — less than half of 2026's rate.
+**Read the bottom row carefully.** If we reduce what we lose by a fifth, we hit $15.6M while
+winning *less* new business than we won in 2026. If we change nothing about losses, sales and
+the enterprise accounts together have to find another 10% on top of a year that already
+included hiring two salespeople and launching the portal.
 
-**Either sales doubles its number, or retention roughly halves its losses.** The second is
-cheaper, faster, and nobody is currently doing it. That is why Objective 2 carries equal weight
-with Objective 1, and why the single highest-value new activity in this plan is the one nobody
-has ever done at CSI: **calling a funeral home after its first shipment.**
+**That is the whole argument for where to put the effort.** Both levers are legitimate. One of
+them is much cheaper, and nobody is currently pulling it.
 
-**On the stretch.** $1.5M from sales-led accounts assumes both salespeople deliver against a
-hypothetical scenario previously modeled for one of them. For the newer territory it implies
-roughly 750 shipments at about $1,000 each, from a standing start, in year one. Treat it as a
-ceiling to aim at, not a forecast to plan on.
+### Where the losses actually are
+
+The instinct is to think about accounts that left. The money says otherwise:
+
+- **Accounts that left: $626,123** across 161 accounts.
+- **Accounts that stayed and shrank: $1,984,485** across 236 accounts — **more than three
+  times as much.**
+
+Every dollar in the second line belongs to a funeral home that still answers the phone to us.
+That is the most recoverable money in the business, and reaching it does not require winning
+anybody new.
+
+### On the volume target
+
+The 11,400-shipment target is unaffected by the correction above — a booking is a booking
+regardless of who is invoiced — and 11,400 on roughly 11,000 is +3.6%. It assumes revenue per
+shipment holds at about $1,368, roughly 1% above 2026. **2026 grew on price. 2027 is being
+asked to grow on volume, with price only holding.**
+
+### On the stretch
+
+$1.5M from sales-led accounts assumes both salespeople deliver against a hypothetical scenario
+previously modeled for one of them. For the newer territory it implies roughly 750 shipments at
+about $1,000 each, from a standing start, in year one. Treat it as a ceiling to aim at, not a
+forecast to plan on.
 
 ---
 

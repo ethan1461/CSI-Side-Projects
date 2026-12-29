@@ -7,6 +7,34 @@ confirming in January and who confirms it.
 
 ---
 
+> ## ⚠ CORRECTION — 29 December 2026
+>
+> **The new-shipper and churn figures in this document are wrong and are withdrawn.** Cheryl
+> challenged the 394 new shippers on 28 December and Donald identified the mechanism; both were
+> right. The count treats partner-routed bookings — shipments CSI books for International
+> Mortuary Shipping, National Mortuary Shipping and Bergen under the originating home's name but
+> invoices to the partner — as newly won CSI customers. They are not.
+>
+> This was measured and corrected on 18 November, but the canonical metric was never updated, so
+> the dashboard kept computing the old way.
+>
+> | Stated here | Corrected |
+> |---|---|
+> | 394 new shippers | **~272** `[ESTIMATE]`, probably lower. Donald's accounting-system figure is 200 |
+> | 288 of 394 shipped once (73%) | One-and-done is roughly **40–58%** |
+> | 349 of 777 homes lapsed since 2023 | **~215–280** `[ESTIMATE]` |
+> | Churn offsets 54% of newly-won volume | **Withdrawn.** The bridge arithmetic in Part 4 does not stand |
+>
+> **What survives:** the plateau, the concentration, the yield-led growth, the large-account
+> decline, and the finding that newly won homes stay small. **What changes:** this is an
+> account-development problem — we win homes and they never grow — more than a retention leak.
+> Priority 2 is restated on that basis.
+>
+> Full working: `reports/new-shipper-count-reconciliation-2026-12-29.md`. The targets in Part 3
+> are to be re-derived before this document is reissued.
+
+---
+
 ## The six priorities for 2027
 
 Everything in this document ladders up to these. They are ordered, and the order matters —
@@ -22,15 +50,17 @@ capacity, and enable better customer experience.**
 - Put a fully-loaded cost on an added agent alongside the cost-to-serve work, so the hire can be
   weighed against the volume it lets us carry
 
-**2. Build a structured second-shipment follow-up program to convert one-time shippers into
-repeat accounts (i.e., the 288 homes that shipped once in 2026), recover lapsed volume, and
-close the gap between what we win and what we keep.**
+**2. Grow the accounts we win instead of leaving them small (i.e., a newly won home places
+fewer than two bookings in its first year), and build the account-development habit we have
+never had.**
 
-- Contact every new shipper within 48 hours of arrival, then at 30, 60 and 90 days — and give
-  the cadence to a named owner whose target is repeat rate, not new logos
-- Call 50 lapsed funeral homes by 31 March, log why they stopped, and share the pattern with the
-  full leadership team
-- Weight the sales targets so a second shipment counts, not just a first one
+- Contact every newly won home within 48 hours of its first shipment, then at 30, 60 and 90
+  days — and give the cadence to a named owner whose target is second and third shipments,
+  not new logos
+- Work the 244 accounts that grew in 2026 and added $2.17M between them. This is the largest
+  controllable pool in the business and nobody owns it today
+- Report genuine new accounts separately from partner-routed referrals, every time, so we
+  never plan against a number that mixes the two again
 
 **3. Build the margin and attribution picture to know which growth is worth having (i.e., margin
 by lane, customer type and service), justify marketing spend with evidence instead of
